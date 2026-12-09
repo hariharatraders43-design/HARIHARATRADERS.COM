@@ -1,0 +1,3180 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hari Hara Traders | Wholesale Onions &amp; Potatoes — Gnanapuram, Visakhapatnam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #f8fbf6;
+      --surface: rgba(255, 255, 255, 0.92);
+      --green-dark: #133824;
+      --green-primary: #1b6b3a;
+      --green-light: #2d9a57;
+      --green-soft: #e6f5ec;
+      --accent-amber: #e58a17;
+      --text-main: #18241d;
+      --text-muted: #526359;
+      --border-soft: #dcebe2;
+      --shadow-sm: 0 6px 20px rgba(19, 56, 36, 0.06);
+      --shadow-md: 0 14px 36px rgba(19, 56, 36, 0.11);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ==================== ANIMATED VEGETABLE BACKGROUND ==================== */
+    .veggie-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .veggie-item {
+      position: absolute;
+      opacity: 0.22;
+      filter: drop-shadow(0 8px 14px rgba(19, 56, 36, 0.08));
+      animation: floatVeggie linear infinite;
+    }
+
+    @keyframes floatVeggie {
+      0% {
+        transform: translateY(105vh) rotate(0deg) scale(0.95);
+      }
+      50% {
+        transform: translateY(50vh) rotate(180deg) scale(1.05);
+      }
+      100% {
+        transform: translateY(-18vh) rotate(360deg) scale(0.95);
+      }
+    }
+
+    .veggie-item:nth-child(1)  { left: 4%;  width: 56px; animation-duration: 24s; animation-delay: 0s; }
+    .veggie-item:nth-child(2)  { left: 14%; width: 46px; animation-duration: 29s; animation-delay: -6s; }
+    .veggie-item:nth-child(3)  { left: 25%; width: 62px; animation-duration: 26s; animation-delay: -12s; }
+    .veggie-item:nth-child(4)  { left: 37%; width: 48px; animation-duration: 31s; animation-delay: -4s; }
+    .veggie-item:nth-child(5)  { left: 49%; width: 58px; animation-duration: 23s; animation-delay: -15s; }
+    .veggie-item:nth-child(6)  { left: 61%; width: 50px; animation-duration: 28s; animation-delay: -9s; }
+    .veggie-item:nth-child(7)  { left: 73%; width: 64px; animation-duration: 25s; animation-delay: -2s; }
+    .veggie-item:nth-child(8)  { left: 84%; width: 46px; animation-duration: 30s; animation-delay: -11s; }
+    .veggie-item:nth-child(9)  { left: 92%; width: 54px; animation-duration: 27s; animation-delay: -7s; }
+    .veggie-item:nth-child(10) { left: 19%; width: 52px; animation-duration: 32s; animation-delay: -18s; }
+    .veggie-item:nth-child(11) { left: 68%; width: 48px; animation-duration: 26s; animation-delay: -20s; }
+    .veggie-item:nth-child(12) { left: 80%; width: 56px; animation-duration: 29s; animation-delay: -14s; }
+
+    /* ==================== ANIMATED ICON KEYFRAMES ==================== */
+    .anim-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .anim-pulse {
+      animation: iconPulse 2.4s ease-in-out infinite;
+    }
+
+    .anim-bounce {
+      animation: iconBounce 2.2s ease-in-out infinite;
+    }
+
+    .anim-wiggle {
+      animation: iconWiggle 2.8s ease-in-out infinite;
+    }
+
+    .anim-spin-slow {
+      animation: iconSpinSlow 10s linear infinite;
+    }
+
+    .anim-float {
+      animation: iconFloat 3s ease-in-out infinite;
+    }
+
+    @keyframes iconPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.14); }
+    }
+
+    @keyframes iconBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes iconWiggle {
+      0%, 100% { transform: rotate(0deg); }
+      15% { transform: rotate(-10deg); }
+      30% { transform: rotate(10deg); }
+      45% { transform: rotate(-6deg); }
+      60% { transform: rotate(6deg); }
+      75% { transform: rotate(0deg); }
+    }
+
+    @keyframes iconSpinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(4deg); }
+    }
+
+    /* ==================== LAYOUT & HEADER ==================== */
+    .page-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 20px;
+      max-width: 1160px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--green-dark);
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1.5px solid #c9e3d3;
+      background: #ffffff;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.06rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+      flex-shrink: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--green-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .lang-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 6px 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .lang-select {
+      border: none;
+      background: transparent;
+      color: var(--green-dark);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+      outline: none;
+      max-width: 142px;
+    }
+
+    .lang-status {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-align: right;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px 6px;
+    }
+
+    .lang-status:empty {
+      display: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: #1ea852;
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(30, 168, 82, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background: #178e44;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--green-dark);
+      border: 1.5px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--green-light);
+      background: var(--green-soft);
+    }
+
+    /* ==================== HERO SECTION ==================== */
+    .hero {
+      padding: 50px 0 40px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      border: 1px solid #bce2ca;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.15rem);
+      line-height: 1.15;
+      font-weight: 800;
+      color: var(--green-dark);
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: var(--green-primary);
+    }
+
+    .hero p.lead {
+      font-size: 1.03rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .highlight-chip {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    /* ==================== CARDS & SECTIONS ==================== */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .card-header h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px dashed #e3eee7;
+    }
+
+    .info-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .info-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .info-val {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-main);
+      word-break: break-word;
+    }
+
+    .info-val a {
+      color: var(--green-primary);
+      text-decoration: none;
+    }
+
+    .info-val a:hover {
+      text-decoration: underline;
+    }
+
+    section.block {
+      padding: 42px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .section-head h2 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .variety-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .variety-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      border: 1px solid #bce2ca;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .produce-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .produce-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .produce-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .produce-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      margin: 10px 0 6px;
+    }
+
+    .produce-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* ==================== LOCATION & LIVE GPS BOX ==================== */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .gps-box {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 14px;
+      background: var(--green-soft);
+      border: 1px solid #bce2ca;
+      font-size: 0.86rem;
+      color: var(--green-dark);
+    }
+
+    .gps-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 360px;
+      height: 100%;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      background: #e6efe9;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    /* ==================== FOOTER & FLOATING WHATSAPP ==================== */
+    footer {
+      margin-top: 36px;
+      background: var(--green-dark);
+      color: #e4f1e9;
+      padding: 32px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner a {
+      color: #8be6ae;
+      text-decoration: none;
+    }
+
+    .floating-wa {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #1ea852;
+      color: #ffffff;
+      padding: 13px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(20, 125, 58, 0.38);
+      animation: iconBounce 2.6s ease-in-out infinite;
+    }
+
+    .floating-wa:hover {
+      background: #168c42;
+    }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+      .highlights {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav-inner {
+        flex-wrap: wrap;
+      }
+      .brand-text strong {
+        font-size: 0.98rem;
+      }
+      .brand-text span {
+        display: none;
+      }
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .lang-wrap {
+        flex: 1;
+        justify-content: space-between;
+      }
+      .lang-select {
+        max-width: 100%;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== ANIMATED VEGETABLE BACKGROUND ==================== -->
+  <div class="veggie-bg" aria-hidden="true">
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <circle cx="32" cy="36" r="22" fill="#e53935"/>
+      <path d="M32 10c-3 4-8 5-12 4 4 3 7 6 8 10 2-3 3-4 4-4s2 1 4 4c1-4 4-7 8-10-4 1-9 0-12-4z" fill="#2e7d32"/>
+      <ellipse cx="25" cy="31" rx="4" ry="7" transform="rotate(-20 25 31)" fill="#ff8a80" opacity="0.55"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <path d="M16 48 L44 16 C48 12 54 18 50 22 L22 52 C18 56 12 52 16 48 Z" fill="#fb8c00"/>
+      <path d="M48 16 L56 8 M50 18 L59 15 M47 14 L52 6" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <path d="M44 16 C52 24 50 42 36 50 C24 57 12 50 14 38 C16 26 30 22 44 16 Z" fill="#6a1b9a"/>
+      <path d="M43 16 L51 9 M45 18 L54 15 M42 14 L47 7" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <path d="M16 46 C26 48 42 36 48 18" fill="none" stroke="#2e7d32" stroke-width="8" stroke-linecap="round"/>
+      <path d="M48 18 L54 11" stroke="#5d4037" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <path d="M32 14 C20 24 14 34 16 44 C18 52 24 55 32 55 C40 55 46 52 48 44 C50 34 44 24 32 14 Z" fill="#ab47bc"/>
+      <path d="M32 14 L32 8" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <ellipse cx="32" cy="34" rx="22" ry="15" transform="rotate(-15 32 34)" fill="#c68b59"/>
+      <circle cx="24" cy="31" r="1.8" fill="#8d5b32"/>
+      <circle cx="38" cy="37" r="1.8" fill="#8d5b32"/>
+      <circle cx="34" cy="27" r="1.5" fill="#8d5b32"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <circle cx="32" cy="34" r="20" fill="#43a047"/>
+      <path d="M18 28 C24 36 40 36 46 28" fill="none" stroke="#81c784" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M20 40 C26 46 38 46 44 40" fill="none" stroke="#81c784" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <rect x="15" y="20" width="34" height="30" rx="12" fill="#2e7d32"/>
+      <path d="M32 20 L32 12" stroke="#1b5e20" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <circle cx="32" cy="36" r="21" fill="#ef5350"/>
+      <path d="M32 12 L25 18 L32 16 L39 18 Z" fill="#2e7d32"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <path d="M18 46 L42 18 C46 14 52 19 48 23 L24 50 C20 54 14 50 18 46 Z" fill="#ff7043"/>
+      <path d="M47 18 L55 11" stroke="#388e3c" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <path d="M43 17 C50 25 48 41 35 49 C24 55 14 49 16 38 C18 27 30 23 43 17 Z" fill="#7b1fa2"/>
+      <path d="M44 16 L51 10" stroke="#2e7d32" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="veggie-item" viewBox="0 0 64 64">
+      <path d="M14 44 C18 22 36 14 50 16 C48 32 38 48 14 44 Z" fill="#66bb6a"/>
+      <path d="M16 42 L46 18" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- ==================== MAIN PAGE CONTENT ==================== -->
+  <div class="page-content">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+        <a href="#" class="brand">
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='100' fill='%23ffffff'/%3E%3Ccircle cx='100' cy='100' r='74' fill='none' stroke='%231b3d2d' stroke-width='5'/%3E%3Ccircle cx='100' cy='100' r='68' fill='none' stroke='%231b3d2d' stroke-width='2'/%3E%3Cg stroke='%231b3d2d' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M44 128c-8-7-10-16-6-23 5 4 11 5 17 4-4 7-7 13-11 19z' fill='%23789c52'/%3E%3Cpath d='M134 134c9 3 18 1 24-5-6-3-12-3-18 0-3 2-5 3-6 5z' fill='%23789c52'/%3E%3Cpath d='M140 140c7 5 15 6 22 3-5-4-11-5-17-4-2 0-4 1-5 1z' fill='%23789c52'/%3E%3Cpath d='M110 82c-4-12-2-25 6-34 3 9 2 19-2 28 5-7 11-12 18-15-2 9-7 17-14 23' fill='%2388b05c'/%3E%3Cpath d='M84 52c-5-8-6-18-3-26 5 7 7 16 6 25 3-7 8-13 14-17-2 8-6 15-12 20' fill='%2388b05c'/%3E%3Cpath d='M78 46c-8-4-17-6-25-5 6 5 13 8 21 9-7-1-14 0-20 3 7 3 15 3 22 1' fill='%2388b05c'/%3E%3Cpath d='M84 52c-16 14-26 32-25 52 1 18 12 29 28 31 14 1 25-7 29-20 4-14-1-34-14-50-5-7-11-11-18-13z' fill='%23b55868'/%3E%3Cpath d='M84 52c-10 18-14 38-11 58 2 11 7 20 14 25' fill='none'/%3E%3Cpath d='M88 54c-3 21-2 43 4 63 3 9 8 15 13 18' fill='none'/%3E%3Cpath d='M93 58c4 19 10 38 19 54' fill='none'/%3E%3Cpath d='M75 116c-2 10 2 18 11 19' fill='none' stroke='%23e39cb0' stroke-width='4'/%3E%3Cpath d='M88 135v8m4-8v9m4-9v7' fill='none'/%3E%3Cpath d='M127 84c-14 3-26 14-31 28-5 14 1 28 14 33 13 5 29-1 38-14 9-13 10-29 2-40-5-6-13-8-21-7z' fill='%23d49e4b'/%3E%3Cpath d='M116 96c-5 4-8 9-9 15' fill='none' stroke='%23f2ca82' stroke-width='3.5'/%3E%3Ccircle cx='112' cy='128' r='1.4' fill='%231b3d2d' stroke='none'/%3E%3Ccircle cx='126' cy='102' r='1.4' fill='%231b3d2d' stroke='none'/%3E%3Ccircle cx='135' cy='119' r='1.4' fill='%231b3d2d' stroke='none'/%3E%3Ccircle cx='121' cy='136' r='1.2' fill='%231b3d2d' stroke='none'/%3E%3C/g%3E%3C/svg%3E"
+            alt="Hari Hara Traders Wholesale Onion and Potato Logo"
+            class="brand-logo anim-icon anim-bounce"
+          />
+          <div class="brand-text">
+            <strong>HARI HARA TRADERS</strong>
+            <span>Wholesale Onions &amp; Potatoes • Visakhapatnam</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#produce">Varieties</a></li>
+          <li><a href="#supply">Supply</a></li>
+          <li><a href="#location">Location</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <label class="lang-wrap" for="indianLangSelect" title="Select Indian Language">
+            <span class="anim-icon anim-pulse" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </span>
+            <select id="indianLangSelect" class="lang-select" aria-label="Select Indian Language">
+              <option value="en" selected>English</option>
+              <option value="te">తెలుగు (Telugu)</option>
+              <option value="hi">हिन्दी (Hindi)</option>
+              <option value="ta">தமிழ் (Tamil)</option>
+              <option value="kn">ಕನ್ನಡ (Kannada)</option>
+              <option value="ml">മലയാളം (Malayalam)</option>
+              <option value="mr">मराठी (Marathi)</option>
+              <option value="gu">ગુજરાતી (Gujarati)</option>
+              <option value="bn">বাংলা (Bengali)</option>
+              <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+              <option value="or">ଓଡ଼ିଆ (Odia)</option>
+              <option value="as">অসমীয়া (Assamese)</option>
+              <option value="ur">اردو (Urdu)</option>
+              <option value="mai">मैथिली (Maithili)</option>
+              <option value="sat">ᱥᱟᱱᱛᱟᱲᱤ (Santali)</option>
+              <option value="ks">کٲشُر (Kashmiri)</option>
+              <option value="ne">नेपाली (Nepali)</option>
+              <option value="kok">कोंकणी (Konkani)</option>
+              <option value="sd">سنڌي (Sindhi)</option>
+              <option value="doi">डोगरी (Dogri)</option>
+              <option value="mni">ꯃꯤꯇꯩꯂꯣꯟ (Manipuri)</option>
+              <option value="brx">बड़ो (Bodo)</option>
+            </select>
+          </label>
+
+          <a
+            class="btn btn-whatsapp"
+            target="_blank"
+            rel="noopener"
+            href="https://wa.me/919100961424?text=Hello%20Hari%20Hara%20Traders%2C%20I%20would%20like%20to%20enquire%20about%20wholesale%20onion%20and%20potato%20varieties%2C%20order%20supply%2C%20and%20bulk%2Fregular%20price%20concessions."
+          >
+            <span class="anim-icon anim-wiggle" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26C2.17 6.46 6.62 2.01 12.08 2.01c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.45 9.9-9.89 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+            </span>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+      <div id="translateStatus" class="lang-status" aria-live="polite"></div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">
+            <span class="anim-icon anim-pulse" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#1b6b3a">
+                <circle cx="12" cy="12" r="8"/>
+              </svg>
+            </span>
+            20+ Years Experience • Wholesale Onions &amp; Potatoes
+          </div>
+
+          <h1>Wholesale <span>Onions &amp; Potatoes</span> in Various Varieties</h1>
+
+          <p class="lead">
+            Backed by <strong>20 years of wholesale trading experience</strong> in onions and potatoes across multiple varieties, serving <strong>colleges, hostels, restaurants, and hotels in Visakhapatnam</strong>, supplying on order basis from Visakhapatnam to <strong>Tuni, Narasipatnam, Vizianagaram, and Araku</strong> and other locations in <strong>Anakapalli, Visakhapatnam, and Vizianagaram districts</strong>, with <strong>price concessions on regular business and bulk orders</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-whatsapp"
+              target="_blank"
+              rel="noopener"
+              href="https://wa.me/919100961424?text=Hello%20Hari%20Hara%20Traders%2C%20I%20would%20like%20to%20enquire%20about%20wholesale%20onion%20and%20potato%20varieties%2C%20order%20supply%2C%20and%20bulk%2Fregular%20price%20concessions."
+            >
+              <span class="anim-icon anim-wiggle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26C2.17 6.46 6.62 2.01 12.08 2.01c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.45 9.9-9.89 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                </svg>
+              </span>
+              Chat on WhatsApp
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+              About Our Business
+            </a>
+          </div>
+
+          <div class="highlights">
+            <div class="highlight-chip">
+              <span class="anim-icon anim-spin-slow" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+              </span>
+              20+ Years Experience
+            </div>
+
+            <div class="highlight-chip">
+              <span class="anim-icon anim-float" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e58a17" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </span>
+              Onion &amp; Potato Varieties • Bulk Concessions
+            </div>
+
+            <div class="highlight-chip">
+              <span class="anim-icon anim-bounce" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 3h15v13H1z"/>
+                  <path d="M16 8h4l3 3v5h-7V8z"/>
+                  <circle cx="5.5" cy="18.5" r="2.5"/>
+                  <circle cx="18.5" cy="18.5" r="2.5"/>
+                </svg>
+              </span>
+              Hotels, Hostels, Colleges • Tuni, Araku, Vizianagaram
+            </div>
+          </div>
+        </div>
+
+        <!-- OWNER & SHOP DETAILS CARD -->
+        <aside class="card" aria-label="Business and Owner Details">
+          <div class="card-header">
+            <h2>
+              <span class="anim-icon anim-pulse" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </span>
+              Proprietor &amp; Contact
+            </h2>
+          </div>
+
+          <div class="info-row">
+            <span class="anim-icon anim-bounce" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="m17 11 2 2 4-4"/>
+              </svg>
+            </span>
+            <div>
+              <div class="info-label">Owner</div>
+              <div class="info-val">N. DEEKSHIT</div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <span class="anim-icon anim-wiggle" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1ea852" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </span>
+            <div>
+              <div class="info-label">Phone / WhatsApp</div>
+              <div class="info-val"><a href="tel:+919100961424">+91 91009 61424</a></div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <span class="anim-icon anim-float" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e58a17" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </span>
+            <div>
+              <div class="info-label">Email ID</div>
+              <div class="info-val"><a href="mailto:hariharatraders43@gmail.com">hariharatraders43@gmail.com</a></div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <span class="anim-icon anim-bounce" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <div>
+              <div class="info-label">Shop Address</div>
+              <div class="info-val">Shop No. 10, Gnanapuram Wholesale Vegetable Market, Visakhapatnam – 530004</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT OUR BUSINESS -->
+    <section id="about" class="block">
+      <div class="container">
+        <div class="section-head">
+          <h2>
+            <span class="anim-icon anim-pulse" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </span>
+            About Hari Hara Traders
+          </h2>
+          <p>20 years experience, Tuni–Narasipatnam–Vizianagaram–Araku supply &amp; bulk concessions</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3 style="font-size:1.18rem; font-weight:800; color:var(--green-dark); margin-bottom:10px;">
+              20 Years of Wholesale Onion &amp; Potato Expertise
+            </h3>
+            <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:12px;">
+              With <strong>20 years of experience</strong> in this business, <strong>Hari Hara Traders</strong>—led by proprietor <strong>N. Deekshit</strong> at <strong>Shop No. 10, Gnanapuram Wholesale Vegetable Market, Visakhapatnam</strong>—specializes in wholesale <strong>onions</strong> and <strong>potatoes</strong> across multiple varieties to match diverse cooking needs, texture preferences, and storage demands.
+            </p>
+            <p style="color:var(--text-muted); font-size:0.95rem;">
+              We serve <strong>colleges, hostels, restaurants, and hotels in Visakhapatnam</strong> and supply on order basis from Visakhapatnam to <strong>Tuni, Narasipatnam, Vizianagaram, and Araku</strong> as well as other locations in <strong>Anakapalli, Visakhapatnam, and Vizianagaram districts</strong>, offering <strong>price concessions on regular business and bulk orders</strong>.
+            </p>
+            <div class="variety-tags">
+              <span class="variety-pill">Red Onions</span>
+              <span class="variety-pill">Nasik / Garva Onions</span>
+              <span class="variety-pill">White Onions</span>
+              <span class="variety-pill">Sambar / Small Onions</span>
+              <span class="variety-pill">Agra / Fresh Potatoes</span>
+              <span class="variety-pill">Indore &amp; Cold-Storage Potatoes</span>
+              <span class="variety-pill">Chipsona &amp; Baby Potatoes</span>
+            </div>
+          </div>
+
+          <div id="supply" class="card">
+            <h3 style="font-size:1.12rem; font-weight:800; color:var(--green-dark); margin-bottom:14px;">
+              Supply Routes &amp; Price Concessions
+            </h3>
+            <div class="info-row">
+              <span class="anim-icon anim-bounce" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m9 12 2 2 4-4"/>
+                  <circle cx="12" cy="12" r="9"/>
+                </svg>
+              </span>
+              <div>
+                <div class="info-label">Price Concessions on Regular &amp; Bulk Orders</div>
+                <div class="info-val">Special wholesale price concessions for regular business and bulk orders</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="anim-icon anim-float" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e58a17" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </span>
+              <div>
+                <div class="info-label">Colleges, Hostels, Hotels &amp; Restaurants</div>
+                <div class="info-val">Reliable onion &amp; potato variety supply for Visakhapatnam institutions &amp; kitchens</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="anim-icon anim-wiggle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <div class="info-label">Order-Based District Supply</div>
+                <div class="info-val">Visakhapatnam to Tuni, Narasipatnam, Vizianagaram, Araku &amp; Anakapalli, Visakhapatnam, Vizianagaram dists</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONION & POTATO VARIETIES -->
+    <section id="produce" class="block">
+      <div class="container">
+        <div class="section-head">
+          <h2>
+            <span class="anim-icon anim-float" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </span>
+            Onion &amp; Potato Varieties We Deal In
+          </h2>
+          <p>Distinct varieties matched to retail demand, hotels, and bulk kitchens</p>
+        </div>
+
+        <div class="produce-grid">
+          <div class="produce-card">
+            <span class="anim-icon anim-bounce" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 48 48">
+                <path d="M24 9 C15 17 11 24 12 32 C13 38 18 40 24 40 C30 40 35 38 36 32 C37 24 33 17 24 9 Z" fill="#ab47bc"/>
+                <path d="M24 9 L24 5" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <h3>Red &amp; Nasik Onions</h3>
+            <p>Firm red and Nasik-style onions preferred for everyday retail sales, gravies, and curries.</p>
+          </div>
+
+          <div class="produce-card">
+            <span class="anim-icon anim-float" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 48 48">
+                <path d="M24 10 C16 17 13 24 14 31 C15 37 19 39 24 39 C29 39 33 37 34 31 C35 24 32 17 24 10 Z" fill="#ce93d8"/>
+                <circle cx="15" cy="34" r="5" fill="#9c27b0"/>
+              </svg>
+            </span>
+            <h3>White &amp; Sambar Onions</h3>
+            <p>Mild white onions and small sambar/shallot onions suited for restaurants, pickles, and traditional dishes.</p>
+          </div>
+
+          <div class="produce-card">
+            <span class="anim-icon anim-wiggle" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 48 48">
+                <ellipse cx="24" cy="25" rx="16" ry="11" transform="rotate(-14 24 25)" fill="#c68b59"/>
+                <circle cx="19" cy="23" r="1.4" fill="#8d5b32"/>
+                <circle cx="29" cy="27" r="1.4" fill="#8d5b32"/>
+              </svg>
+            </span>
+            <h3>Agra, Indore &amp; Cold-Storage Potatoes</h3>
+            <p>Multiple potato varieties graded for daily household sales, curries, biryanis, and bulk catering.</p>
+          </div>
+
+          <div class="produce-card">
+            <span class="anim-icon anim-pulse" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 48 48">
+                <ellipse cx="22" cy="26" rx="12" ry="8" transform="rotate(-12 22 26)" fill="#d49a6a"/>
+                <ellipse cx="31" cy="22" rx="8" ry="6" transform="rotate(10 31 22)" fill="#b87d4b"/>
+              </svg>
+            </span>
+            <h3>Chipsona &amp; Baby Potatoes</h3>
+            <p>Selected varieties for crisp frying, snacks, roast preparations, and specialty menu items.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section id="location" class="block">
+      <div class="container">
+        <div class="section-head">
+          <h2>
+            <span class="anim-icon anim-bounce" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1b6b3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            Location
+          </h2>
+          <p>Hari Hara Traders ( Onion, Potato , etc ) • Gnanapuram Wholesale Vegetable Market, Visakhapatnam</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="card">
+            <h3 style="font-size:1.12rem; font-weight:800; color:var(--green-dark); margin-bottom:8px;">
+              Hari Hara Traders ( Onion, Potato , etc )
+            </h3>
+            <p style="font-size:0.94rem; color:var(--text-main); font-weight:600;">
+              Shop No. 10, Gnanapuram Wholesale Vegetable Market,<br />
+              Visakhapatnam – 530004, Andhra Pradesh
+            </p>
+
+            <div class="gps-box">
+              <strong>Exact GPS Coordinates:</strong> 17.7170472° N, 83.2883856° E (Zoom 19z)<br />
+              <span id="gpsStatus" style="display:block; margin-top:4px; color:var(--text-muted);">
+                Tap below to calculate turn-by-turn directions from your current GPS location.
+              </span>
+              <div class="gps-actions">
+                <button type="button" class="btn btn-whatsapp" id="btnLiveGps" style="padding:10px 14px; font-size:0.86rem;">
+                  Get Live GPS Directions
+                </button>
+                <a
+                  class="btn btn-outline"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://www.google.com/maps/place/Hari+Hara+Traders+(+Onion,+Potato+,+etc+)/@17.7173752,83.2881614,19z/data=!4m6!3m5!1s0x3a3943c78ee85c3f:0x2c5695aabf18c36c!8m2!3d17.7170472!4d83.2883856!16s%2Fg%2F11lmmc58vj?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                  style="padding:10px 14px; font-size:0.86rem;"
+                >
+                  Open in Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              title="Hari Hara Traders ( Onion, Potato , etc ) - Google Maps Location"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=17.7170472,83.2883856&z=19&output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <strong>HARI HARA TRADERS</strong> • Proprietor: N. Deekshit<br />
+          Shop No. 10, Gnanapuram Wholesale Vegetable Market, Visakhapatnam – 530004
+        </div>
+        <div>
+          Phone: <a href="tel:+919100961424">+91 91009 61424</a> •
+          Email: <a href="mailto:hariharatraders43@gmail.com">hariharatraders43@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a
+    class="floating-wa"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with Hari Hara Traders on WhatsApp"
+    href="https://wa.me/919100961424?text=Hello%20Hari%20Hara%20Traders%2C%20I%20would%20like%20to%20enquire%20about%20wholesale%20onion%20and%20potato%20varieties%2C%20order%20supply%2C%20and%20bulk%2Fregular%20price%20concessions."
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26C2.17 6.46 6.62 2.01 12.08 2.01c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.45 9.9-9.89 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    WhatsApp Order
+  </a>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var STORAGE_KEY = 'harihara_preferred_lang_v1';
+
+      var LANGUAGE_META = {
+        en: { dir: 'ltr', label: 'English' },
+        te: { dir: 'ltr', label: 'తెలుగు (Telugu)' },
+        hi: { dir: 'ltr', label: 'हिन्दी (Hindi)' },
+        ta: { dir: 'ltr', label: 'தமிழ் (Tamil)' },
+        kn: { dir: 'ltr', label: 'ಕನ್ನಡ (Kannada)' },
+        ml: { dir: 'ltr', label: 'മലയാളം (Malayalam)' },
+        mr: { dir: 'ltr', label: 'मराठी (Marathi)' },
+        gu: { dir: 'ltr', label: 'ગુજરાતી (Gujarati)' },
+        bn: { dir: 'ltr', label: 'বাংলা (Bengali)' },
+        pa: { dir: 'ltr', label: 'ਪੰਜਾਬੀ (Punjabi)' },
+        or: { dir: 'ltr', label: 'ଓଡ଼ିଆ (Odia)' },
+        as: { dir: 'ltr', label: 'অসমীয়া (Assamese)' },
+        ur: { dir: 'rtl', label: 'اردو (Urdu)' },
+        mai: { dir: 'ltr', label: 'मैथिली (Maithili)' },
+        sat: { dir: 'ltr', label: 'ᱥᱟᱱᱛᱟᱲᱤ (Santali)' },
+        ks: { dir: 'rtl', label: 'کٲشُر (Kashmiri)' },
+        ne: { dir: 'ltr', label: 'नेपाली (Nepali)' },
+        kok: { dir: 'ltr', label: 'कोंकणी (Konkani)' },
+        sd: { dir: 'rtl', label: 'سنڌي (Sindhi)' },
+        doi: { dir: 'ltr', label: 'डोगरी (Dogri)' },
+        mni: { dir: 'ltr', label: 'ꯃꯤꯇꯩꯂꯣꯟ (Manipuri)' },
+        brx: { dir: 'ltr', label: 'बड़ो (Bodo)' }
+      };
+
+      var BASE_STRINGS = {
+        pageTitle: 'Hari Hara Traders | Wholesale Onions & Potatoes — Gnanapuram, Visakhapatnam',
+        brandName: 'HARI HARA TRADERS',
+        brandSub: 'Wholesale Onions & Potatoes • Visakhapatnam',
+        navAbout: 'About',
+        navProduce: 'Varieties',
+        navSupply: 'Supply',
+        navLocation: 'Location',
+        waEnquiry: 'WhatsApp',
+        pillBadge: '20+ Years Experience • Wholesale Onions & Potatoes',
+        heroTitleHtml: 'Wholesale <span>Onions &amp; Potatoes</span> in Various Varieties',
+        heroLead: 'Backed by <strong>20 years of wholesale trading experience</strong> in onions and potatoes across multiple varieties, serving <strong>colleges, hostels, restaurants, and hotels in Visakhapatnam</strong>, supplying on order basis from Visakhapatnam to <strong>Tuni, Narasipatnam, Vizianagaram, and Araku</strong> and other locations in <strong>Anakapalli, Visakhapatnam, and Vizianagaram districts</strong>, with <strong>price concessions on regular business and bulk orders</strong>.',
+        heroWaCta: 'Chat on WhatsApp',
+        heroAboutCta: 'About Our Business',
+        chipExp: '20+ Years Experience',
+        chipGrades: 'Onion & Potato Varieties • Bulk Concessions',
+        chipClients: 'Hotels, Hostels, Colleges • Tuni, Araku, Vizianagaram',
+        ownerCardTitle: 'Proprietor & Contact',
+        ownerLabel: 'Owner',
+        ownerName: 'N. DEEKSHIT',
+        phoneLabel: 'Phone / WhatsApp',
+        emailLabel: 'Email ID',
+        addressLabel: 'Shop Address',
+        aboutTitle: 'About Hari Hara Traders',
+        aboutSub: '20 years experience, Tuni–Narasipatnam–Vizianagaram–Araku supply & bulk concessions',
+        aboutCardTitle: '20 Years of Wholesale Onion & Potato Expertise',
+        aboutP1: 'With <strong>20 years of experience</strong> in this business, <strong>Hari Hara Traders</strong>—led by proprietor <strong>N. Deekshit</strong> at <strong>Shop No. 10, Gnanapuram Wholesale Vegetable Market, Visakhapatnam</strong>—specializes in wholesale <strong>onions</strong> and <strong>potatoes</strong> across multiple varieties to match diverse cooking needs, texture preferences, and storage demands.',
+        aboutP2: 'We serve <strong>colleges, hostels, restaurants, and hotels in Visakhapatnam</strong> and supply on order basis from Visakhapatnam to <strong>Tuni, Narasipatnam, Vizianagaram, and Araku</strong> as well as other locations in <strong>Anakapalli, Visakhapatnam, and Vizianagaram districts</strong>, offering <strong>price concessions on regular business and bulk orders</strong>.',
+        tagRedOnion: 'Red Onions',
+        tagNasikOnion: 'Nasik / Garva Onions',
+        tagWhiteOnion: 'White Onions',
+        tagSambarOnion: 'Sambar / Small Onions',
+        tagAgraPotato: 'Agra / Fresh Potatoes',
+        tagIndorePotato: 'Indore & Cold-Storage Potatoes',
+        tagChipsonaPotato: 'Chipsona & Baby Potatoes',
+        supplyCardTitle: 'Supply Routes & Price Concessions',
+        sup1Label: 'Price Concessions on Regular & Bulk Orders',
+        sup1Val: 'Special wholesale price concessions for regular business and bulk orders',
+        sup2Label: 'Colleges, Hostels, Hotels & Restaurants',
+        sup2Val: 'Reliable onion & potato variety supply for Visakhapatnam institutions & kitchens',
+        sup3Label: 'Order-Based District Supply',
+        sup3Val: 'Visakhapatnam to Tuni, Narasipatnam, Vizianagaram, Araku & Anakapalli, Visakhapatnam, Vizianagaram dists',
+        produceTitle: 'Onion & Potato Varieties We Deal In',
+        produceSub: 'Distinct varieties matched to retail demand, hotels, and bulk kitchens',
+        p1Title: 'Red & Nasik Onions',
+        p1Desc: 'Firm red and Nasik-style onions preferred for everyday retail sales, gravies, and curries.',
+        p2Title: 'White & Sambar Onions',
+        p2Desc: 'Mild white onions and small sambar/shallot onions suited for restaurants, pickles, and traditional dishes.',
+        p3Title: 'Agra, Indore & Cold-Storage Potatoes',
+        p3Desc: 'Multiple potato varieties graded for daily household sales, curries, biryanis, and bulk catering.',
+        p4Title: 'Chipsona & Baby Potatoes',
+        p4Desc: 'Selected varieties for crisp frying, snacks, roast preparations, and specialty menu items.',
+        locationTitle: 'Location',
+        locationSub: 'Hari Hara Traders ( Onion, Potato , etc ) • Gnanapuram Wholesale Vegetable Market, Visakhapatnam',
+        locShopTitle: 'Hari Hara Traders ( Onion, Potato , etc )',
+        locAddrHtml: 'Shop No. 10, Gnanapuram Wholesale Vegetable Market,<br />Visakhapatnam – 530004, Andhra Pradesh',
+        gpsCoordsPrefix: 'Exact GPS Coordinates:',
+        gpsCoordsValue: '17.7170472° N, 83.2883856° E (Zoom 19z)',
+        gpsDefaultNote: 'Tap below to calculate turn-by-turn directions from your current GPS location.',
+        btnGps: 'Get Live GPS Directions',
+        btnMaps: 'Open in Google Maps',
+        footerLeftHtml: '<strong>HARI HARA TRADERS</strong> • Proprietor: N. Deekshit<br />Shop No. 10, Gnanapuram Wholesale Vegetable Market, Visakhapatnam – 530004',
+        footerContactPrefix: 'Phone:',
+        footerEmailPrefix: 'Email:',
+        waFloat: 'WhatsApp Order',
+        waAriaLabel: 'Chat with Hari Hara Traders on WhatsApp',
+        waMsg: 'Hello Hari Hara Traders, I would like to enquire about wholesale onion and potato varieties, order supply, and bulk/regular price concessions.',
+        gpsNotSupported: 'GPS not supported in this browser. Opening Google Maps directions...',
+        gpsDetecting: 'Detecting your current GPS location...',
+        gpsLocked: 'Location locked ({origin}). Opening directions...',
+        gpsDenied: 'Location permission declined. Opening standard Google Maps directions...',
+        statusText: ''
+      };
+
+      // Preloaded dictionary covering all 22 Eighth Schedule Indian languages + English
+      var PRELOADED_TRANSLATIONS = {
+        en: {},
+        te: {
+          pageTitle: 'హరి హర ట్రేడర్స్ | హోల్‌సేల్ ఉల్లి & బంగాళాదుంపలు — జ్ఞానాపురం, విశాఖపట్నం',
+          brandName: 'హరి హర ట్రేడర్స్',
+          brandSub: 'హోల్‌సేల్ ఉల్లి & బంగాళాదుంపలు • విశాఖపట్నం',
+          navAbout: 'వివరాలు',
+          navProduce: 'రకాలు',
+          navSupply: 'సరఫరా',
+          navLocation: 'చిరునామా',
+          waEnquiry: 'వాట్సాప్',
+          pillBadge: '20+ సం. అనుభవం • హోల్‌సేల్ ఉల్లి & బంగాళాదుంపలు',
+          heroTitleHtml: 'వివిధ రకాల <span>ఉల్లి &amp; బంగాళాదుంపల</span> హోల్‌సేల్ సరఫరా',
+          heroLead: 'ఉల్లి మరియు బంగాళాదుంపల వివిధ రకాలలో <strong>20 సంవత్సరాల హోల్‌సేల్ అనుభవంతో</strong>, <strong>విశాఖపట్నంలోని కళాశాలలు, హాస్టళ్లు, రెస్టారెంట్లు, హోటళ్లకు</strong> మరియు విశాఖపట్నం నుండి <strong>తుని, నర్సీపట్నం, విజయనగరం, అరకు</strong> మరియు <strong>అనకాపల్లి, విశాఖపట్నం, విజయనగరం</strong> జిల్లాలలోని ఇతర ప్రాంతాలకు ఆర్డర్ పై సరఫరా చేస్తాము. రెగ్యులర్ వ్యాపార మరియు బల్క్ ఆర్డర్లపై ధరలో తగ్గింపు ఇస్తాము.',
+          heroWaCta: 'వాట్సాప్‌లో మాట్లాడండి',
+          heroAboutCta: 'మా వ్యాపారం గురించి',
+          chipExp: '20+ సం. అనుభవం',
+          chipGrades: 'ఉల్లి & బంగాళాదుంప రకాలు • బల్క్ తగ్గింపు',
+          chipClients: 'హోటళ్లు, హాస్టళ్లు, కళాశాలలు • తుని, అరకు, విజయనగరం',
+          ownerCardTitle: 'యజమాని & సంప్రదింపు',
+          ownerLabel: 'యజమాని',
+          ownerName: 'N. దీక్షిత్',
+          phoneLabel: 'ఫోన్ / వాట్సాప్',
+          emailLabel: 'ఈమెయిల్ ఐడీ',
+          addressLabel: 'దుకాణ చిరునామా',
+          aboutTitle: 'హరి హర ట్రేడర్స్ గురించి',
+          aboutSub: '20 సం. అనుభవం, తుని–నర్సీపట్నం–విజయనగరం–అరకు సరఫరా & బల్క్ ధర రాయితీలు',
+          aboutCardTitle: '20 సంవత్సరాల హోల్‌సేల్ ఉల్లి & బంగాళాదుంప అనుభవం',
+          aboutP1: '<strong>20 సంవత్సరాల అనుభవంతో</strong>, <strong>హరి హర ట్రేడర్స్</strong> (యజమాని <strong>N. దీక్షిత్</strong>, షాప్ నం. 10, జ్ఞానాపురం హోల్‌సేల్ వెజిటబుల్ మార్కెట్, విశాఖపట్నం) వివిధ రకాల <strong>ఉల్లి</strong> మరియు <strong>బంగాళాదుంపలను</strong> హోల్‌సేల్‌గా అందిస్తుంది.',
+          aboutP2: 'విశాఖపట్నంలోని <strong>కళాశాలలు, హాస్టళ్లు, రెస్టారెంట్లు, హోటళ్లతో</strong> పాటు విశాఖపట్నం నుండి <strong>తుని, నర్సీపట్నం, విజయనగరం, అరకు</strong> మరియు <strong>అనకాపల్లి, విశాఖపట్నం, విజయనగరం</strong> జిల్లాలలోని ఇతర ప్రాంతాలకు ఆర్డర్ ఆధారంగా సరఫరా చేస్తాము. రెగ్యులర్ వ్యాపార మరియు బల్క్ ఆర్డర్లపై ధరలో తగ్గింపు ఇస్తాము.',
+          tagRedOnion: 'ఎరుపు ఉల్లిపాయలు',
+          tagNasikOnion: 'నాసిక్ / గర్వ ఉల్లిపాయలు',
+          tagWhiteOnion: 'తెలుపు ఉల్లిపాయలు',
+          tagSambarOnion: 'సాంబార్ / చిన్న ఉల్లిపాయలు',
+          tagAgraPotato: 'ఆగ్రా / తాజా బంగాళాదుంపలు',
+          tagIndorePotato: 'ఇండోర్ & కోల్డ్-స్టోరేజ్ బంగాళాదుంపలు',
+          tagChipsonaPotato: 'చిప్సోనా & బేబీ బంగాళాదుంపలు',
+          supplyCardTitle: 'సరఫరా మార్గాలు & ధర రాయితీలు',
+          sup1Label: 'రెగ్యులర్ & బల్క్ ఆర్డర్లపై ధర తగ్గింపు',
+          sup1Val: 'రెగ్యులర్ వ్యాపార మరియు బల్క్ ఆర్డర్లపై ప్రత్యేక హోల్‌సేల్ ధర తగ్గింపు',
+          sup2Label: 'కళాశాలలు, హాస్టళ్లు, హోటళ్లు & రెస్టారెంట్లు',
+          sup2Val: 'విశాఖపట్నం సంస్థలు మరియు వంటశాలలకు వివిధ ఉల్లి & బంగాళాదుంప రకాల సరఫరా',
+          sup3Label: 'ఆర్డర్ ఆధారంగా జిల్లా సరఫరా',
+          sup3Val: 'విశాఖపట్నం నుండి తుని, నర్సీపట్నం, విజయనగరం, అరకు & అనకాపల్లి, విశాఖపట్నం, విజయనగరం జిల్లాలు',
+          produceTitle: 'మేము అందించే ఉల్లి & బంగాళాదుంప రకాలు',
+          produceSub: 'రిటైల్, హోటళ్లు, హాస్టళ్లు మరియు బల్క్ వంటశాలలకు అనువైన రకాలు',
+          p1Title: 'ఎరుపు & నాసిక్ ఉల్లిపాయలు',
+          p1Desc: 'రోజువారీ రిటైల్ అమ్మకాలు, గ్రేవీలు మరియు కూరలకు అనువైన గట్టి ఎరుపు, నాసిక్ రకం ఉల్లిపాయలు.',
+          p2Title: 'తెలుపు & సాంబార్ ఉల్లిపాయలు',
+          p2Desc: 'రెస్టారెంట్లు, ఊరగాయలు మరియు సంప్రదాయ వంటకాలకు అనువైన తెలుపు, చిన్న సాంబార్ ఉల్లిపాయలు.',
+          p3Title: 'ఆగ్రా, ఇండోర్ & కోల్డ్-స్టోరేజ్ బంగాళాదుంపలు',
+          p3Desc: 'రోజువారీ వినియోగం, కూరలు, బిర్యానీలు మరియు బల్క్ క్యాటరింగ్ కోసం గ్రేడ్ చేసిన బంగాళాదుంప రకాలు.',
+          p4Title: 'చిప్సోనా & బేబీ బంగాళాదుంపలు',
+          p4Desc: 'వేపుళ్లు, స్నాక్స్, రోస్ట్ వంటకాలు మరియు ప్రత్యేక మెనూలకు అనువైన బంగాళాదుంప రకాలు.',
+          locationTitle: 'చిరునామా / లొకేషన్',
+          locationSub: 'హరి హర ట్రేడర్స్ • జ్ఞానాపురం హోల్‌సేల్ వెజిటబుల్ మార్కెట్, విశాఖపట్నం',
+          locShopTitle: 'హరి హర ట్రేడర్స్ (ఉల్లి, బంగాళాదుంప మొదలైనవి)',
+          locAddrHtml: 'షాప్ నం. 10, జ్ఞానాపురం హోల్‌సేల్ వెజిటబుల్ మార్కెట్,<br />విశాఖపట్నం – 530004, ఆంధ్రప్రదేశ్',
+          gpsCoordsPrefix: 'ఖచ్చితమైన GPS కోఆర్డినేట్స్:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (జూమ్ 19z)',
+          gpsDefaultNote: 'మీ ప్రస్తుత GPS స్థానం నుండి దిశలు పొందడానికి క్రింది బటన్‌ను నొక్కండి.',
+          btnGps: 'లైవ్ GPS దిశలు పొందండి',
+          btnMaps: 'గూగుల్ మ్యాప్స్‌లో చూడండి',
+          footerLeftHtml: '<strong>హరి హర ట్రేడర్స్</strong> • యజమాని: N. దీక్షిత్<br />షాప్ నం. 10, జ్ఞానాపురం హోల్‌సేల్ వెజిటబుల్ మార్కెట్, విశాఖపట్నం – 530004',
+          footerContactPrefix: 'ఫోన్:',
+          footerEmailPrefix: 'ఈమెయిల్:',
+          waFloat: 'వాట్సాప్ ఆర్డర్',
+          waAriaLabel: 'వాట్సాప్‌లో హరి హర ట్రేడర్స్‌తో మాట్లాడండి',
+          waMsg: 'నమస్కారం హరి హర ట్రేడర్స్, ఉల్లి మరియు బంగాళాదుంప హోల్‌సేల్ రేట్లు, ఆర్డర్ సరఫరా మరియు బల్క్/రెగ్యులర్ ధర తగ్గింపు గురించి తెలుసుకోవాలనుకుంటున్నాను.',
+          gpsNotSupported: 'ఈ బ్రౌజర్‌లో GPS సపోర్ట్ లేదు. గూగుల్ మ్యాప్స్ దిశలను తెరుస్తున్నాము...',
+          gpsDetecting: 'మీ ప్రస్తుత GPS స్థానాన్ని గుర్తిస్తున్నాము...',
+          gpsLocked: 'స్థానం ఖరారైంది ({origin}). దిశలను తెరుస్తున్నాము...',
+          gpsDenied: 'స్థాన అనుమతి నిరాకరించబడింది. సాధారణ గూగుల్ మ్యాప్స్ దిశలను తెరుస్తున్నాము...',
+          statusText: 'తెలుగు (Telugu)'
+        },
+        hi: {
+          pageTitle: 'हरि हरा ट्रेडर्स | थोक प्याज व आलू — ज्ञानापुरम, विशाखापत्तनम',
+          brandName: 'हरि हरा ट्रेडर्स',
+          brandSub: 'थोक प्याज व आलू • विशाखापत्तनम',
+          navAbout: 'परिचय',
+          navProduce: 'किस्में',
+          navSupply: 'सप्लाई',
+          navLocation: 'स्थान',
+          waEnquiry: 'व्हाट्सएप',
+          pillBadge: '20+ वर्ष अनुभव • थोक प्याज व आलू',
+          heroTitleHtml: 'विभिन्न किस्मों में <span>प्याज व आलू</span> की थोक आपूर्ति',
+          heroLead: 'प्याज और आलू की विभिन्न किस्मों में <strong>20 वर्षों के थोक व्यापार अनुभव</strong> के साथ, हम <strong>विशाखापत्तनम के कॉलेजों, हॉस्टलों, रेस्तरां और होटलों</strong> तथा विशाखापत्तनम से <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> और <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलों के अन्य स्थानों पर ऑर्डर के अनुसार आपूर्ति करते हैं। नियमित व्यापार और थोक ऑर्डर पर मूल्य छूट उपलब्ध है।',
+          heroWaCta: 'व्हाट्सएप पर बात करें',
+          heroAboutCta: 'हमारे व्यापार के बारे में',
+          chipExp: '20+ वर्ष अनुभव',
+          chipGrades: 'प्याज व आलू किस्में • थोक छूट',
+          chipClients: 'होटल, हॉस्टल, कॉलेज • तुनी, अराकू, विजयनगरम',
+          ownerCardTitle: 'प्रोप्राइटर व संपर्क',
+          ownerLabel: 'मालिक',
+          ownerName: 'N. दीक्षित',
+          phoneLabel: 'फ़ोन / व्हाट्सएप',
+          emailLabel: 'ईमेल आईडी',
+          addressLabel: 'दुकान का पता',
+          aboutTitle: 'हरि हरा ट्रेडर्स के बारे में',
+          aboutSub: '20 वर्ष अनुभव, तुनी–नरसीपट्टनम–विजयनगरम–अराकू सप्लाई व थोक छूट',
+          aboutCardTitle: '20 वर्षों की थोक प्याज व आलू विशेषज्ञता',
+          aboutP1: '<strong>20 वर्षों के अनुभव</strong> के साथ, <strong>हरि हरा ट्रेडर्स</strong> (प्रोप्राइटर <strong>N. दीक्षित</strong>, शॉप नं. 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम) विभिन्न किस्मों के <strong>प्याज</strong> और <strong>आलू</strong> थोक में उपलब्ध कराता है।',
+          aboutP2: 'हम <strong>विशाखापत्तनम के कॉलेजों, हॉस्टलों, रेस्तरां और होटलों</strong> के साथ-साथ विशाखापत्तनम से <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> और <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलों के अन्य स्थानों पर ऑर्डर के अनुसार सप्लाई करते हैं। नियमित व्यापार और थोक ऑर्डर पर मूल्य में छूट दी जाती है।',
+          tagRedOnion: 'लाल प्याज',
+          tagNasikOnion: 'नासिक / गर्वा प्याज',
+          tagWhiteOnion: 'सफ़ेद प्याज',
+          tagSambarOnion: 'सांबर / छोटा प्याज',
+          tagAgraPotato: 'आगरा / ताज़ा आलू',
+          tagIndorePotato: 'इंदौर व कोल्ड-स्टोरेज आलू',
+          tagChipsonaPotato: 'चिप्सोना व बेबी आलू',
+          supplyCardTitle: 'सप्लाई मार्ग व मूल्य छूट',
+          sup1Label: 'नियमित व थोक ऑर्डर पर मूल्य छूट',
+          sup1Val: 'नियमित व्यापार और थोक ऑर्डर पर विशेष मूल्य छूट',
+          sup2Label: 'कॉलेज, हॉस्टल, होटल व रेस्तरां',
+          sup2Val: 'विशाखापत्तनम में नियमित व थोक आपूर्ति',
+          sup3Label: 'ऑर्डर पर जिला सप्लाई',
+          sup3Val: 'विशाखापत्तनम से तुनी, नरसीपट्टनम, विजयनगरम, अराकू व अनकापल्ली, विशाखापत्तनम, विजयनगरम जिले',
+          produceTitle: 'प्याज व आलू की किस्में',
+          produceSub: 'रिटेल, होटल, हॉस्टल और बड़ी रसोई के लिए उपयुक्त किस्में',
+          p1Title: 'लाल व नासिक प्याज',
+          p1Desc: 'दैनिक रिटेल बिक्री, ग्रेवी और सब्ज़ियों के लिए लाल व नासिक किस्म के प्याज।',
+          p2Title: 'सफ़ेद व सांबर प्याज',
+          p2Desc: 'रेस्तरां, अचार और पारंपरिक व्यंजनों के लिए सफ़ेद व छोटे सांबर प्याज।',
+          p3Title: 'आगरा, इंदौर व कोल्ड-स्टोरेज आलू',
+          p3Desc: 'दैनिक उपयोग, सब्ज़ी, बिरयानी और थोक कैटरिंग के लिए ग्रेड किए हुए आलू।',
+          p4Title: 'चिप्सोना व बेबी आलू',
+          p4Desc: 'तलने, स्नैक्स, रोस्ट और खास मेन्यू के लिए चुनिंदा आलू किस्में।',
+          locationTitle: 'स्थान',
+          locationSub: 'हरि हरा ट्रेडर्स • ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम',
+          locShopTitle: 'हरि हरा ट्रेडर्स (प्याज, आलू आदि)',
+          locAddrHtml: 'शॉप नं. 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट,<br />विशाखापत्तनम – 530004, आंध्र प्रदेश',
+          gpsCoordsPrefix: 'सटीक GPS निर्देशांक:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ज़ूम 19z)',
+          gpsDefaultNote: 'अपने वर्तमान GPS स्थान से दिशा-निर्देश पाने के लिए नीचे टैप करें।',
+          btnGps: 'लाइव GPS दिशाएं प्राप्त करें',
+          btnMaps: 'गूगल मैप्स में खोलें',
+          footerLeftHtml: '<strong>हरि हरा ट्रेडर्स</strong> • प्रोप्राइटर: N. दीक्षित<br />शॉप नं. 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम – 530004',
+          footerContactPrefix: 'फ़ोन:',
+          footerEmailPrefix: 'ईमेल:',
+          waFloat: 'व्हाट्सएप ऑर्डर',
+          waAriaLabel: 'व्हाट्सएप पर हरि हरा ट्रेडर्स से चैट करें',
+          waMsg: 'नमस्ते हरि हरा ट्रेडर्स, मुझे थोक प्याज और आलू की किस्मों, दरों, ऑर्डर सप्लाई और छूट के बारे में जानकारी चाहिए।',
+          gpsNotSupported: 'इस ब्राउज़र में GPS समर्थित नहीं है। गूगल मैप्स दिशाएं खोल रहे हैं...',
+          gpsDetecting: 'आपका वर्तमान GPS स्थान पता लगाया जा रहा है...',
+          gpsLocked: 'स्थान मिल गया ({origin})। दिशाएं खोल रहे हैं...',
+          gpsDenied: 'स्थान अनुमति नहीं मिली। सामान्य गूगल मैप्स दिशाएं खोल रहे हैं...',
+          statusText: 'हिन्दी (Hindi)'
+        },
+        ta: {
+          pageTitle: 'ஹரி ஹர டிரேடர்ஸ் | மொத்த வெங்காயம் & உருளைக்கிழங்கு — விசாகப்பட்டினம்',
+          brandName: 'ஹரி ஹர டிரேடர்ஸ்',
+          brandSub: 'மொத்த வெங்காயம் & உருளைக்கிழங்கு • விசாகப்பட்டினம்',
+          navAbout: 'பற்றி',
+          navProduce: 'வகைகள்',
+          navSupply: 'விநியோகம்',
+          navLocation: 'இடம்',
+          waEnquiry: 'வாட்ஸ்அப்',
+          pillBadge: '20+ ஆண்டு அனுபவம் • மொத்த வெங்காயம் & உருளைக்கிழங்கு',
+          heroTitleHtml: 'பல்வேறு வகைகளில் <span>வெங்காயம் &amp; உருளைக்கிழங்கு</span> மொத்த விநியோகம்',
+          heroLead: 'வெங்காயம் மற்றும் உருளைக்கிழங்கு வகைகளில் <strong>20 ஆண்டுகள் மொத்த வியாபார அனுபவத்துடன்</strong>, <strong>விசாகப்பட்டினம் கல்லூரிகள், விடுதிகள், உணவகங்கள், ஹோட்டல்களுக்கும்</strong>, விசாகப்பட்டினத்திலிருந்து <strong>துனி, நர்சிபட்டினம், விஜயநகரம், அரக்கு</strong> மற்றும் <strong>அனகாபல்லி, விசாகப்பட்டினம், விஜயநகரம்</strong> மாவட்டங்களின் பிற இடங்களுக்கும் ஆர்டரின் பேரில் விநியோகிக்கிறோம். வழக்கமான மற்றும் மொத்த ஆர்டர்களுக்கு விலை சலுகை வழங்கப்படும்.',
+          heroWaCta: 'வாட்ஸ்அப்பில் பேசுங்கள்',
+          heroAboutCta: 'எங்கள் வணிகம் பற்றி',
+          chipExp: '20+ ஆண்டு அனுபவம்',
+          chipGrades: 'வெங்காயம் & உருளை வகைகள் • மொத்த சலுகை',
+          chipClients: 'ஹோட்டல்கள், விடுதிகள், கல்லூரிகள் • துனி, அரக்கு, விஜயநகரம்',
+          ownerCardTitle: 'உரிமையாளர் & தொடர்பு',
+          ownerLabel: 'உரிமையாளர்',
+          ownerName: 'N. தீக்ஷித்',
+          phoneLabel: 'தொலைபேசி / வாட்ஸ்அப்',
+          emailLabel: 'மின்னஞ்சல்',
+          addressLabel: 'கடை முகவரி',
+          aboutTitle: 'ஹரி ஹர டிரேடர்ஸ் பற்றி',
+          aboutSub: '20 ஆண்டு அனுபவம், துனி–நர்சிபட்டினம்–விஜயநகரம்–அரக்கு விநியோகம் & சலுகைகள்',
+          aboutCardTitle: '20 ஆண்டுகள் மொத்த வெங்காயம் & உருளைக்கிழங்கு நிபுணத்துவம்',
+          aboutP1: '<strong>20 ஆண்டுகள் அனுபவத்துடன்</strong>, <strong>ஹரி ஹர டிரேடர்ஸ்</strong> (உரிமையாளர் <strong>N. தீக்ஷித்</strong>, கடை எண். 10, ஞானபுரம் மொத்த காய்கறி சந்தை, விசாகப்பட்டினம்) பல்வேறு வகை வெங்காயம் மற்றும் உருளைக்கிழங்கை மொத்தமாக வழங்குகிறது.',
+          aboutP2: '<strong>விசாகப்பட்டினம் கல்லூரிகள், விடுதிகள், உணவகங்கள், ஹோட்டல்களுக்கும்</strong>, விசாகப்பட்டினத்திலிருந்து <strong>துனி, நர்சிபட்டினம், விஜயநகரம், அரக்கு</strong> மற்றும் <strong>அனகாபல்லி, விசாகப்பட்டினம், விஜயநகரம்</strong> மாவட்டங்களின் பிற பகுதிகளுக்கும் ஆர்டரின் அடிப்படையில் விநியோகிக்கிறோம். வழக்கமான மற்றும் மொத்த ஆர்டர்களுக்கு விலை சலுகை உண்டு.',
+          tagRedOnion: 'சிவப்பு வெங்காயம்',
+          tagNasikOnion: 'நாசிக் / கர்வா வெங்காயம்',
+          tagWhiteOnion: 'வெள்ளை வெங்காயம்',
+          tagSambarOnion: 'சாம்பார் / சின்ன வெங்காயம்',
+          tagAgraPotato: 'ஆக்ரா / புதிய உருளைக்கிழங்கு',
+          tagIndorePotato: 'இந்தூர் & குளிர்பதன உருளைக்கிழங்கு',
+          tagChipsonaPotato: 'சிப்சோனா & பேபி உருளைக்கிழங்கு',
+          supplyCardTitle: 'விநியோக வழித்தடங்கள் & விலை சலுகைகள்',
+          sup1Label: 'வழக்கமான & மொத்த ஆர்டர் சலுகைகள்',
+          sup1Val: 'வழக்கமான வணிகம் மற்றும் மொத்த ஆர்டர்களுக்கு சிறப்பு விலை சலுகை',
+          sup2Label: 'கல்லூரிகள், விடுதிகள், ஹோட்டல்கள் & உணவகங்கள்',
+          sup2Val: 'விசாகப்பட்டினம் நிறுவனங்கள் மற்றும் சமையலறைகளுக்கு நிலையான விநியோகம்',
+          sup3Label: 'ஆர்டர் அடிப்படையிலான மாவட்ட விநியோகம்',
+          sup3Val: 'விசாகப்பட்டினத்திலிருந்து துனி, நர்சிபட்டினம், விஜயநகரம், அரக்கு & மாவட்டங்கள்',
+          produceTitle: 'நாங்கள் கையாளும் வெங்காயம் & உருளைக்கிழங்கு வகைகள்',
+          produceSub: 'சில்லறை, ஹோட்டல்கள், விடுதிகள் மற்றும் மொத்த சமையலறைகளுக்கான வகைகள்',
+          p1Title: 'சிவப்பு & நாசிக் வெங்காயம்',
+          p1Desc: 'தினசரி விற்பனை, கிரேவி மற்றும் குழம்புகளுக்கு ஏற்ற உறுதியான சிவப்பு, நாசிக் வெங்காயம்.',
+          p2Title: 'வெள்ளை & சாம்பார் வெங்காயம்',
+          p2Desc: 'உணவகங்கள், ஊறுகாய் மற்றும் பாரம்பரிய உணவுகளுக்கு ஏற்ற வெள்ளை மற்றும் சாம்பார் வெங்காயம்.',
+          p3Title: 'ஆக்ரா, இந்தூர் & குளிர்பதன உருளைக்கிழங்கு',
+          p3Desc: 'தினசரி சமையல், பிரியாணி மற்றும் மொத்த கேட்டரிங்கிற்கு தரப்படுத்தப்பட்ட உருளைக்கிழங்கு.',
+          p4Title: 'சிப்சோனா & பேபி உருளைக்கிழங்கு',
+          p4Desc: 'வறுத்தல், சிற்றுண்டி மற்றும் சிறப்பு உணவுகளுக்கு ஏற்ற உருளைக்கிழங்கு வகைகள்.',
+          locationTitle: 'இடம்',
+          locationSub: 'ஹரி ஹர டிரேடர்ஸ் • ஞானபுரம் மொத்த காய்கறி சந்தை, விசாகப்பட்டினம்',
+          locShopTitle: 'ஹரி ஹர டிரேடர்ஸ் (வெங்காயம், உருளைக்கிழங்கு முதலியன)',
+          locAddrHtml: 'கடை எண். 10, ஞானபுரம் மொத்த காய்கறி சந்தை,<br />விசாகப்பட்டினம் – 530004, ஆந்திரப் பிரதேசம்',
+          gpsCoordsPrefix: 'துல்லியமான GPS ஆயத்தொலைவுகள்:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ஜூம் 19z)',
+          gpsDefaultNote: 'உங்கள் தற்போதைய GPS இடத்திலிருந்து வழி அறிய கீழே தட்டவும்.',
+          btnGps: 'நேரடி GPS வழிகளைப் பெறுங்கள்',
+          btnMaps: 'கூகுள் மேப்ஸில் திறக்கவும்',
+          footerLeftHtml: '<strong>ஹரி ஹர டிரேடர்ஸ்</strong> • உரிமையாளர்: N. தீக்ஷித்<br />கடை எண். 10, ஞானபுரம் மொத்த காய்கறி சந்தை, விசாகப்பட்டினம் – 530004',
+          footerContactPrefix: 'தொலைபேசி:',
+          footerEmailPrefix: 'மின்னஞ்சல்:',
+          waFloat: 'வாட்ஸ்அப் ஆர்டர்',
+          waAriaLabel: 'வாட்ஸ்அப்பில் ஹரி ஹர டிரேடர்ஸுடன் பேசுங்கள்',
+          waMsg: 'வணக்கம் ஹரி ஹர டிரேடர்ஸ், மொத்த வெங்காயம் மற்றும் உருளைக்கிழங்கு வகைகள், விநியோகம் மற்றும் விலை சலுகை குறித்து விசாரிக்க விரும்புகிறேன்.',
+          gpsNotSupported: 'இந்த உலாவியில் GPS ஆதரவு இல்லை. கூகுள் மேப்ஸ் வழிகளைத் திறக்கிறது...',
+          gpsDetecting: 'உங்கள் தற்போதைய GPS இடம் கண்டறியப்படுகிறது...',
+          gpsLocked: 'இடம் உறுதி செய்யப்பட்டது ({origin}). வழிகளைத் திறக்கிறது...',
+          gpsDenied: 'இட அனுமதி மறுக்கப்பட்டது. சாதாரண கூகுள் மேப்ஸ் வழிகளைத் திறக்கிறது...',
+          statusText: 'தமிழ் (Tamil)'
+        },
+        kn: {
+          pageTitle: 'ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್ | ಸಗಟು ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ — ವಿಶಾಖಪಟ್ಟಣಂ',
+          brandName: 'ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್',
+          brandSub: 'ಸಗಟು ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ • ವಿಶಾಖಪಟ್ಟಣಂ',
+          navAbout: 'ಮಾಹಿತಿ',
+          navProduce: 'ತಳಿಗಳು',
+          navSupply: 'ಪೂರೈಕೆ',
+          navLocation: 'ಸ್ಥಳ',
+          waEnquiry: 'ವಾಟ್ಸಾಪ್',
+          pillBadge: '20+ ವರ್ಷಗಳ ಅನುಭವ • ಸಗಟು ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ',
+          heroTitleHtml: 'ವಿವಿಧ ತಳಿಗಳಲ್ಲಿ <span>ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ</span> ಸಗಟು ಪೂರೈಕೆ',
+          heroLead: 'ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ತಳಿಗಳಲ್ಲಿ <strong>20 ವರ್ಷಗಳ ಸಗಟು ವ್ಯಾಪಾರ ಅನುಭವದೊಂದಿಗೆ</strong>, <strong>ವಿಶಾಖಪಟ್ಟಣಂನ ಕಾಲೇಜುಗಳು, ಹಾಸ್ಟೆಲ್‌ಗಳು, ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು ಮತ್ತು ಹೋಟೆಲ್‌ಗಳಿಗೆ</strong> ಹಾಗೂ ವಿಶಾಖಪಟ್ಟಣಂನಿಂದ <strong>ತುನಿ, ನರ್ಸಿಪಟ್ಟಣಂ, ವಿಜಯನಗರಂ, ಅರಕು</strong> ಮತ್ತು <strong>ಅನಕಾಪಲ್ಲಿ, ವಿಶಾಖಪಟ್ಟಣಂ, ವಿಜಯನಗರಂ</strong> ಜಿಲ್ಲೆಗಳ ಇತರ ಸ್ಥಳಗಳಿಗೆ ಆರ್ಡರ್ ಮೇಲೆ ಪೂರೈಸುತ್ತೇವೆ. ನಿಯಮಿತ ಮತ್ತು ಬೃಹತ್ ಆರ್ಡರ್‌ಗಳಿಗೆ ದರ ರಿಯಾಯಿತಿ ನೀಡಲಾಗುತ್ತದೆ.',
+          heroWaCta: 'ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಚಾಟ್ ಮಾಡಿ',
+          heroAboutCta: 'ನಮ್ಮ ವ್ಯಾಪಾರದ ಬಗ್ಗೆ',
+          chipExp: '20+ ವರ್ಷಗಳ ಅನುಭವ',
+          chipGrades: 'ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ತಳಿಗಳು • ಬೃಹತ್ ರಿಯಾಯಿತಿ',
+          chipClients: 'ಹೋಟೆಲ್‌ಗಳು, ಹಾಸ್ಟೆಲ್‌ಗಳು, ಕಾಲೇಜುಗಳು • ತುನಿ, ಅರಕು, ವಿಜಯನಗರಂ',
+          ownerCardTitle: 'ಮಾಲೀಕರು ಮತ್ತು ಸಂಪರ್ಕ',
+          ownerLabel: 'ಮಾಲೀಕರು',
+          ownerName: 'N. ದೀಕ್ಷಿತ್',
+          phoneLabel: 'ಫೋನ್ / ವಾಟ್ಸಾಪ್',
+          emailLabel: 'ಇಮೇಲ್ ಐಡಿ',
+          addressLabel: 'ಅಂಗಡಿ ವಿಳಾಸ',
+          aboutTitle: 'ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್ ಬಗ್ಗೆ',
+          aboutSub: '20 ವರ್ಷ ಅನುಭವ, ತುನಿ–ನರ್ಸಿಪಟ್ಟಣಂ–ವಿಜಯನಗರಂ–ಅರಕು ಪೂರೈಕೆ ಮತ್ತು ದರ ರಿಯಾಯಿತಿ',
+          aboutCardTitle: '20 ವರ್ಷಗಳ ಸಗಟು ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ಪರಿಣತಿ',
+          aboutP1: '<strong>20 ವರ್ಷಗಳ ಅನುಭವದೊಂದಿಗೆ</strong>, <strong>ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್</strong> (ಮಾಲೀಕರು <strong>N. ದೀಕ್ಷಿತ್</strong>, ಶಾಪ್ ನಂ. 10, ಜ್ಞಾನಾಪುರಂ ಹೋಲ್‌ಸೇಲ್ ವೆಜಿಟೇಬಲ್ ಮಾರ್ಕೆಟ್, ವಿಶಾಖಪಟ್ಟಣಂ) ವಿವಿಧ ತಳಿಯ ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆಗಳನ್ನು ಸಗಟಾಗಿ ಪೂರೈಸುತ್ತದೆ.',
+          aboutP2: '<strong>ವಿಶಾಖಪಟ್ಟಣಂನ ಕಾಲೇಜುಗಳು, ಹಾಸ್ಟೆಲ್‌ಗಳು, ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು ಮತ್ತು ಹೋಟೆಲ್‌ಗಳಿಗೆ</strong> ಹಾಗೂ ವಿಶಾಖಪಟ್ಟಣಂನಿಂದ <strong>ತುನಿ, ನರ್ಸಿಪಟ್ಟಣಂ, ವಿಜಯನಗರಂ, ಅರಕು</strong> ಮತ್ತು <strong>ಅನಕಾಪಲ್ಲಿ, ವಿಶಾಖಪಟ್ಟಣಂ, ವಿಜಯನಗರಂ</strong> ಜಿಲ್ಲೆಗಳ ಇತರ ಸ್ಥಳಗಳಿಗೆ ಆರ್ಡರ್ ಆಧಾರದ ಮೇಲೆ ಪೂರೈಸುತ್ತೇವೆ. ನಿಯಮಿತ ಮತ್ತು ಬೃಹತ್ ಆರ್ಡರ್‌ಗಳಿಗೆ ದರ ರಿಯಾಯಿತಿ ಇದೆ.',
+          tagRedOnion: 'ಕೆಂಪು ಈರುಳ್ಳಿ',
+          tagNasikOnion: 'ನಾಸಿಕ್ / ಗರ್ವ ಈರುಳ್ಳಿ',
+          tagWhiteOnion: 'ಬಿಳಿ ಈರುಳ್ಳಿ',
+          tagSambarOnion: 'ಸಾಂಬಾರ್ / ಸಣ್ಣ ಈರುಳ್ಳಿ',
+          tagAgraPotato: 'ಆಗ್ರಾ / ತಾಜಾ ಆಲೂಗಡ್ಡೆ',
+          tagIndorePotato: 'ಇಂದೋರ್ ಮತ್ತು ಕೋಲ್ಡ್-ಸ್ಟೋರೇಜ್ ಆಲೂಗಡ್ಡೆ',
+          tagChipsonaPotato: 'ಚಿಪ್ಸೋನಾ ಮತ್ತು ಬೇಬಿ ಆಲೂಗಡ್ಡೆ',
+          supplyCardTitle: 'ಪೂರೈಕೆ ಮಾರ್ಗಗಳು ಮತ್ತು ದರ ರಿಯಾಯಿತಿಗಳು',
+          sup1Label: 'ನಿಯಮಿತ ಮತ್ತು ಬೃಹತ್ ಆರ್ಡರ್ ದರ ರಿಯಾಯಿತಿ',
+          sup1Val: 'ನಿಯಮಿತ ವ್ಯಾಪಾರ ಮತ್ತು ಬೃಹತ್ ಆರ್ಡರ್‌ಗಳಿಗೆ ವಿಶೇಷ ದರ ರಿಯಾಯಿತಿ',
+          sup2Label: 'ಕಾಲೇಜುಗಳು, ಹಾಸ್ಟೆಲ್‌ಗಳು, ಹೋಟೆಲ್‌ಗಳು ಮತ್ತು ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು',
+          sup2Val: 'ವಿಶಾಖಪಟ್ಟಣಂ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಅಡುಗೆಮನೆಗಳಿಗೆ ನಿರಂತರ ಪೂರೈಕೆ',
+          sup3Label: 'ಆರ್ಡರ್ ಆಧಾರಿತ ಜಿಲ್ಲಾ ಪೂರೈಕೆ',
+          sup3Val: 'ವಿಶಾಖಪಟ್ಟಣಂನಿಂದ ತುನಿ, ನರ್ಸಿಪಟ್ಟಣಂ, ವಿಜಯನಗರಂ, ಅರಕು ಮತ್ತು ಜಿಲ್ಲೆಗಳು',
+          produceTitle: 'ನಾವು ಪೂರೈಸುವ ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ತಳಿಗಳು',
+          produceSub: 'ಚಿಲ್ಲರೆ, ಹೋಟೆಲ್‌ಗಳು, ಹಾಸ್ಟೆಲ್‌ಗಳು ಮತ್ತು ಬೃಹತ್ ಅಡುಗೆಮನೆಗಳಿಗೆ ಸೂಕ್ತ ತಳಿಗಳು',
+          p1Title: 'ಕೆಂಪು ಮತ್ತು ನಾಸಿಕ್ ಈರುಳ್ಳಿ',
+          p1Desc: 'ದೈನಂದಿನ ಮಾರಾಟ, ಗ್ರೇವಿ ಮತ್ತು ಪಲ್ಯಗಳಿಗೆ ಸೂಕ್ತವಾದ ಗಟ್ಟಿ ಕೆಂಪು ಮತ್ತು ನಾಸಿಕ್ ಈರುಳ್ಳಿ.',
+          p2Title: 'ಬಿಳಿ ಮತ್ತು ಸಾಂಬಾರ್ ಈರುಳ್ಳಿ',
+          p2Desc: 'ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, ಉಪ್ಪಿನಕಾಯಿ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಅಡುಗೆಗೆ ಸೂಕ್ತವಾದ ಬಿಳಿ ಮತ್ತು ಸಾಂಬಾರ್ ಈರುಳ್ಳಿ.',
+          p3Title: 'ಆಗ್ರಾ, ಇಂದೋರ್ ಮತ್ತು ಕೋಲ್ಡ್-ಸ್ಟೋರೇಜ್ ಆಲೂಗಡ್ಡೆ',
+          p3Desc: 'ದೈನಂದಿನ ಬಳಕೆ, ಬಿರಿಯಾನಿ ಮತ್ತು ಬೃಹತ್ ಕ್ಯಾಟರಿಂಗ್‌ಗಾಗಿ ವಿಂಗಡಿಸಿದ ಆಲೂಗಡ್ಡೆ ತಳಿಗಳು.',
+          p4Title: 'ಚಿಪ್ಸೋನಾ ಮತ್ತು ಬೇಬಿ ಆಲೂಗಡ್ಡೆ',
+          p4Desc: 'ಕರಿಯಲು, ಸ್ನ್ಯಾಕ್ಸ್, ರೋಸ್ಟ್ ಮತ್ತು ವಿಶೇಷ ಮೆನುಗಳಿಗೆ ಆಯ್ದ ಆಲೂಗಡ್ಡೆ ತಳಿಗಳು.',
+          locationTitle: 'ಸ್ಥಳ',
+          locationSub: 'ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್ • ಜ್ಞಾನಾಪುರಂ ಹೋಲ್‌ಸೇಲ್ ವೆಜಿಟೇಬಲ್ ಮಾರ್ಕೆಟ್, ವಿಶಾಖಪಟ್ಟಣಂ',
+          locShopTitle: 'ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್ (ಈರುಳ್ಳಿ, ಆಲೂಗಡ್ಡೆ ಇತ್ಯಾದಿ)',
+          locAddrHtml: 'ಶಾಪ್ ನಂ. 10, ಜ್ಞಾನಾಪುರಂ ಹೋಲ್‌ಸೇಲ್ ವೆಜಿಟೇಬಲ್ ಮಾರ್ಕೆಟ್,<br />ವಿಶಾಖಪಟ್ಟಣಂ – 530004, ಆಂಧ್ರಪ್ರದೇಶ',
+          gpsCoordsPrefix: 'ನಿಖರ GPS ನಿರ್ದೇಶಾಂಕಗಳು:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ಜೂಮ್ 19z)',
+          gpsDefaultNote: 'ನಿಮ್ಮ ಪ್ರಸ್ತುತ GPS ಸ್ಥಳದಿಂದ ದಾರಿ ತಿಳಿಯಲು ಕೆಳಗೆ ಒತ್ತಿ.',
+          btnGps: 'ಲೈವ್ GPS ದಾರಿ ಪಡೆಯಿರಿ',
+          btnMaps: 'ಗೂಗಲ್ ಮ್ಯಾಪ್ಸ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ',
+          footerLeftHtml: '<strong>ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್</strong> • ಮಾಲೀಕರು: N. ದೀಕ್ಷಿತ್<br />ಶಾಪ್ ನಂ. 10, ಜ್ಞಾನಾಪುರಂ ಹೋಲ್‌ಸೇಲ್ ವೆಜಿಟೇಬಲ್ ಮಾರ್ಕೆಟ್, ವಿಶಾಖಪಟ್ಟಣಂ – 530004',
+          footerContactPrefix: 'ಫೋನ್:',
+          footerEmailPrefix: 'ಇಮೇಲ್:',
+          waFloat: 'ವಾಟ್ಸಾಪ್ ಆರ್ಡರ್',
+          waAriaLabel: 'ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್ ಜೊತೆ ಚಾಟ್ ಮಾಡಿ',
+          waMsg: 'ನಮಸ್ಕಾರ ಹರಿ ಹರ ಟ್ರೇಡರ್ಸ್, ಸಗಟು ಈರುಳ್ಳಿ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ತಳಿಗಳು, ಪೂರೈಕೆ ಮತ್ತು ದರ ರಿಯಾಯಿತಿ ಬಗ್ಗೆ ವಿಚಾರಿಸಲು ಬಯಸುತ್ತೇನೆ.',
+          gpsNotSupported: 'ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ GPS ಬೆಂಬಲವಿಲ್ಲ. ಗೂಗಲ್ ಮ್ಯಾಪ್ಸ್ ತೆರೆಯಲಾಗುತ್ತಿದೆ...',
+          gpsDetecting: 'ನಿಮ್ಮ ಪ್ರಸ್ತುತ GPS ಸ್ಥಳವನ್ನು ಪತ್ತೆಹಚ್ಚಲಾಗುತ್ತಿದೆ...',
+          gpsLocked: 'ಸ್ಥಳ ಪತ್ತೆಯಾಗಿದೆ ({origin}). ದಾರಿ ತೆರೆಯಲಾಗುತ್ತಿದೆ...',
+          gpsDenied: 'ಸ್ಥಳ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ಸಾಮಾನ್ಯ ಗೂಗಲ್ ಮ್ಯಾಪ್ಸ್ ತೆರೆಯಲಾಗುತ್ತಿದೆ...',
+          statusText: 'ಕನ್ನಡ (Kannada)'
+        },
+        ml: {
+          pageTitle: 'ഹരി ഹര ട്രേഡേഴ്സ് | മൊത്തവ്യാപാര ഉള്ളി & ഉരുളക്കിഴങ്ങ് — വിശാഖപട്ടണം',
+          brandName: 'ഹരി ഹര ട്രേഡേഴ്സ്',
+          brandSub: 'മൊത്തവ്യാപാര ഉള്ളി & ഉരുളക്കിഴങ്ങ് • വിശാഖപട്ടണം',
+          navAbout: 'വിവരങ്ങൾ',
+          navProduce: 'ഇനങ്ങൾ',
+          navSupply: 'വിതരണം',
+          navLocation: 'സ്ഥലം',
+          waEnquiry: 'വാട്സ്ആപ്പ്',
+          pillBadge: '20+ വർഷത്തെ പരിചയം • മൊത്തവ്യാപാര ഉള്ളി & ഉരുളക്കിഴങ്ങ്',
+          heroTitleHtml: 'വിവിധ ഇനങ്ങളിൽ <span>ഉള്ളി &amp; ഉരുളക്കിഴങ്ങ്</span> മൊത്തവിതരണം',
+          heroLead: 'ഉള്ളിയും ഉരുളക്കിഴങ്ങും വിവിധ ഇനങ്ങളിൽ <strong>20 വർഷത്തെ മൊത്തവ്യാപാര പരിചയത്തോടെ</strong>, <strong>വിശാഖപട്ടണത്തെ കോളേജുകൾ, ഹോസ്റ്റലുകൾ, റെസ്റ്റോറന്റുകൾ, ഹോട്ടലുകൾ</strong> എന്നിവയ്ക്കും വിശാഖപട്ടണത്തുനിന്ന് <strong>തുനി, നർസിപട്ടണം, വിജയനഗരം, അരക്കു</strong> എന്നിവിടങ്ങളിലേക്കും <strong>അനകപ്പള്ളി, വിശാഖപട്ടണം, വിജയനഗരം</strong> ജില്ലകളിലെ മറ്റ് സ്ഥലങ്ങളിലേക്കും ഓർഡർ അനുസരിച്ച് വിതരണം ചെയ്യുന്നു. സ്ഥിരമായതും വലിയതുമായ ഓർഡറുകൾക്ക് വിലക്കിഴിവ് നൽകുന്നു.',
+          heroWaCta: 'വാട്സ്ആപ്പിൽ സംസാരിക്കുക',
+          heroAboutCta: 'ഞങ്ങളുടെ ബിസിനസ്സിനെക്കുറിച്ച്',
+          chipExp: '20+ വർഷത്തെ പരിചയം',
+          chipGrades: 'ഉള്ളി & ഉരുളക്കിഴങ്ങ് ഇനങ്ങൾ • ബൾക്ക് ഇളവ്',
+          chipClients: 'ഹോട്ടലുകൾ, ഹോസ്റ്റലുകൾ, കോളേജുകൾ • തുനി, അരക്കു, വിജയനഗരം',
+          ownerCardTitle: 'ഉടമ & ബന്ധപ്പെടാൻ',
+          ownerLabel: 'ഉടമ',
+          ownerName: 'N. ദീക്ഷിത്',
+          phoneLabel: 'ഫോൺ / വാട്സ്ആപ്പ്',
+          emailLabel: 'ഇമെയിൽ ഐഡി',
+          addressLabel: 'കടയുടെ വിലാസം',
+          aboutTitle: 'ഹരി ഹര ട്രേഡേഴ്സിനെക്കുറിച്ച്',
+          aboutSub: '20 വർഷത്തെ പരിചയം, തുനി–നർസിപട്ടണം–വിജയനഗരം–അരക്കു വിതരണം & വിലക്കിഴിവ്',
+          aboutCardTitle: '20 വർഷത്തെ മൊത്തവ്യാപാര ഉള്ളി & ഉരുളക്കിഴങ്ങ് പരിചയം',
+          aboutP1: '<strong>20 വർഷത്തെ പരിചയത്തോടെ</strong>, <strong>ഹരി ഹര ട്രേഡേഴ്സ്</strong> (ഉടമ <strong>N. ദീക്ഷിത്</strong>, ഷോപ്പ് നം. 10, ജ്ഞാനാപുരം ഹോൾസെയിൽ വെജിറ്റബിൾ മാർക്കറ്റ്, വിശാഖപട്ടണം) വിവിധ ഇനം ഉള്ളിയും ഉരുളക്കിഴങ്ങും മൊത്തമായി നൽകുന്നു.',
+          aboutP2: '<strong>വിശാഖപട്ടണത്തെ കോളേജുകൾ, ഹോസ്റ്റലുകൾ, റെസ്റ്റോറന്റുകൾ, ഹോട്ടലുകൾ</strong> എന്നിവയ്ക്കും വിശാഖപട്ടണത്തുനിന്ന് <strong>തുനി, നർസിപട്ടണം, വിജയനഗരം, അരക്കു</strong> എന്നിവിടങ്ങളിലേക്കും <strong>അനകപ്പള്ളി, വിശാഖപട്ടണം, വിജയനഗരം</strong> ജില്ലകളിലെ മറ്റ് സ്ഥലങ്ങളിലേക്കും ഓർഡർ അടിസ്ഥാനത്തിൽ വിതരണം ചെയ്യുന്നു. സ്ഥിരമായതും വലിയതുമായ ഓർഡറുകൾക്ക് വിലക്കിഴിവ് ലഭ്യമാണ്.',
+          tagRedOnion: 'ചുവന്ന ഉള്ളി',
+          tagNasikOnion: 'നാസിക് / ഗർവ ഉള്ളി',
+          tagWhiteOnion: 'വെളുത്ത ഉള്ളി',
+          tagSambarOnion: 'സാമ്പാർ / ചെറിയ ഉള്ളി',
+          tagAgraPotato: 'ആഗ്ര / പുതിയ ഉരുളക്കിഴങ്ങ്',
+          tagIndorePotato: 'ഇൻഡോർ & കോൾഡ്-സ്റ്റോറേജ് ഉരുളക്കിഴങ്ങ്',
+          tagChipsonaPotato: 'ചിപ്സോന & ബേബി ഉരുളക്കിഴങ്ങ്',
+          supplyCardTitle: 'വിതരണ റൂട്ടുകൾ & വിലക്കിഴിവുകൾ',
+          sup1Label: 'സ്ഥിരമായ & ബൾക്ക് ഓർഡർ വിലക്കിഴിവ്',
+          sup1Val: 'സ്ഥിരമായ ബിസിനസ്സിനും വലിയ ഓർഡറുകൾക്കും പ്രത്യേക വിലക്കിഴിവ്',
+          sup2Label: 'കോളേജുകൾ, ഹോസ്റ്റലുകൾ, ഹോട്ടലുകൾ & റെസ്റ്റോറന്റുകൾ',
+          sup2Val: 'വിശാഖപട്ടണത്തെ സ്ഥാപനങ്ങൾക്കും അടുക്കളകൾക്കും വിശ്വസനീയ വിതരണം',
+          sup3Label: 'ഓർഡർ അടിസ്ഥാനത്തിലുള്ള ജില്ലാ വിതരണം',
+          sup3Val: 'വിശാഖപട്ടണത്തുനിന്ന് തുനി, നർസിപട്ടണം, വിജയനഗരം, അരക്കു & ജില്ലകൾ',
+          produceTitle: 'ഞങ്ങൾ നൽകുന്ന ഉള്ളി & ഉരുളക്കിഴങ്ങ് ഇനങ്ങൾ',
+          produceSub: 'റീട്ടെയിൽ, ഹോട്ടലുകൾ, ഹോസ്റ്റലുകൾ, വലിയ അടുക്കളകൾ എന്നിവയ്ക്കുള്ള ഇനങ്ങൾ',
+          p1Title: 'ചുവന്ന & നാസിക് ഉള്ളി',
+          p1Desc: 'ദൈനംദിന വിൽപ്പന, ഗ്രേവി, കറികൾ എന്നിവയ്ക്ക് അനുയോജ്യമായ ചുവന്ന, നാസിക് ഉള്ളി.',
+          p2Title: 'വെളുത്ത & സാമ്പാർ ഉള്ളി',
+          p2Desc: 'റെസ്റ്റോറന്റുകൾ, അച്ചാർ, പരമ്പരാഗത വിഭവങ്ങൾ എന്നിവയ്ക്ക് അനുയോജ്യമായ വെളുത്ത, സാമ്പാർ ഉള്ളി.',
+          p3Title: 'ആഗ്ര, ഇൻഡോർ & കോൾഡ്-സ്റ്റോറേജ് ഉരുളക്കിഴങ്ങ്',
+          p3Desc: 'ദൈനംദിന ഉപയോഗം, ബിരിയാണി, കാറ്ററിംഗ് എന്നിവയ്ക്കായി തരംതിരിച്ച ഉരുളക്കിഴങ്ങ്.',
+          p4Title: 'ചിപ്സോന & ബേബി ഉരുളക്കിഴങ്ങ്',
+          p4Desc: 'വറുക്കാൻ, സ്നാക്സ്, റോസ്റ്റ്, പ്രത്യേക മെനുകൾ എന്നിവയ്ക്കുള്ള ഉരുളക്കിഴങ്ങ് ഇനങ്ങൾ.',
+          locationTitle: 'സ്ഥലം',
+          locationSub: 'ഹരി ഹര ട്രേഡേഴ്സ് • ജ്ഞാനാപുരം ഹോൾസെയിൽ വെജിറ്റബിൾ മാർക്കറ്റ്, വിശാഖപട്ടണം',
+          locShopTitle: 'ഹരി ഹര ട്രേഡേഴ്സ് (ഉള്ളി, ഉരുളക്കിഴങ്ങ് മുതലായവ)',
+          locAddrHtml: 'ഷോപ്പ് നം. 10, ജ്ഞാനാപുരം ഹോൾസെയിൽ വെജിറ്റബിൾ മാർക്കറ്റ്,<br />വിശാഖപട്ടണം – 530004, ആന്ധ്രാപ്രദേശ്',
+          gpsCoordsPrefix: 'കൃത്യമായ GPS കോർഡിനേറ്റുകൾ:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (സൂം 19z)',
+          gpsDefaultNote: 'നിങ്ങളുടെ നിലവിലെ GPS സ്ഥാനത്തുനിന്നുള്ള വഴി അറിയാൻ താഴെ ടാപ്പ് ചെയ്യുക.',
+          btnGps: 'ലൈവ് GPS വഴികൾ നേടുക',
+          btnMaps: 'ഗൂഗിൾ മാപ്സിൽ തുറക്കുക',
+          footerLeftHtml: '<strong>ഹരി ഹര ട്രേഡേഴ്സ്</strong> • ഉടമ: N. ദീക്ഷിത്<br />ഷോപ്പ് നം. 10, ജ്ഞാനാപുരം ഹോൾസെയിൽ വെജിറ്റബിൾ മാർക്കറ്റ്, വിശാഖപട്ടണം – 530004',
+          footerContactPrefix: 'ഫോൺ:',
+          footerEmailPrefix: 'ഇമെയിൽ:',
+          waFloat: 'വാട്സ്ആപ്പ് ഓർഡർ',
+          waAriaLabel: 'വാട്സ്ആപ്പിൽ ഹരി ഹര ട്രേഡേഴ്സുമായി ചാറ്റ് ചെയ്യുക',
+          waMsg: 'നമസ്കാരം ഹരി ഹര ട്രേഡേഴ്സ്, മൊത്തവ്യാപാര ഉള്ളി, ഉരുളക്കിഴങ്ങ് ഇനങ്ങൾ, വിതരണം, വിലക്കിഴിവ് എന്നിവയെക്കുറിച്ച് അന്വേഷിക്കാൻ ആഗ്രഹിക്കുന്നു.',
+          gpsNotSupported: 'ഈ ബ്രൗസറിൽ GPS പിന്തുണയില്ല. ഗൂഗിൾ മാപ്സ് തുറക്കുന്നു...',
+          gpsDetecting: 'നിങ്ങളുടെ നിലവിലെ GPS സ്ഥാനം കണ്ടെത്തുന്നു...',
+          gpsLocked: 'സ്ഥാനം കണ്ടെത്തി ({origin}). വഴികൾ തുറക്കുന്നു...',
+          gpsDenied: 'ലൊക്കേഷൻ അനുമതി നിരസിച്ചു. സാധാരണ ഗൂഗിൾ മാപ്സ് തുറക്കുന്നു...',
+          statusText: 'മലയാളം (Malayalam)'
+        },
+        mr: {
+          pageTitle: 'हरी हरा ट्रेडर्स | घाऊक कांदे व बटाटे — विशाखापट्टणम',
+          brandName: 'हरी हरा ट्रेडर्स',
+          brandSub: 'घाऊक कांदे व बटाटे • विशाखापट्टणम',
+          navAbout: 'माहिती',
+          navProduce: 'प्रकार',
+          navSupply: 'पुरवठा',
+          navLocation: 'ठिकाण',
+          waEnquiry: 'व्हॉट्सॲप',
+          pillBadge: '20+ वर्षांचा अनुभव • घाऊक कांदे व बटाटे',
+          heroTitleHtml: 'विविध प्रकारांमध्ये <span>कांदे व बटाटे</span> घाऊक पुरवठा',
+          heroLead: 'कांदे आणि बटाट्यांच्या विविध प्रकारांमध्ये <strong>20 वर्षांच्या घाऊक व्यापाराच्या अनुभवासह</strong>, आम्ही <strong>विशाखापट्टणममधील कॉलेज, हॉस्टेल, रेस्टॉरंट्स आणि हॉटेल्स</strong> तसेच विशाखापट्टणमवरून <strong>तुनी, नरसीपट्टणम, विजयनगरम, अराकू</strong> आणि <strong>अनकापल्ली, विशाखापट्टणम, विजयनगरम</strong> जिल्ह्यांतील इतर ठिकाणी ऑर्डरनुसार पुरवठा करतो. नियमित व्यवसाय आणि मोठ्या ऑर्डरवर दरात सवलत दिली जाते.',
+          heroWaCta: 'व्हॉट्सॲपवर बोला',
+          heroAboutCta: 'आमच्या व्यवसायाबद्दल',
+          chipExp: '20+ वर्षांचा अनुभव',
+          chipGrades: 'कांदे व बटाटे प्रकार • मोठ्या ऑर्डरवर सवलत',
+          chipClients: 'हॉटेल्स, हॉस्टेल, कॉलेज • तुनी, अराकू, विजयनगरम',
+          ownerCardTitle: 'मालक व संपर्क',
+          ownerLabel: 'मालक',
+          ownerName: 'N. दीक्षित',
+          phoneLabel: 'फोन / व्हॉट्सॲप',
+          emailLabel: 'ईमेल आयडी',
+          addressLabel: 'दुकानाचा पत्ता',
+          aboutTitle: 'हरी हरा ट्रेडर्सबद्दल',
+          aboutSub: '20 वर्षांचा अनुभव, तुनी–नरसीपट्टणम–विजयनगरम–अराकू पुरवठा व दर सवलत',
+          aboutCardTitle: '20 वर्षांची घाऊक कांदा व बटाटा तज्ज्ञता',
+          aboutP1: '<strong>20 वर्षांच्या अनुभवासह</strong>, <strong>हरी हरा ट्रेडर्स</strong> (मालक <strong>N. दीक्षित</strong>, शॉप नं. 10, ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट, विशाखापट्टणम) विविध प्रकारचे कांदे आणि बटाटे घाऊक दरात उपलब्ध करते.',
+          aboutP2: 'आम्ही <strong>विशाखापट्टणममधील कॉलेज, हॉस्टेल, रेस्टॉरंट्स आणि हॉटेल्स</strong> तसेच विशाखापट्टणमवरून <strong>तुनी, नरसीपट्टणम, विजयनगरम, अराकू</strong> आणि <strong>अनकापल्ली, विशाखापट्टणम, विजयनगरम</strong> जिल्ह्यांतील इतर ठिकाणी ऑर्डरप्रमाणे पुरवठा करतो. नियमित आणि मोठ्या ऑर्डरवर किमतीत सवलत मिळते.',
+          tagRedOnion: 'लाल कांदे',
+          tagNasikOnion: 'नाशिक / गर्वा कांदे',
+          tagWhiteOnion: 'पांढरे कांदे',
+          tagSambarOnion: 'सांबर / लहान कांदे',
+          tagAgraPotato: 'आग्रा / ताजे बटाटे',
+          tagIndorePotato: 'इंदूर व कोल्ड-स्टोरेज बटाटे',
+          tagChipsonaPotato: 'चिप्सोना व बेबी बटाटे',
+          supplyCardTitle: 'पुरवठा मार्ग व दर सवलती',
+          sup1Label: 'नियमित व मोठ्या ऑर्डरवर दर सवलत',
+          sup1Val: 'नियमित व्यवसाय आणि मोठ्या ऑर्डरवर विशेष दरात सवलत',
+          sup2Label: 'कॉलेज, हॉस्टेल, हॉटेल्स व रेस्टॉरंट्स',
+          sup2Val: 'विशाखापट्टणममधील संस्था व स्वयंपाकघरांसाठी विश्वासार्ह पुरवठा',
+          sup3Label: 'ऑर्डरनुसार जिल्हा पुरवठा',
+          sup3Val: 'विशाखापट्टणमवरून तुनी, नरसीपट्टणम, विजयनगरम, अराकू व जिल्हे',
+          produceTitle: 'आम्ही पुरवणारे कांदे व बटाट्याचे प्रकार',
+          produceSub: 'किरकोळ, हॉटेल्स, हॉस्टेल आणि मोठ्या स्वयंपाकघरांसाठी योग्य प्रकार',
+          p1Title: 'लाल व नाशिक कांदे',
+          p1Desc: 'रोजच्या विक्रीसाठी, ग्रेव्ही आणि भाजीसाठी मजबूत लाल व नाशिक कांदे.',
+          p2Title: 'पांढरे व सांबर कांदे',
+          p2Desc: 'रेस्टॉरंट्स, लोणचे आणि पारंपरिक पदार्थांसाठी पांढरे व लहान सांबर कांदे.',
+          p3Title: 'आग्रा, इंदूर व कोल्ड-स्टोरेज बटाटे',
+          p3Desc: 'दैनिक वापर, बिर्याणी आणि केटरिंगसाठी प्रतवारी केलेले बटाटे.',
+          p4Title: 'चिप्सोना व बेबी बटाटे',
+          p4Desc: 'तळण्यासाठी, स्नॅक्स, रोस्ट आणि खास मेनूसाठी निवडक बटाटे.',
+          locationTitle: 'ठिकाण',
+          locationSub: 'हरी हरा ट्रेडर्स • ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट, विशाखापट्टणम',
+          locShopTitle: 'हरी हरा ट्रेडर्स (कांदे, बटाटे इ.)',
+          locAddrHtml: 'शॉप नं. 10, ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट,<br />विशाखापट्टणम – 530004, आंध्र प्रदेश',
+          gpsCoordsPrefix: 'अचूक GPS निर्देशांक:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (झूम 19z)',
+          gpsDefaultNote: 'सध्याच्या GPS ठिकाणावरून दिशा मिळवण्यासाठी खाली टॅप करा.',
+          btnGps: 'लाइव्ह GPS दिशा मिळवा',
+          btnMaps: 'गूगल मॅप्सवर उघडा',
+          footerLeftHtml: '<strong>हरी हरा ट्रेडर्स</strong> • मालक: N. दीक्षित<br />शॉप नं. 10, ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट, विशाखापट्टणम – 530004',
+          footerContactPrefix: 'फोन:',
+          footerEmailPrefix: 'ईमेल:',
+          waFloat: 'व्हॉट्सॲप ऑर्डर',
+          waAriaLabel: 'व्हॉट्सॲपवर हरी हरा ट्रेडर्सशी संपर्क साधा',
+          waMsg: 'नमस्कार हरी हरा ट्रेडर्स, घाऊक कांदे व बटाटे प्रकार, पुरवठा आणि दर सवलतीबद्दल चौकशी करायची आहे.',
+          gpsNotSupported: 'या ब्राउझरमध्ये GPS उपलब्ध नाही. गूगल मॅप्स उघडत आहे...',
+          gpsDetecting: 'तुमचे सध्याचे GPS स्थान शोधले जात आहे...',
+          gpsLocked: 'स्थान निश्चित झाले ({origin}). दिशा उघडत आहे...',
+          gpsDenied: 'लोकेशन परवानगी नाकारली. सामान्य गूगल मॅप्स उघडत आहे...',
+          statusText: 'मराठी (Marathi)'
+        },
+        gu: {
+          pageTitle: 'હરિ હરા ટ્રેડર્સ | જથ્થાબંધ ડુંગળી અને બટાટા — વિશાખાપટ્ટનમ',
+          brandName: 'હરિ હરા ટ્રેડર્સ',
+          brandSub: 'જથ્થાબંધ ડુંગળી અને બટાટા • વિશાખાપટ્ટનમ',
+          navAbout: 'પરિચય',
+          navProduce: 'પ્રકારો',
+          navSupply: 'સપ્લાય',
+          navLocation: 'સ્થળ',
+          waEnquiry: 'વોટ્સએપ',
+          pillBadge: '20+ વર્ષનો અનુભવ • જથ્થાબંધ ડુંગળી અને બટાટા',
+          heroTitleHtml: 'વિવિધ પ્રકારોમાં <span>ડુંગળી અને બટાટા</span> જથ્થાબંધ સપ્લાય',
+          heroLead: 'ડુંગળી અને બટાટાના વિવિધ પ્રકારોમાં <strong>20 વર્ષના જથ્થાબંધ વ્યાપાર અનુભવ સાથે</strong>, અમે <strong>વિશાખાપટ્ટનમની કોલેજો, હોસ્ટેલો, રેસ્ટોરન્ટ્સ અને હોટેલો</strong> તેમજ વિશાખાપટ્ટનમથી <strong>તુની, નરસીપટ્ટનમ, વિઝિયાનગરમ, અરાકુ</strong> અને <strong>અનાકાપલ્લી, વિશાખાપટ્ટનમ, વિઝિયાનગરમ</strong> જિલ્લાના અન્ય સ્થળોએ ઓર્ડર મુજબ સપ્લાય કરીએ છીએ. નિયમિત અને મોટા ઓર્ડર પર ભાવમાં છૂટ આપવામાં આવે છે.',
+          heroWaCta: 'વોટ્સએપ પર વાત કરો',
+          heroAboutCta: 'અમારા વ્યવસાય વિશે',
+          chipExp: '20+ વર્ષનો અનુભવ',
+          chipGrades: 'ડુંગળી અને બટાટા પ્રકાર • બલ્ક છૂટ',
+          chipClients: 'હોટેલો, હોસ્ટેલો, કોલેજો • તુની, અરાકુ, વિઝિયાનગરમ',
+          ownerCardTitle: 'માલિક અને સંપર્ક',
+          ownerLabel: 'માલિક',
+          ownerName: 'N. દીક્ષિત',
+          phoneLabel: 'ફોન / વોટ્સએપ',
+          emailLabel: 'ઈમેલ આઈડી',
+          addressLabel: 'દુકાનનું સરનામું',
+          aboutTitle: 'હરિ હરા ટ્રેડર્સ વિશે',
+          aboutSub: '20 વર્ષનો અનુભવ, તુની–નરસીપટ્ટનમ–વિઝિયાનગરમ–અરાકુ સપ્લાય અને ભાવ છૂટ',
+          aboutCardTitle: '20 વર્ષનો જથ્થાબંધ ડુંગળી અને બટાટા અનુભવ',
+          aboutP1: '<strong>20 વર્ષના અનુભવ સાથે</strong>, <strong>હરિ હરા ટ્રેડર્સ</strong> (માલિક <strong>N. દીક્ષિત</strong>, શોપ નં. 10, જ્ઞાનાપુરમ હોલસેલ વેજિટેબલ માર્કેટ, વિશાખાપટ્ટનમ) વિવિધ પ્રકારની ડુંગળી અને બટાટા જથ્થાબંધ ભાવે પૂરા પાડે છે.',
+          aboutP2: 'અમે <strong>વિશાખાપટ્ટનમની કોલેજો, હોસ્ટેલો, રેસ્ટોરન્ટ્સ અને હોટેલો</strong> તેમજ વિશાખાપટ્ટનમથી <strong>તુની, નરસીપટ્ટનમ, વિઝિયાનગરમ, અરાકુ</strong> અને <strong>અનાકાપલ્લી, વિશાખાપટ્ટનમ, વિઝિયાનગરમ</strong> જિલ્લાના અન્ય સ્થળોએ ઓર્ડર આધારે સપ્લાય કરીએ છીએ. નિયમિત અને મોટા ઓર્ડર પર ભાવમાં છૂટ મળે છે.',
+          tagRedOnion: 'લાલ ડુંગળી',
+          tagNasikOnion: 'નાસિક / ગર્વા ડુંગળી',
+          tagWhiteOnion: 'સફેદ ડુંગળી',
+          tagSambarOnion: 'સાંભાર / નાની ડુંગળી',
+          tagAgraPotato: 'આગ્રા / તાજા બટાટા',
+          tagIndorePotato: 'ઈન્દોર અને કોલ્ડ-સ્ટોરેજ બટાટા',
+          tagChipsonaPotato: 'ચિપ્સોના અને બેબી બટાટા',
+          supplyCardTitle: 'સપ્લાય રૂટ્સ અને ભાવ છૂટ',
+          sup1Label: 'નિયમિત અને બલ્ક ઓર્ડર પર ભાવ છૂટ',
+          sup1Val: 'નિયમિત વ્યાપાર અને મોટા ઓર્ડર પર ખાસ ભાવ છૂટ',
+          sup2Label: 'કોલેજો, હોસ્ટેલો, હોટેલો અને રેસ્ટોરન્ટ્સ',
+          sup2Val: 'વિશાખાપટ્ટનમની સંસ્થાઓ અને રસોડાઓ માટે વિશ્વસનીય સપ્લાય',
+          sup3Label: 'ઓર્ડર આધારિત જિલ્લા સપ્લાય',
+          sup3Val: 'વિશાખાપટ્ટનમથી તુની, નરસીપટ્ટનમ, વિઝિયાનગરમ, અરાકુ અને જિલ્લાઓ',
+          produceTitle: 'અમે આપતા ડુંગળી અને બટાટાના પ્રકારો',
+          produceSub: 'રિટેલ, હોટેલો, હોસ્ટેલો અને મોટા રસોડા માટે યોગ્ય પ્રકારો',
+          p1Title: 'લાલ અને નાસિક ડુંગળી',
+          p1Desc: 'રોજિંદા વેચાણ, ગ્રેવી અને શાક માટે મજબૂત લાલ અને નાસિક ડુંગળી.',
+          p2Title: 'સફેદ અને સાંભાર ડુંગળી',
+          p2Desc: 'રેસ્ટોરન્ટ્સ, અથાણાં અને પરંપરાગત વાનગીઓ માટે સફેદ અને નાની સાંભાર ડુંગળી.',
+          p3Title: 'આગ્રા, ઈન્દોર અને કોલ્ડ-સ્ટોરેજ બટાટા',
+          p3Desc: 'રોજિંદા ઉપયોગ, બિરયાની અને કેટરિંગ માટે ગ્રેડ કરેલા બટાટા.',
+          p4Title: 'ચિપ્સોના અને બેબી બટાટા',
+          p4Desc: 'તળવા, નાસ્તા, રોસ્ટ અને ખાસ મેનુ માટે પસંદગીના બટાટા.',
+          locationTitle: 'સ્થળ',
+          locationSub: 'હરિ હરા ટ્રેડર્સ • જ્ઞાનાપુરમ હોલસેલ વેજિટેબલ માર્કેટ, વિશાખાપટ્ટનમ',
+          locShopTitle: 'હરિ હરા ટ્રેડર્સ (ડુંગળી, બટાટા વગેરે)',
+          locAddrHtml: 'શોપ નં. 10, જ્ઞાનાપુરમ હોલસેલ વેજિટેબલ માર્કેટ,<br />વિશાખાપટ્ટનમ – 530004, આંધ્ર પ્રદેશ',
+          gpsCoordsPrefix: 'ચોક્કસ GPS કોઓર્ડિનેટ્સ:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ઝૂમ 19z)',
+          gpsDefaultNote: 'તમારા વર્તમાન GPS સ્થાનથી દિશા મેળવવા નીચે ટેપ કરો.',
+          btnGps: 'લાઈવ GPS દિશા મેળવો',
+          btnMaps: 'ગૂગલ મેપ્સમાં ખોલો',
+          footerLeftHtml: '<strong>હરિ હરા ટ્રેડર્સ</strong> • માલિક: N. દીક્ષિત<br />શોપ નં. 10, જ્ઞાનાપુરમ હોલસેલ વેજિટેબલ માર્કેટ, વિશાખાપટ્ટનમ – 530004',
+          footerContactPrefix: 'ફોન:',
+          footerEmailPrefix: 'ઈમેલ:',
+          waFloat: 'વોટ્સએપ ઓર્ડર',
+          waAriaLabel: 'વોટ્સએપ પર હરિ હરા ટ્રેડર્સ સાથે ચેટ કરો',
+          waMsg: 'નમસ્તે હરિ હરા ટ્રેડર્સ, જથ્થાબંધ ડુંગળી અને બટાટાના પ્રકાર, સપ્લાય અને ભાવ છૂટ વિશે પૂછપરછ કરવી છે.',
+          gpsNotSupported: 'આ બ્રાઉઝરમાં GPS સપોર્ટ નથી. ગૂગલ મેપ્સ ખુલી રહ્યું છે...',
+          gpsDetecting: 'તમારું વર્તમાન GPS સ્થાન શોધાઈ રહ્યું છે...',
+          gpsLocked: 'સ્થાન મળ્યું ({origin}). દિશા ખુલી રહી છે...',
+          gpsDenied: 'લોકેશન પરવાનગી મળી નથી. સામાન્ય ગૂગલ મેપ્સ ખુલી રહ્યું છે...',
+          statusText: 'ગુજરાતી (Gujarati)'
+        },
+        bn: {
+          pageTitle: 'হরি হরা ট্রেডার্স | পাইকারি পেঁয়াজ ও আলু — বিশাখাপত্তনম',
+          brandName: 'হরি হরা ট্রেডার্স',
+          brandSub: 'পাইকারি পেঁয়াজ ও আলু • বিশাখাপত্তনম',
+          navAbout: 'পরিচিতি',
+          navProduce: 'জাতসমূহ',
+          navSupply: 'সরবরাহ',
+          navLocation: 'ঠিকানা',
+          waEnquiry: 'হোয়াটসঅ্যাপ',
+          pillBadge: '২০+ বছরের অভিজ্ঞতা • পাইকারি পেঁয়াজ ও আলু',
+          heroTitleHtml: 'বিভিন্ন জাতে <span>পেঁয়াজ ও আলু</span> পাইকারি সরবরাহ',
+          heroLead: 'পেঁয়াজ ও আলুর বিভিন্ন জাতে <strong>২০ বছরের পাইকারি ব্যবসার অভিজ্ঞতা</strong> নিয়ে, আমরা <strong>বিশাখাপত্তনমের কলেজ, হোস্টেল, রেস্তোরাঁ ও হোটেল</strong> এবং বিশাখাপত্তনম থেকে <strong>তুনি, নর্সিপত্তনম, ভিজিয়ানগরম, আরাকু</strong> ও <strong>অনকাপল্লি, বিশাখাপত্তনম, ভিজিয়ানগরম</strong> জেলার অন্যান্য স্থানে অর্ডার অনুযায়ী সরবরাহ করি। নিয়মিত ব্যবসা ও বাল্ক অর্ডারে মূল্য ছাড় দেওয়া হয়।',
+          heroWaCta: 'হোয়াটসঅ্যাপে কথা বলুন',
+          heroAboutCta: 'আমাদের ব্যবসা সম্পর্কে',
+          chipExp: '২০+ বছরের অভিজ্ঞতা',
+          chipGrades: 'পেঁয়াজ ও আলুর জাত • বাল্ক ছাড়',
+          chipClients: 'হোটেল, হোস্টেল, কলেজ • তুনি, আরাকু, ভিজিয়ানগরম',
+          ownerCardTitle: 'স্বত্বাধিকারী ও যোগাযোগ',
+          ownerLabel: 'মালিক',
+          ownerName: 'N. দীক্ষিত',
+          phoneLabel: 'ফোন / হোয়াটসঅ্যাপ',
+          emailLabel: 'ইমেইল আইডি',
+          addressLabel: 'দোকানের ঠিকানা',
+          aboutTitle: 'হরি হরা ট্রেডার্স সম্পর্কে',
+          aboutSub: '২০ বছরের অভিজ্ঞতা, তুনি–নর্সিপত্তনম–ভিজিয়ানগরম–আরাকু সরবরাহ ও ছাড়',
+          aboutCardTitle: '২০ বছরের পাইকারি পেঁয়াজ ও আলুর অভিজ্ঞতা',
+          aboutP1: '<strong>২০ বছরের অভিজ্ঞতা</strong> নিয়ে, <strong>হরি হরা ট্রেডার্স</strong> (স্বত্বাধিকারী <strong>N. দীক্ষিত</strong>, শপ নং. ১০, জ্ঞানাপুরম হোলসেল ভেজিটেবল মার্কেট, বিশাখাপত্তনম) বিভিন্ন জাতের পেঁয়াজ ও আলু পাইকারি দরে সরবরাহ করে।',
+          aboutP2: 'আমরা <strong>বিশাখাপত্তনমের কলেজ, হোস্টেল, রেস্তোরাঁ ও হোটেল</strong> এবং বিশাখাপত্তনম থেকে <strong>তুনি, নর্সিপত্তনম, ভিজিয়ানগরম, আরাকু</strong> ও <strong>অনকাপল্লি, বিশাখাপত্তনম, ভিজিয়ানগরম</strong> জেলার অন্যান্য স্থানে অর্ডার ভিত্তিতে সরবরাহ করি। নিয়মিত ও বাল্ক অর্ডারে মূল্য ছাড় রয়েছে।',
+          tagRedOnion: 'লাল পেঁয়াজ',
+          tagNasikOnion: 'নাসিক / গর্ভা পেঁয়াজ',
+          tagWhiteOnion: 'সাদা পেঁয়াজ',
+          tagSambarOnion: 'সাম্বার / ছোট পেঁয়াজ',
+          tagAgraPotato: 'আগ্রা / তাজা আলু',
+          tagIndorePotato: 'ইন্দোর ও কোল্ড-স্টোরেজ আলু',
+          tagChipsonaPotato: 'চিপসোনা ও বেবি আলু',
+          supplyCardTitle: 'সরবরাহ রুট ও মূল্য ছাড়',
+          sup1Label: 'নিয়মিত ও বাল্ক অর্ডারে মূল্য ছাড়',
+          sup1Val: 'নিয়মিত ব্যবসা ও বড় অর্ডারে বিশেষ পাইকারি মূল্য ছাড়',
+          sup2Label: 'কলেজ, হোস্টেল, হোটেল ও রেস্তোরাঁ',
+          sup2Val: 'বিশাখাপত্তনমের প্রতিষ্ঠান ও রান্নাঘরে নির্ভরযোগ্য সরবরাহ',
+          sup3Label: 'অর্ডার ভিত্তিক জেলা সরবরাহ',
+          sup3Val: 'বিশাখাপত্তনম থেকে তুনি, নর্সিপত্তনম, ভিজিয়ানগরম, আরাকু ও জেলাসমূহ',
+          produceTitle: 'আমরা যেসব পেঁয়াজ ও আলুর জাত সরবরাহ করি',
+          produceSub: 'খুচরা, হোটেল, হোস্টেল ও বড় রান্নাঘরের উপযোগী জাত',
+          p1Title: 'লাল ও নাসিক পেঁয়াজ',
+          p1Desc: 'দৈনন্দিন বিক্রি, গ্রেভি ও তরকারির জন্য দৃঢ় লাল ও নাসিক পেঁয়াজ।',
+          p2Title: 'সাদা ও সাম্বার পেঁয়াজ',
+          p2Desc: 'রেস্তোরাঁ, আচার ও ঐতিহ্যবাহী রান্নার জন্য সাদা ও ছোট সাম্বার পেঁয়াজ।',
+          p3Title: 'আগ্রা, ইন্দোর ও কোল্ড-স্টোরেজ আলু',
+          p3Desc: 'দৈনন্দিন ব্যবহার, বিরিয়ানি ও ক্যাটারিংয়ের জন্য গ্রেড করা আলু।',
+          p4Title: 'চিপসোনা ও বেবি আলু',
+          p4Desc: 'ভাজা, স্ন্যাকস, রোস্ট ও বিশেষ মেনুর জন্য বাছাই করা আলু।',
+          locationTitle: 'অবস্থান',
+          locationSub: 'হরি হরা ট্রেডার্স • জ্ঞানাপুরম হোলসেল ভেজিটেবল মার্কেট, বিশাখাপত্তনম',
+          locShopTitle: 'হরি হরা ট্রেডার্স (পেঁয়াজ, আলু ইত্যাদি)',
+          locAddrHtml: 'শপ নং. ১০, জ্ঞানাপুরম হোলসেল ভেজিটেবল মার্কেট,<br />বিশাখাপত্তনম – ৫৩০০০৪, অন্ধ্রপ্রদেশ',
+          gpsCoordsPrefix: 'সঠিক GPS স্থানাঙ্ক:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (জুম 19z)',
+          gpsDefaultNote: 'বর্তমান GPS অবস্থান থেকে দিকনির্দেশ পেতে নিচে ট্যাপ করুন।',
+          btnGps: 'লাইভ GPS দিকনির্দেশ পান',
+          btnMaps: 'গুগল ম্যাপসে খুলুন',
+          footerLeftHtml: '<strong>হরি হরা ট্রেডার্স</strong> • স্বত্বাধিকারী: N. দীক্ষিত<br />শপ নং. ১০, জ্ঞানাপুরম হোলসেল ভেজিটেবল মার্কেট, বিশাখাপত্তনম – ৫৩০০০৪',
+          footerContactPrefix: 'ফোন:',
+          footerEmailPrefix: 'ইমেইল:',
+          waFloat: 'হোয়াটসঅ্যাপ অর্ডার',
+          waAriaLabel: 'হোয়াটসঅ্যাপে হরি হরা ট্রেডার্সের সাথে চ্যাট করুন',
+          waMsg: 'নমস্কার হরি হরা ট্রেডার্স, পাইকারি পেঁয়াজ ও আলুর জাত, সরবরাহ এবং মূল্য ছাড় সম্পর্কে জানতে চাই।',
+          gpsNotSupported: 'এই ব্রাউজারে GPS সমর্থিত নয়। গুগল ম্যাপস খোলা হচ্ছে...',
+          gpsDetecting: 'আপনার বর্তমান GPS অবস্থান শনাক্ত করা হচ্ছে...',
+          gpsLocked: 'অবস্থান পাওয়া গেছে ({origin})। দিকনির্দেশ খোলা হচ্ছে...',
+          gpsDenied: 'লোকেশন অনুমতি দেওয়া হয়নি। সাধারণ গুগল ম্যাপস খোলা হচ্ছে...',
+          statusText: 'বাংলা (Bengali)'
+        },
+        pa: {
+          pageTitle: 'ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼ | ਥੋਕ ਪਿਆਜ਼ ਅਤੇ ਆਲੂ — ਵਿਸ਼ਾਖਾਪਟਨਮ',
+          brandName: 'ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼',
+          brandSub: 'ਥੋਕ ਪਿਆਜ਼ ਅਤੇ ਆਲੂ • ਵਿਸ਼ਾਖਾਪਟਨਮ',
+          navAbout: 'ਜਾਣਕਾਰੀ',
+          navProduce: 'ਕਿਸਮਾਂ',
+          navSupply: 'ਸਪਲਾਈ',
+          navLocation: 'ਟਿਕਾਣਾ',
+          waEnquiry: 'ਵਟਸਐਪ',
+          pillBadge: '20+ ਸਾਲ ਦਾ ਤਜਰਬਾ • ਥੋਕ ਪਿਆਜ਼ ਅਤੇ ਆਲੂ',
+          heroTitleHtml: 'ਵੱਖ-ਵੱਖ ਕਿਸਮਾਂ ਵਿੱਚ <span>ਪਿਆਜ਼ ਅਤੇ ਆਲੂ</span> ਦੀ ਥੋਕ ਸਪਲਾਈ',
+          heroLead: 'ਪਿਆਜ਼ ਅਤੇ ਆਲੂ ਦੀਆਂ ਵੱਖ-ਵੱਖ ਕਿਸਮਾਂ ਵਿੱਚ <strong>20 ਸਾਲਾਂ ਦੇ ਥੋਕ ਵਪਾਰ ਦੇ ਤਜਰਬੇ</strong> ਨਾਲ, ਅਸੀਂ <strong>ਵਿਸ਼ਾਖਾਪਟਨਮ ਦੇ ਕਾਲਜਾਂ, ਹੋਸਟਲਾਂ, ਰੈਸਟੋਰੈਂਟਾਂ ਅਤੇ ਹੋਟਲਾਂ</strong> ਅਤੇ ਵਿਸ਼ਾਖਾਪਟਨਮ ਤੋਂ <strong>ਤੁਨੀ, ਨਰਸੀਪਟਨਮ, ਵਿਜ਼ਿਆਨਗਰਮ, ਅਰਾਕੂ</strong> ਅਤੇ <strong>ਅਨਾਕਾਪੱਲੀ, ਵਿਸ਼ਾਖਾਪਟਨਮ, ਵਿਜ਼ਿਆਨਗਰਮ</strong> ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਹੋਰ ਥਾਵਾਂ ’ਤੇ ਆਰਡਰ ਅਨੁਸਾਰ ਸਪਲਾਈ ਕਰਦੇ ਹਾਂ। ਨਿਯਮਿਤ ਵਪਾਰ ਅਤੇ ਵੱਡੇ ਆਰਡਰਾਂ ’ਤੇ ਕੀਮਤ ਵਿੱਚ ਛੋਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।',
+          heroWaCta: 'ਵਟਸਐਪ ’ਤੇ ਗੱਲ ਕਰੋ',
+          heroAboutCta: 'ਸਾਡੇ ਕਾਰੋਬਾਰ ਬਾਰੇ',
+          chipExp: '20+ ਸਾਲ ਦਾ ਤਜਰਬਾ',
+          chipGrades: 'ਪਿਆਜ਼ ਅਤੇ ਆਲੂ ਕਿਸਮਾਂ • ਬਲਕ ਛੋਟ',
+          chipClients: 'ਹੋਟਲ, ਹੋਸਟਲ, ਕਾਲਜ • ਤੁਨੀ, ਅਰਾਕੂ, ਵਿਜ਼ਿਆਨਗਰਮ',
+          ownerCardTitle: 'ਮਾਲਕ ਅਤੇ ਸੰਪਰਕ',
+          ownerLabel: 'ਮਾਲਕ',
+          ownerName: 'N. ਦੀਕਸ਼ਿਤ',
+          phoneLabel: 'ਫ਼ੋਨ / ਵਟਸਐਪ',
+          emailLabel: 'ਈਮੇਲ ਆਈਡੀ',
+          addressLabel: 'ਦੁਕਾਨ ਦਾ ਪਤਾ',
+          aboutTitle: 'ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼ ਬਾਰੇ',
+          aboutSub: '20 ਸਾਲ ਦਾ ਤਜਰਬਾ, ਤੁਨੀ–ਨਰਸੀਪਟਨਮ–ਵਿਜ਼ਿਆਨਗਰਮ–ਅਰਾਕੂ ਸਪਲਾਈ ਅਤੇ ਛੋਟ',
+          aboutCardTitle: '20 ਸਾਲਾਂ ਦੀ ਥੋਕ ਪਿਆਜ਼ ਅਤੇ ਆਲੂ ਮੁਹਾਰਤ',
+          aboutP1: '<strong>20 ਸਾਲਾਂ ਦੇ ਤਜਰਬੇ</strong> ਨਾਲ, <strong>ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼</strong> (ਮਾਲਕ <strong>N. ਦੀਕਸ਼ਿਤ</strong>, ਸ਼ਾਪ ਨੰ. 10, ਗਿਆਨਾਪੁਰਮ ਹੋਲਸੇਲ ਵੈਜੀਟੇਬਲ ਮਾਰਕੀਟ, ਵਿਸ਼ਾਖਾਪਟਨਮ) ਵੱਖ-ਵੱਖ ਕਿਸਮਾਂ ਦੇ ਪਿਆਜ਼ ਅਤੇ ਆਲੂ ਥੋਕ ਵਿੱਚ ਮੁਹੱਈਆ ਕਰਵਾਉਂਦਾ ਹੈ।',
+          aboutP2: 'ਅਸੀਂ <strong>ਵਿਸ਼ਾਖਾਪਟਨਮ ਦੇ ਕਾਲਜਾਂ, ਹੋਸਟਲਾਂ, ਰੈਸਟੋਰੈਂਟਾਂ ਅਤੇ ਹੋਟਲਾਂ</strong> ਅਤੇ ਵਿਸ਼ਾਖਾਪਟਨਮ ਤੋਂ <strong>ਤੁਨੀ, ਨਰਸੀਪਟਨਮ, ਵਿਜ਼ਿਆਨਗਰਮ, ਅਰਾਕੂ</strong> ਅਤੇ <strong>ਅਨਾਕਾਪੱਲੀ, ਵਿਸ਼ਾਖਾਪਟਨਮ, ਵਿਜ਼ਿਆਨਗਰਮ</strong> ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਹੋਰ ਥਾਵਾਂ ’ਤੇ ਆਰਡਰ ਮੁਤਾਬਕ ਸਪਲਾਈ ਕਰਦੇ ਹਾਂ। ਨਿਯਮਿਤ ਅਤੇ ਵੱਡੇ ਆਰਡਰਾਂ ’ਤੇ ਛੋਟ ਮਿਲਦੀ ਹੈ।',
+          tagRedOnion: 'ਲਾਲ ਪਿਆਜ਼',
+          tagNasikOnion: 'ਨਾਸਿਕ / ਗਰਵਾ ਪਿਆਜ਼',
+          tagWhiteOnion: 'ਚਿੱਟਾ ਪਿਆਜ਼',
+          tagSambarOnion: 'ਸਾਂਭਰ / ਛੋਟਾ ਪਿਆਜ਼',
+          tagAgraPotato: 'ਆਗਰਾ / ਤਾਜ਼ੇ ਆਲੂ',
+          tagIndorePotato: 'ਇੰਦੌਰ ਅਤੇ ਕੋਲਡ-ਸਟੋਰੇਜ ਆਲੂ',
+          tagChipsonaPotato: 'ਚਿਪਸੋਨਾ ਅਤੇ ਬੇਬੀ ਆਲੂ',
+          supplyCardTitle: 'ਸਪਲਾਈ ਰੂਟ ਅਤੇ ਕੀਮਤ ਛੋਟਾਂ',
+          sup1Label: 'ਨਿਯਮਿਤ ਅਤੇ ਬਲਕ ਆਰਡਰ ’ਤੇ ਕੀਮਤ ਛੋਟ',
+          sup1Val: 'ਨਿਯਮਿਤ ਵਪਾਰ ਅਤੇ ਵੱਡੇ ਆਰਡਰਾਂ ’ਤੇ ਖ਼ਾਸ ਕੀਮਤ ਛੋਟ',
+          sup2Label: 'ਕਾਲਜ, ਹੋਸਟਲ, ਹੋਟਲ ਅਤੇ ਰੈਸਟੋਰੈਂਟ',
+          sup2Val: 'ਵਿਸ਼ਾਖਾਪਟਨਮ ਦੀਆਂ ਸੰਸਥਾਵਾਂ ਅਤੇ ਰਸੋਈਆਂ ਲਈ ਭਰੋਸੇਮੰਦ ਸਪਲਾਈ',
+          sup3Label: 'ਆਰਡਰ ਅਨੁਸਾਰ ਜ਼ਿਲ੍ਹਾ ਸਪਲਾਈ',
+          sup3Val: 'ਵਿਸ਼ਾਖਾਪਟਨਮ ਤੋਂ ਤੁਨੀ, ਨਰਸੀਪਟਨਮ, ਵਿਜ਼ਿਆਨਗਰਮ, ਅਰਾਕੂ ਅਤੇ ਜ਼ਿਲ੍ਹੇ',
+          produceTitle: 'ਸਾਡੇ ਕੋਲ ਉਪਲਬਧ ਪਿਆਜ਼ ਅਤੇ ਆਲੂ ਦੀਆਂ ਕਿਸਮਾਂ',
+          produceSub: 'ਪ੍ਰਚੂਨ, ਹੋਟਲਾਂ, ਹੋਸਟਲਾਂ ਅਤੇ ਵੱਡੀਆਂ ਰਸੋਈਆਂ ਲਈ ਢੁਕਵੀਆਂ ਕਿਸਮਾਂ',
+          p1Title: 'ਲਾਲ ਅਤੇ ਨਾਸਿਕ ਪਿਆਜ਼',
+          p1Desc: 'ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ, ਗਰੇਵੀ ਅਤੇ ਸਬਜ਼ੀਆਂ ਲਈ ਪੱਕੇ ਲਾਲ ਅਤੇ ਨਾਸਿਕ ਪਿਆਜ਼।',
+          p2Title: 'ਚਿੱਟਾ ਅਤੇ ਸਾਂਭਰ ਪਿਆਜ਼',
+          p2Desc: 'ਰੈਸਟੋਰੈਂਟਾਂ, ਅਚਾਰ ਅਤੇ ਰਵਾਇਤੀ ਪਕਵਾਨਾਂ ਲਈ ਚਿੱਟੇ ਅਤੇ ਛੋਟੇ ਸਾਂਭਰ ਪਿਆਜ਼।',
+          p3Title: 'ਆਗਰਾ, ਇੰਦੌਰ ਅਤੇ ਕੋਲਡ-ਸਟੋਰੇਜ ਆਲੂ',
+          p3Desc: 'ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ, ਬਿਰਿਆਨੀ ਅਤੇ ਕੇਟਰਿੰਗ ਲਈ ਗਰੇਡ ਕੀਤੇ ਆਲੂ।',
+          p4Title: 'ਚਿਪਸੋਨਾ ਅਤੇ ਬੇਬੀ ਆਲੂ',
+          p4Desc: 'ਤਲਣ, ਸਨੈਕਸ, ਰੋਸਟ ਅਤੇ ਖ਼ਾਸ ਮੀਨੂ ਲਈ ਚੁਣੇ ਹੋਏ ਆਲੂ।',
+          locationTitle: 'ਟਿਕਾਣਾ',
+          locationSub: 'ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼ • ਗਿਆਨਾਪੁਰਮ ਹੋਲਸੇਲ ਵੈਜੀਟੇਬਲ ਮਾਰਕੀਟ, ਵਿਸ਼ਾਖਾਪਟਨਮ',
+          locShopTitle: 'ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼ (ਪਿਆਜ਼, ਆਲੂ ਆਦਿ)',
+          locAddrHtml: 'ਸ਼ਾਪ ਨੰ. 10, ਗਿਆਨਾਪੁਰਮ ਹੋਲਸੇਲ ਵੈਜੀਟੇਬਲ ਮਾਰਕੀਟ,<br />ਵਿਸ਼ਾਖਾਪਟਨਮ – 530004, ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼',
+          gpsCoordsPrefix: 'ਸਹੀ GPS ਨਿਰਦੇਸ਼ਾਂਕ:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ਜ਼ੂਮ 19z)',
+          gpsDefaultNote: 'ਆਪਣੇ ਮੌਜੂਦਾ GPS ਟਿਕਾਣੇ ਤੋਂ ਦਿਸ਼ਾਵਾਂ ਲੈਣ ਲਈ ਹੇਠਾਂ ਦਬਾਓ।',
+          btnGps: 'ਲਾਈਵ GPS ਦਿਸ਼ਾਵਾਂ ਲਓ',
+          btnMaps: 'ਗੂਗਲ ਮੈਪਸ ਵਿੱਚ ਖੋਲ੍ਹੋ',
+          footerLeftHtml: '<strong>ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼</strong> • ਮਾਲਕ: N. ਦੀਕਸ਼ਿਤ<br />ਸ਼ਾਪ ਨੰ. 10, ਗਿਆਨਾਪੁਰਮ ਹੋਲਸੇਲ ਵੈਜੀਟੇਬਲ ਮਾਰਕੀਟ, ਵਿਸ਼ਾਖਾਪਟਨਮ – 530004',
+          footerContactPrefix: 'ਫ਼ੋਨ:',
+          footerEmailPrefix: 'ਈਮੇਲ:',
+          waFloat: 'ਵਟਸਐਪ ਆਰਡਰ',
+          waAriaLabel: 'ਵਟਸਐਪ ’ਤੇ ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼ ਨਾਲ ਗੱਲ ਕਰੋ',
+          waMsg: 'ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਹਰੀ ਹਰਾ ਟ੍ਰੇਡਰਜ਼, ਥੋਕ ਪਿਆਜ਼ ਅਤੇ ਆਲੂ ਦੀਆਂ ਕਿਸਮਾਂ, ਸਪਲਾਈ ਅਤੇ ਕੀਮਤ ਛੋਟ ਬਾਰੇ ਪੁੱਛਗਿੱਛ ਕਰਨੀ ਹੈ।',
+          gpsNotSupported: 'ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ GPS ਸਹਾਇਤਾ ਨਹੀਂ ਹੈ। ਗੂਗਲ ਮੈਪਸ ਖੋਲ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ...',
+          gpsDetecting: 'ਤੁਹਾਡਾ ਮੌਜੂਦਾ GPS ਟਿਕਾਣਾ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ...',
+          gpsLocked: 'ਟਿਕਾਣਾ ਮਿਲ ਗਿਆ ({origin})। ਦਿਸ਼ਾਵਾਂ ਖੋਲ੍ਹੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ...',
+          gpsDenied: 'ਲੋਕੇਸ਼ਨ ਇਜਾਜ਼ਤ ਨਹੀਂ ਮਿਲੀ। ਆਮ ਗੂਗਲ ਮੈਪਸ ਖੋਲ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ...',
+          statusText: 'ਪੰਜਾਬੀ (Punjabi)'
+        },
+        or: {
+          pageTitle: 'ହରି ହରା ଟ୍ରେଡର୍ସ | ହୋଲସେଲ ପିଆଜ ଓ ଆଳୁ — ବିଶାଖାପାଟଣା',
+          brandName: 'ହରି ହରା ଟ୍ରେଡର୍ସ',
+          brandSub: 'ହୋଲସେଲ ପିଆଜ ଓ ଆଳୁ • ବିଶାଖାପାଟଣା',
+          navAbout: 'ପରିଚୟ',
+          navProduce: 'କିସମ',
+          navSupply: 'ସପ୍ଲାଇ',
+          navLocation: 'ଠିକଣା',
+          waEnquiry: 'ହ୍ୱାଟ୍ସଆପ୍',
+          pillBadge: '୨୦+ ବର୍ଷର ଅଭିଜ୍ଞତା • ହୋଲସେଲ ପିଆଜ ଓ ଆଳୁ',
+          heroTitleHtml: 'ବିଭିନ୍ନ କିସମରେ <span>ପିଆଜ ଓ ଆଳୁ</span> ହୋଲସେଲ ଯୋଗାଣ',
+          heroLead: 'ପିଆଜ ଓ ଆଳୁର ବିଭିନ୍ନ କିସମରେ <strong>୨୦ ବର୍ଷର ହୋଲସେଲ ବ୍ୟବସାୟ ଅଭିଜ୍ଞତା</strong> ସହିତ, ଆମେ <strong>ବିଶାଖାପାଟଣାର କଲେଜ, ହଷ୍ଟେଲ, ରେଷ୍ଟୁରାଣ୍ଟ ଓ ହୋଟେଲ</strong> ଏବଂ ବିଶାଖାପାଟଣାରୁ <strong>ତୁନି, ନରସିପାଟଣା, ବିଜୟନଗରମ, ଅରାକୁ</strong> ଓ <strong>ଅନାକାପଲ୍ଲୀ, ବିଶାଖାପାଟଣା, ବିଜୟନଗରମ</strong> ଜିଲ୍ଲାର ଅନ୍ୟ ସ୍ଥାନକୁ ଅର୍ଡର ଅନୁଯାୟୀ ଯୋଗାଣ କରୁ। ନିୟମିତ ବ୍ୟବସାୟ ଓ ବଲ୍କ ଅର୍ଡରରେ ଦର ରିହାତି ଦିଆଯାଏ।',
+          heroWaCta: 'ହ୍ୱାଟ୍ସଆପ୍‌ରେ କଥା ହୁଅନ୍ତୁ',
+          heroAboutCta: 'ଆମ ବ୍ୟବସାୟ ବିଷୟରେ',
+          chipExp: '୨୦+ ବର୍ଷର ଅଭିଜ୍ଞତା',
+          chipGrades: 'ପିଆଜ ଓ ଆଳୁ କିସମ • ବଲ୍କ ରିହାତି',
+          chipClients: 'ହୋଟେଲ, ହଷ୍ଟେଲ, କଲେଜ • ତୁନି, ଅରାକୁ, ବିଜୟନଗରମ',
+          ownerCardTitle: 'ମାଲିକ ଓ ଯୋଗାଯୋଗ',
+          ownerLabel: 'ମାଲିକ',
+          ownerName: 'N. ଦୀକ୍ଷିତ',
+          phoneLabel: 'ଫୋନ୍ / ହ୍ୱାଟ୍ସଆପ୍',
+          emailLabel: 'ଇମେଲ୍ ଆଇଡି',
+          addressLabel: 'ଦୋକାନ ଠିକଣା',
+          aboutTitle: 'ହରି ହରା ଟ୍ରେଡର୍ସ ବିଷୟରେ',
+          aboutSub: '୨୦ ବର୍ଷ ଅଭିଜ୍ଞତା, ତୁନି–ନରସିପାଟଣା–ବିଜୟନଗରମ–ଅରାକୁ ଯୋଗାଣ ଓ ରିହାତି',
+          aboutCardTitle: '୨୦ ବର୍ଷର ହୋଲସେଲ ପିଆଜ ଓ ଆଳୁ ଅଭିଜ୍ଞତା',
+          aboutP1: '<strong>୨୦ ବର୍ଷର ଅଭିଜ୍ଞତା</strong> ସହିତ, <strong>ହରି ହରା ଟ୍ରେଡର୍ସ</strong> (ମାଲିକ <strong>N. ଦୀକ୍ଷିତ</strong>, ଶପ୍ ନଂ. ୧୦, ଜ୍ଞାନାପୁରମ ହୋଲସେଲ ଭେଜିଟେବଲ ମାର୍କେଟ, ବିଶାଖାପାଟଣା) ବିଭିନ୍ନ କିସମର ପିଆଜ ଓ ଆଳୁ ହୋଲସେଲରେ ଯୋଗାଏ।',
+          aboutP2: 'ଆମେ <strong>ବିଶାଖାପାଟଣାର କଲେଜ, ହଷ୍ଟେଲ, ରେଷ୍ଟୁରାଣ୍ଟ ଓ ହୋଟେଲ</strong> ଏବଂ ବିଶାଖାପାଟଣାରୁ <strong>ତୁନି, ନରସିପାଟଣା, ବିଜୟନଗରମ, ଅରାକୁ</strong> ଓ <strong>ଅନାକାପଲ୍ଲୀ, ବିଶାଖାପାଟଣା, ବିଜୟନଗରମ</strong> ଜିଲ୍ଲାର ଅନ୍ୟ ସ୍ଥାନକୁ ଅର୍ଡର ଭିତ୍ତିରେ ଯୋଗାଣ କରୁ। ନିୟମିତ ଓ ବଲ୍କ ଅର୍ଡରରେ ଦର ରିହାତି ମିଳେ।',
+          tagRedOnion: 'ଲାଲ ପିଆଜ',
+          tagNasikOnion: 'ନାସିକ / ଗର୍ଭା ପିଆଜ',
+          tagWhiteOnion: 'ଧଳା ପିଆଜ',
+          tagSambarOnion: 'ସାମ୍ବର / ଛୋଟ ପିଆଜ',
+          tagAgraPotato: 'ଆଗ୍ରା / ତାଜା ଆଳୁ',
+          tagIndorePotato: 'ଇନ୍ଦୋର ଓ କୋଲ୍ଡ-ଷ୍ଟୋରେଜ ଆଳୁ',
+          tagChipsonaPotato: 'ଚିପସୋନା ଓ ବେବି ଆଳୁ',
+          supplyCardTitle: 'ଯୋଗାଣ ମାର୍ଗ ଓ ଦର ରିହାତି',
+          sup1Label: 'ନିୟମିତ ଓ ବଲ୍କ ଅର୍ଡରରେ ଦର ରିହାତି',
+          sup1Val: 'ନିୟମିତ ବ୍ୟବସାୟ ଓ ବଡ଼ ଅର୍ଡରରେ ବିଶେଷ ଦର ରିହାତି',
+          sup2Label: 'କଲେଜ, ହଷ୍ଟେଲ, ହୋଟେଲ ଓ ରେଷ୍ଟୁରାଣ୍ଟ',
+          sup2Val: 'ବିଶାଖାପାଟଣାର ଅନୁଷ୍ଠାନ ଓ ରୋଷେଇଘର ପାଇଁ ନିୟମିତ ଯୋଗାଣ',
+          sup3Label: 'ଅର୍ଡର ଭିତ୍ତିକ ଜିଲ୍ଲା ଯୋଗାଣ',
+          sup3Val: 'ବିଶାଖାପାଟଣାରୁ ତୁନି, ନରସିପାଟଣା, ବିଜୟନଗରମ, ଅରାକୁ ଓ ଜିଲ୍ଲାଗୁଡ଼ିକ',
+          produceTitle: 'ଆମେ ଯୋଗାଉଥିବା ପିଆଜ ଓ ଆଳୁର କିସମ',
+          produceSub: 'ଖୁଚୁରା, ହୋଟେଲ, ହଷ୍ଟେଲ ଓ ବଡ଼ ରୋଷେଇଘର ପାଇଁ ଉପଯୁକ୍ତ କିସମ',
+          p1Title: 'ଲାଲ ଓ ନାସିକ ପିଆଜ',
+          p1Desc: 'ଦୈନନ୍ଦିନ ବିକ୍ରି, ଗ୍ରେଭି ଓ ତରକାରୀ ପାଇଁ ଶକ୍ତ ଲାଲ ଓ ନାସିକ ପିଆଜ।',
+          p2Title: 'ଧଳା ଓ ସାମ୍ବର ପିଆଜ',
+          p2Desc: 'ରେଷ୍ଟୁରାଣ୍ଟ, ଆଚାର ଓ ପାରମ୍ପରିକ ଖାଦ୍ୟ ପାଇଁ ଧଳା ଓ ଛୋଟ ସାମ୍ବର ପିଆଜ।',
+          p3Title: 'ଆଗ୍ରା, ଇନ୍ଦୋର ଓ କୋଲ୍ଡ-ଷ୍ଟୋରେଜ ଆଳୁ',
+          p3Desc: 'ଦୈନନ୍ଦିନ ବ୍ୟବହାର, ବିରିୟାନୀ ଓ କ୍ୟାଟରିଂ ପାଇଁ ଗ୍ରେଡ୍ ହୋଇଥିବା ଆଳୁ।',
+          p4Title: 'ଚିପସୋନା ଓ ବେବି ଆଳୁ',
+          p4Desc: 'ଭଜା, ସ୍ନାକ୍ସ, ରୋଷ୍ଟ ଓ ସ୍ୱତନ୍ତ୍ର ମେନୁ ପାଇଁ ବଛା ଆଳୁ।',
+          locationTitle: 'ଠିକଣା',
+          locationSub: 'ହରି ହରା ଟ୍ରେଡର୍ସ • ଜ୍ଞାନାପୁରମ ହୋଲସେଲ ଭେଜିଟେବଲ ମାର୍କେଟ, ବିଶାଖାପାଟଣା',
+          locShopTitle: 'ହରି ହରା ଟ୍ରେଡର୍ସ (ପିଆଜ, ଆଳୁ ଇତ୍ୟାଦି)',
+          locAddrHtml: 'ଶପ୍ ନଂ. ୧୦, ଜ୍ଞାନାପୁରମ ହୋଲସେଲ ଭେଜିଟେବଲ ମାର୍କେଟ,<br />ବିଶାଖାପାଟଣା – ୫୩୦୦୦୪, ଆନ୍ଧ୍ରପ୍ରଦେଶ',
+          gpsCoordsPrefix: 'ସଠିକ୍ GPS ସ୍ଥାନାଙ୍କ:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ଜୁମ୍ 19z)',
+          gpsDefaultNote: 'ଆପଣଙ୍କ ବର୍ତ୍ତମାନ GPS ସ୍ଥାନରୁ ଦିଗ ଜାଣିବାକୁ ତଳେ ଟାପ୍ କରନ୍ତୁ।',
+          btnGps: 'ଲାଇଭ୍ GPS ଦିଗ ପାଆନ୍ତୁ',
+          btnMaps: 'ଗୁଗୁଲ୍ ମ୍ୟାପ୍ସରେ ଖୋଲନ୍ତୁ',
+          footerLeftHtml: '<strong>ହରି ହରା ଟ୍ରେଡର୍ସ</strong> • ମାଲିକ: N. ଦୀକ୍ଷିତ<br />ଶପ୍ ନଂ. ୧୦, ଜ୍ଞାନାପୁରମ ହୋଲସେଲ ଭେଜିଟେବଲ ମାର୍କେଟ, ବିଶାଖାପାଟଣା – ୫୩୦୦୦୪',
+          footerContactPrefix: 'ଫୋନ୍:',
+          footerEmailPrefix: 'ଇମେଲ୍:',
+          waFloat: 'ହ୍ୱାଟ୍ସଆପ୍ ଅର୍ଡର',
+          waAriaLabel: 'ହ୍ୱାଟ୍ସଆପ୍‌ରେ ହରି ହରା ଟ୍ରେଡର୍ସ ସହ କଥା ହୁଅନ୍ତୁ',
+          waMsg: 'ନମସ୍କାର ହରି ହରା ଟ୍ରେଡର୍ସ, ହୋଲସେଲ ପିଆଜ ଓ ଆଳୁ କିସମ, ଯୋଗାଣ ଏବଂ ଦର ରିହାତି ବିଷୟରେ ଜାଣିବାକୁ ଚାହୁଁଛି।',
+          gpsNotSupported: 'ଏହି ବ୍ରାଉଜରରେ GPS ସପୋର୍ଟ ନାହିଁ। ଗୁଗୁଲ୍ ମ୍ୟାପ୍ସ ଖୋଲା ଯାଉଛି...',
+          gpsDetecting: 'ଆପଣଙ୍କ ବର୍ତ୍ତମାନ GPS ସ୍ଥାନ ଖୋଜା ଯାଉଛି...',
+          gpsLocked: 'ସ୍ଥାନ ମିଳିଲା ({origin})। ଦିଗ ଖୋଲା ଯାଉଛି...',
+          gpsDenied: 'ଲୋକେସନ୍ ଅନୁମତି ମିଳିଲା ନାହିଁ। ସାଧାରଣ ଗୁଗୁଲ୍ ମ୍ୟାପ୍ସ ଖୋଲା ଯାଉଛି...',
+          statusText: 'ଓଡ଼ିଆ (Odia)'
+        },
+        as: {
+          pageTitle: 'হৰি হৰা ট্ৰেডাৰ্ছ | পাইকাৰী পিয়াজ আৰু আলু — বিশাখাপট্টনম',
+          brandName: 'হৰি হৰা ট্ৰেডাৰ্ছ',
+          brandSub: 'পাইকাৰী পিয়াজ আৰু আলু • বিশাখাপট্টনম',
+          navAbout: 'পৰিচয়',
+          navProduce: 'বিধসমূহ',
+          navSupply: 'যোগান',
+          navLocation: 'ঠিকনা',
+          waEnquiry: 'হোৱাটছএপ',
+          pillBadge: '২০+ বছৰৰ অভিজ্ঞতা • পাইকাৰী পিয়াজ আৰু আলু',
+          heroTitleHtml: 'বিভিন্ন বিধত <span>পিয়াজ আৰু আলু</span> পাইকাৰী যোগান',
+          heroLead: 'পিয়াজ আৰু আলুৰ বিভিন্ন বিধত <strong>২০ বছৰৰ পাইকাৰী ব্যৱসায়ৰ অভিজ্ঞতা</strong>ৰে, আমি <strong>বিশাখাপট্টনমৰ কলেজ, হোষ্টেল, ৰেষ্টুৰেণ্ট আৰু হোটেল</strong> তথা বিশাখাপট্টনমৰ পৰা <strong>তুনি, নৰ্চিপট্টনম, ভিজিয়ানগৰম, আৰাকু</strong> আৰু <strong>অনাকাপল্লী, বিশাখাপট্টনম, ভিজিয়ানগৰম</strong> জিলাৰ অন্যান্য স্থানলৈ অৰ্ডাৰ অনুসৰি যোগান ধৰোঁ। নিয়মীয়া ব্যৱসায় আৰু বৃহৎ অৰ্ডাৰত মূল্য ৰেহাই দিয়া হয়।',
+          heroWaCta: 'হোৱাটছএপত কথা পাতক',
+          heroAboutCta: 'আমাৰ ব্যৱসায়ৰ বিষয়ে',
+          chipExp: '২০+ বছৰৰ অভিজ্ঞতা',
+          chipGrades: 'পিয়াজ আৰু আলুৰ বিধ • বাল্ক ৰেহাই',
+          chipClients: 'হোটেল, হোষ্টেল, কলেজ • তুনি, আৰাকু, ভিজিয়ানগৰম',
+          ownerCardTitle: 'স্বত্বাধিকাৰী আৰু যোগাযোগ',
+          ownerLabel: 'মালিক',
+          ownerName: 'N. দীক্ষিত',
+          phoneLabel: 'ফোন / হোৱাটছএপ',
+          emailLabel: 'ইমেইল আইডি',
+          addressLabel: 'দোকানৰ ঠিকনা',
+          aboutTitle: 'হৰি হৰা ট্ৰেডাৰ্ছৰ বিষয়ে',
+          aboutSub: '২০ বছৰ অভিজ্ঞতা, তুনি–নৰ্চিপট্টনম–ভিজিয়ানগৰম–আৰাকু যোগান আৰু ৰেহাই',
+          aboutCardTitle: '২০ বছৰৰ পাইকাৰী পিয়াজ আৰু আলুৰ অভিজ্ঞতা',
+          aboutP1: '<strong>২০ বছৰৰ অভিজ্ঞতা</strong>ৰে, <strong>হৰি হৰা ট্ৰেডাৰ্ছ</strong> (স্বত্বাধিকাৰী <strong>N. দীক্ষিত</strong>, শ্বপ নং. ১০, জ্ঞানাপুৰম হোলছেল ভেজিটেবল মাৰ্কেট, বিশাখাপট্টনম) বিভিন্ন বিধৰ পিয়াজ আৰু আলু পাইকাৰী দৰত যোগান ধৰে।',
+          aboutP2: 'আমি <strong>বিশাখাপট্টনমৰ কলেজ, হোষ্টেল, ৰেষ্টুৰেণ্ট আৰু হোটেল</strong> তথা বিশাখাপট্টনমৰ পৰা <strong>তুনি, নৰ্চিপট্টনম, ভিজিয়ানগৰম, আৰাকু</strong> আৰু <strong>অনাকাপল্লী, বিশাখাপট্টনম, ভিজিয়ানগৰম</strong> জিলাৰ অন্যান্য স্থানলৈ অৰ্ডাৰ মতে যোগান ধৰোঁ। নিয়মীয়া আৰু বৃহৎ অৰ্ডাৰত মূল্য ৰেহাই উপলব্ধ।',
+          tagRedOnion: 'ৰঙা পিয়াজ',
+          tagNasikOnion: 'নাছিক / গৰ্ভা পিয়াজ',
+          tagWhiteOnion: 'বগা পিয়াজ',
+          tagSambarOnion: 'সাম্বাৰ / সৰু পিয়াজ',
+          tagAgraPotato: 'আগ্ৰা / সতেজ আলু',
+          tagIndorePotato: 'ইন্দোৰ আৰু ক’ল্ড-ষ্ট’ৰেজ আলু',
+          tagChipsonaPotato: 'চিপছ’না আৰু বেবী আলু',
+          supplyCardTitle: 'যোগান পথ আৰু মূল্য ৰেহাই',
+          sup1Label: 'নিয়মীয়া আৰু বাল্ক অৰ্ডাৰত মূল্য ৰেহাই',
+          sup1Val: 'নিয়মীয়া ব্যৱসায় আৰু বৃহৎ অৰ্ডাৰত বিশেষ মূল্য ৰেহাই',
+          sup2Label: 'কলেজ, হোষ্টেল, হোটেল আৰু ৰেষ্টুৰেণ্ট',
+          sup2Val: 'বিশাখাপট্টনমৰ প্ৰতিষ্ঠান আৰু পাকঘৰৰ বাবে নিৰ্ভৰযোগ্য যোগান',
+          sup3Label: 'অৰ্ডাৰ ভিত্তিক জিলা যোগান',
+          sup3Val: 'বিশাখাপট্টনমৰ পৰা তুনি, নৰ্চিপট্টনম, ভিজিয়ানগৰম, আৰাকু আৰু জিলাসমূহ',
+          produceTitle: 'আমি যোগান ধৰা পিয়াজ আৰু আলুৰ বিধসমূহ',
+          produceSub: 'খুচুৰা, হোটেল, হোষ্টেল আৰু ডাঙৰ পাকঘৰৰ উপযোগী বিধ',
+          p1Title: 'ৰঙা আৰু নাছিক পিয়াজ',
+          p1Desc: 'দৈনন্দিন বিক্ৰী, গ্ৰেভী আৰু তৰকাৰীৰ বাবে টান ৰঙা আৰু নাছিক পিয়াজ।',
+          p2Title: 'বগা আৰু সাম্বাৰ পিয়াজ',
+          p2Desc: 'ৰেষ্টুৰেণ্ট, আচাৰ আৰু পৰম্পৰাগত ব্যঞ্জনৰ বাবে বগা আৰু সৰু সাম্বাৰ পিয়াজ।',
+          p3Title: 'আগ্ৰা, ইন্দোৰ আৰু ক’ল্ড-ষ্ট’ৰেজ আলু',
+          p3Desc: 'দৈনন্দিন ব্যৱহাৰ, বিৰিয়ানী আৰু কেটাৰিঙৰ বাবে শ্ৰেণীভুক্ত আলু।',
+          p4Title: 'চিপছ’না আৰু বেবী আলু',
+          p4Desc: 'ভজা, স্নেকছ, ৰ’ষ্ট আৰু বিশেষ মেনুৰ বাবে নিৰ্বাচিত আলু।',
+          locationTitle: 'স্থান',
+          locationSub: 'হৰি হৰা ট্ৰেডাৰ্ছ • জ্ঞানাপুৰম হোলছেল ভেজিটেবল মাৰ্কেট, বিশাখাপট্টনম',
+          locShopTitle: 'হৰি হৰা ট্ৰেডাৰ্ছ (পিয়াজ, আলু আদি)',
+          locAddrHtml: 'শ্বপ নং. ১০, জ্ঞানাপুৰম হোলছেল ভেজিটেবল মাৰ্কেট,<br />বিশাখাপট্টনম – ৫৩০০০৪, অন্ধ্ৰপ্ৰদেশ',
+          gpsCoordsPrefix: 'সঠিক GPS স্থানাংক:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (জুম 19z)',
+          gpsDefaultNote: 'আপোনাৰ বৰ্তমানৰ GPS স্থানৰ পৰা দিশ জানিবলৈ তলত টিপক।',
+          btnGps: 'লাইভ GPS দিশ লওক',
+          btnMaps: 'গুগল মেপছত খোলক',
+          footerLeftHtml: '<strong>হৰি হৰা ট্ৰেডাৰ্ছ</strong> • স্বত্বাধিকাৰী: N. দীক্ষিত<br />শ্বপ নং. ১০, জ্ঞানাপুৰম হোলছেল ভেজিটেবল মাৰ্কেট, বিশাখাপট্টনম – ৫৩০০০৪',
+          footerContactPrefix: 'ফোন:',
+          footerEmailPrefix: 'ইমেইল:',
+          waFloat: 'হোৱাটছএপ অৰ্ডাৰ',
+          waAriaLabel: 'হোৱাটছএপত হৰি হৰা ট্ৰেডাৰ্ছৰ সৈতে কথা পাতক',
+          waMsg: 'নমস্কাৰ হৰি হৰা ট্ৰেডাৰ্ছ, পাইকাৰী পিয়াজ আৰু আলুৰ বিধ, যোগান আৰু মূল্য ৰেহাইৰ বিষয়ে জানিব বিচাৰোঁ।',
+          gpsNotSupported: 'এই ব্ৰাউজাৰত GPS সমৰ্থিত নহয়। গুগল মেপছ খোলা হৈছে...',
+          gpsDetecting: 'আপোনাৰ বৰ্তমানৰ GPS স্থান চিনাক্ত কৰা হৈছে...',
+          gpsLocked: 'স্থান পোৱা গ’ল ({origin})। দিশ খোলা হৈছে...',
+          gpsDenied: 'অৱস্থানৰ অনুমতি দিয়া নহ’ল। সাধাৰণ গুগল মেপছ খোলা হৈছে...',
+          statusText: 'অসমীয়া (Assamese)'
+        },
+        ur: {
+          pageTitle: 'ہری ہرا ٹریڈرز | تھوک پیاز اور آلو — وشاکھاپٹنم',
+          brandName: 'ہری ہرا ٹریڈرز',
+          brandSub: 'تھوک پیاز اور آلو • وشاکھاپٹنم',
+          navAbout: 'تعارف',
+          navProduce: 'اقسام',
+          navSupply: 'سپلائی',
+          navLocation: 'مقام',
+          waEnquiry: 'واٹس ایپ',
+          pillBadge: '20+ سال کا تجربہ • تھوک پیاز اور آلو',
+          heroTitleHtml: 'مختلف اقسام میں <span>پیاز اور آلو</span> کی تھوک فراہمی',
+          heroLead: 'پیاز اور آلو کی مختلف اقسام میں <strong>20 سال کے تھوک کاروبار کے تجربے</strong> کے ساتھ، ہم <strong>وشاکھاپٹنم کے کالجز، ہاسٹلز، ریسٹورنٹس اور ہوٹلوں</strong> نیز وشاکھاپٹنم سے <strong>تونی، نرسی پٹنم، وجیانگرم، اراکو</strong> اور <strong>اناکاپلی، وشاکھاپٹنم، وجیانگرم</strong> اضلاع کے دیگر مقامات پر آرڈر کے مطابق سپلائی کرتے ہیں۔ باقاعدہ کاروبار اور بڑے آرڈرز پر قیمت میں رعایت دی جاتی ہے۔',
+          heroWaCta: 'واٹس ایپ پر بات کریں',
+          heroAboutCta: 'ہمارے کاروبار کے بارے میں',
+          chipExp: '20+ سال کا تجربہ',
+          chipGrades: 'پیاز اور آلو کی اقسام • بلک رعایت',
+          chipClients: 'ہوٹل، ہاسٹل، کالج • تونی، اراکو، وجیانگرم',
+          ownerCardTitle: 'مالک اور رابطہ',
+          ownerLabel: 'مالک',
+          ownerName: 'N. دیکشت',
+          phoneLabel: 'فون / واٹس ایپ',
+          emailLabel: 'ای میل آئی ڈی',
+          addressLabel: 'دکان کا پتہ',
+          aboutTitle: 'ہری ہرا ٹریڈرز کے بارے میں',
+          aboutSub: '20 سال تجربہ، تونی–نرسی پٹنم–وجیانگرم–اراکو سپلائی اور رعایت',
+          aboutCardTitle: '20 سال کی تھوک پیاز اور آلو مہارت',
+          aboutP1: '<strong>20 سال کے تجربے</strong> کے ساتھ، <strong>ہری ہرا ٹریڈرز</strong> (مالک <strong>N. دیکشت</strong>، شاپ نمبر 10، گیانا پورم ہول سیل ویجیٹیبل مارکیٹ، وشاکھاپٹنم) مختلف اقسام کے پیاز اور آلو تھوک میں فراہم کرتا ہے۔',
+          aboutP2: 'ہم <strong>وشاکھاپٹنم کے کالجز، ہاسٹلز، ریسٹورنٹس اور ہوٹلوں</strong> نیز وشاکھاپٹنم سے <strong>تونی، نرسی پٹنم، وجیانگرم، اراکو</strong> اور <strong>اناکاپلی، وشاکھاپٹنم، وجیانگرم</strong> اضلاع کے دیگر مقامات پر آرڈر کے مطابق سپلائی کرتے ہیں۔ باقاعدہ اور بڑے آرڈرز پر قیمت میں رعایت ملتی ہے۔',
+          tagRedOnion: 'سرخ پیاز',
+          tagNasikOnion: 'ناسک / گروا پیاز',
+          tagWhiteOnion: 'سفید پیاز',
+          tagSambarOnion: 'سامبھر / چھوٹا پیاز',
+          tagAgraPotato: 'آگرہ / تازہ آلو',
+          tagIndorePotato: 'اندور اور کولڈ اسٹوریج آلو',
+          tagChipsonaPotato: 'چپسونا اور بیبی آلو',
+          supplyCardTitle: 'سپلائی روٹس اور قیمت میں رعایت',
+          sup1Label: 'باقاعدہ اور بلک آرڈرز پر قیمت میں رعایت',
+          sup1Val: 'باقاعدہ کاروبار اور بڑے آرڈرز پر خصوصی تھوک رعایت',
+          sup2Label: 'کالجز، ہاسٹلز، ہوٹل اور ریسٹورنٹس',
+          sup2Val: 'وشاکھاپٹنم کے اداروں اور کچنز کے لیے قابل اعتماد سپلائی',
+          sup3Label: 'آرڈر کے مطابق ضلعی سپلائی',
+          sup3Val: 'وشاکھاپٹنم سے تونی، نرسی پٹنم، وجیانگرم، اراکو اور اضلاع',
+          produceTitle: 'پیاز اور آلو کی اقسام جو ہم فراہم کرتے ہیں',
+          produceSub: 'ریٹیل، ہوٹل، ہاسٹل اور بڑے کچنز کے لیے موزوں اقسام',
+          p1Title: 'سرخ اور ناسک پیاز',
+          p1Desc: 'روزمرہ فروخت، گریوی اور سالن کے لیے مضبوط سرخ اور ناسک پیاز۔',
+          p2Title: 'سفید اور سامبھر پیاز',
+          p2Desc: 'ریسٹورنٹس، اچار اور روایتی پکوانوں کے لیے سفید اور چھوٹے سامبھر پیاز۔',
+          p3Title: 'آگرہ، اندور اور کولڈ اسٹوریج آلو',
+          p3Desc: 'روزمرہ استعمال، بریانی اور کیٹرنگ کے لیے گریڈ شدہ آلو۔',
+          p4Title: 'چپسونا اور بیبی آلو',
+          p4Desc: 'تلنے، اسنیکس، روسٹ اور خاص مینو کے لیے منتخب آلو۔',
+          locationTitle: 'مقام',
+          locationSub: 'ہری ہرا ٹریڈرز • گیانا پورم ہول سیل ویجیٹیبل مارکیٹ، وشاکھاپٹنم',
+          locShopTitle: 'ہری ہرا ٹریڈرز (پیاز، آلو وغیرہ)',
+          locAddrHtml: 'شاپ نمبر 10، گیانا پورم ہول سیل ویجیٹیبل مارکیٹ،<br />وشاکھاپٹنم – 530004، آندھرا پردیش',
+          gpsCoordsPrefix: 'درست GPS کوآرڈینیٹس:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (زوم 19z)',
+          gpsDefaultNote: 'اپنے موجودہ GPS مقام سے راستہ معلوم کرنے کے لیے نیچے ٹیپ کریں۔',
+          btnGps: 'لائیو GPS ہدایات حاصل کریں',
+          btnMaps: 'گوگل میپس میں کھولیں',
+          footerLeftHtml: '<strong>ہری ہرا ٹریڈرز</strong> • مالک: N. دیکشت<br />شاپ نمبر 10، گیانا پورم ہول سیل ویجیٹیبل مارکیٹ، وشاکھاپٹنم – 530004',
+          footerContactPrefix: 'فون:',
+          footerEmailPrefix: 'ای میل:',
+          waFloat: 'واٹس ایپ آرڈر',
+          waAriaLabel: 'واٹس ایپ پر ہری ہرا ٹریڈرز سے بات کریں',
+          waMsg: 'السلام علیکم ہری ہرا ٹریڈرز، تھوک پیاز اور آلو کی اقسام، سپلائی اور قیمت میں رعایت کے بارے میں معلومات درکار ہیں۔',
+          gpsNotSupported: 'اس براؤزر میں GPS دستیاب نہیں ہے۔ گوگل میپس کھل رہا ہے...',
+          gpsDetecting: 'آپ کا موجودہ GPS مقام معلوم کیا جا رہا ہے...',
+          gpsLocked: 'مقام مل گیا ({origin})۔ راستہ کھل رہا ہے...',
+          gpsDenied: 'مقام کی اجازت نہیں ملی۔ عام گوگل میپس کھل رہا ہے...',
+          statusText: 'اردو (Urdu)'
+        },
+        mai: {
+          pageTitle: 'हरि हरा ट्रेडर्स | थोक पियाज आ आलु — विशाखापत्तनम',
+          brandName: 'हरि हरा ट्रेडर्स',
+          brandSub: 'थोक पियाज आ आलु • विशाखापत्तनम',
+          navAbout: 'परिचय',
+          navProduce: 'किस्म',
+          navSupply: 'सप्लाई',
+          navLocation: 'स्थान',
+          waEnquiry: 'व्हाट्सएप',
+          pillBadge: '20+ सालक अनुभव • थोक पियाज आ आलु',
+          heroTitleHtml: 'विभिन्न किस्म मे <span>पियाज आ आलु</span> केर थोक आपूर्ति',
+          heroLead: 'पियाज आ आलु केर विभिन्न किस्म मे <strong>20 सालक थोक व्यापार अनुभव</strong> संग, हम <strong>विशाखापत्तनमक कॉलेज, हॉस्टल, रेस्तरां आ होटल</strong> तथा विशाखापत्तनम सँ <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> आ <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलाक अन्य स्थान पर ऑर्डर अनुसार आपूर्ति करैत छी। नियमित व्यापार आ थोक ऑर्डर पर दाम मे छूट देल जाइत अछि।',
+          heroWaCta: 'व्हाट्सएप पर बात करू',
+          heroAboutCta: 'हमर व्यापारक बारे मे',
+          chipExp: '20+ सालक अनुभव',
+          chipGrades: 'पियाज आ आलु किस्म • थोक छूट',
+          chipClients: 'होटल, हॉस्टल, कॉलेज • तुनी, अराकू, विजयनगरम',
+          ownerCardTitle: 'मालिक आ संपर्क',
+          ownerLabel: 'मालिक',
+          ownerName: 'N. दीक्षित',
+          phoneLabel: 'फोन / व्हाट्सएप',
+          emailLabel: 'ईमेल आईडी',
+          addressLabel: 'दुकानक पता',
+          aboutTitle: 'हरि हरा ट्रेडर्सक बारे मे',
+          aboutSub: '20 साल अनुभव, तुनी–नरसीपट्टनम–विजयनगरम–अराकू सप्लाई आ छूट',
+          aboutCardTitle: '20 सालक थोक पियाज आ आलु अनुभव',
+          aboutP1: '<strong>20 सालक अनुभव</strong> संग, <strong>हरि हरा ट्रेडर्स</strong> (मालिक <strong>N. दीक्षित</strong>, शॉप नं. 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम) विभिन्न किस्मक पियाज आ आलु थोक मे उपलब्ध करबैत अछि।',
+          aboutP2: 'हम <strong>विशाखापत्तनमक कॉलेज, हॉस्टल, रेस्तरां आ होटल</strong> तथा विशाखापत्तनम सँ <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> आ <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलाक अन्य स्थान पर ऑर्डर अनुसार सप्लाई करैत छी। नियमित आ थोक ऑर्डर पर दाम मे छूट भेटैत अछि।',
+          tagRedOnion: 'लाल पियाज',
+          tagNasikOnion: 'नासिक / गर्वा पियाज',
+          tagWhiteOnion: 'उज्जर पियाज',
+          tagSambarOnion: 'सांबर / छोट पियाज',
+          tagAgraPotato: 'आगरा / ताजा आलु',
+          tagIndorePotato: 'इंदौर आ कोल्ड-स्टोरेज आलु',
+          tagChipsonaPotato: 'चिप्सोना आ बेबी आलु',
+          supplyCardTitle: 'सप्लाई मार्ग आ दाम छूट',
+          sup1Label: 'नियमित आ थोक ऑर्डर पर दाम छूट',
+          sup1Val: 'नियमित व्यापार आ थोक ऑर्डर पर विशेष दाम छूट',
+          sup2Label: 'कॉलेज, हॉस्टल, होटल आ रेस्तरां',
+          sup2Val: 'विशाखापत्तनमक संस्थान आ रसोई लेल भरोसेमंद सप्लाई',
+          sup3Label: 'ऑर्डर अनुसार जिला सप्लाई',
+          sup3Val: 'विशाखापत्तनम सँ तुनी, नरसीपट्टनम, विजयनगरम, अराकू आ जिला',
+          produceTitle: 'हमर द्वारा देल जाइवला पियाज आ आलुक किस्म',
+          produceSub: 'रिटेल, होटल, हॉस्टल आ पैघ रसोई लेल उपयुक्त किस्म',
+          p1Title: 'लाल आ नासिक पियाज',
+          p1Desc: 'दैनिक बिक्री, ग्रेवी आ तरकारी लेल मजबूत लाल आ नासिक पियाज।',
+          p2Title: 'उज्जर आ सांबर पियाज',
+          p2Desc: 'रेस्तरां, अचार आ पारंपरिक पकवान लेल उज्जर आ छोट सांबर पियाज।',
+          p3Title: 'आगरा, इंदौर आ कोल्ड-स्टोरेज आलु',
+          p3Desc: 'दैनिक उपयोग, बिरयानी आ कैटरिंग लेल ग्रेड कएल आलु।',
+          p4Title: 'चिप्सोना आ बेबी आलु',
+          p4Desc: 'तरबा, स्नैक्स, रोस्ट आ खास मेनू लेल चुनल आलु।',
+          locationTitle: 'स्थान',
+          locationSub: 'हरि हरा ट्रेडर्स • ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम',
+          locShopTitle: 'हरि हरा ट्रेडर्स (पियाज, आलु आदि)',
+          locAddrHtml: 'शॉप नं. 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट,<br />विशाखापत्तनम – 530004, आंध्र प्रदेश',
+          gpsCoordsPrefix: 'सटीक GPS निर्देशांक:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (जूम 19z)',
+          gpsDefaultNote: 'अपन वर्तमान GPS स्थान सँ दिशा लेबाक लेल नीचाँ टैप करू।',
+          btnGps: 'लाइव GPS दिशा लिअ',
+          btnMaps: 'गूगल मैप्स मे खोलू',
+          footerLeftHtml: '<strong>हरि हरा ट्रेडर्स</strong> • मालिक: N. दीक्षित<br />शॉप नं. 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम – 530004',
+          footerContactPrefix: 'फोन:',
+          footerEmailPrefix: 'ईमेल:',
+          waFloat: 'व्हाट्सएप ऑर्डर',
+          waAriaLabel: 'व्हाट्सएप पर हरि हरा ट्रेडर्स सँ बात करू',
+          waMsg: 'नमस्कार हरि हरा ट्रेडर्स, थोक पियाज आ आलुक किस्म, सप्लाई आ दाम छूटक बारे मे जनकारी चाही।',
+          gpsNotSupported: 'ई ब्राउजर मे GPS समर्थित नहि अछि। गूगल मैप्स खुलि रहल अछि...',
+          gpsDetecting: 'अहाँक वर्तमान GPS स्थान खोजल जा रहल अछि...',
+          gpsLocked: 'स्थान भेटल ({origin})। दिशा खुलि रहल अछि...',
+          gpsDenied: 'लोकेशन अनुमति नहि भेटल। सामान्य गूगल मैप्स खुलि रहल अछि...',
+          statusText: 'मैथिली (Maithili)'
+        },
+        sat: {
+          pageTitle: 'ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ | ᱛᱷᱚᱠ ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ — ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ',
+          brandName: 'ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ',
+          brandSub: 'ᱛᱷᱚᱠ ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ • ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ',
+          navAbout: 'ᱵᱟᱵᱚᱛ',
+          navProduce: 'ᱞᱮᱠᱟᱱ',
+          navSupply: 'ᱥᱟᱯᱞᱟᱭ',
+          navLocation: 'ᱴᱷᱟᱶ',
+          waEnquiry: 'ᱣᱟᱴᱥᱟᱯ',
+          pillBadge: '᱒᱐+ ᱥᱮᱨᱢᱟ ᱟᱹᱱᱩᱵᱷᱚᱵ • ᱛᱷᱚᱠ ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ',
+          heroTitleHtml: 'ᱵᱷᱮᱜᱟᱨ ᱞᱮᱠᱟᱱ <span>ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ</span> ᱛᱷᱚᱠ ᱥᱟᱯᱞᱟᱭ',
+          heroLead: 'ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ ᱨᱮᱭᱟᱜ ᱵᱷᱮᱜᱟᱨ ᱞᱮᱠᱟᱱ ᱨᱮ <strong>᱒᱐ ᱥᱮᱨᱢᱟ ᱛᱷᱚᱠ ᱵᱮᱯᱟᱨ ᱟᱹᱱᱩᱵᱷᱚᱵ</strong> ᱥᱟᱶ, ᱟᱞᱮ <strong>ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱨᱮᱭᱟᱜ ᱠᱚᱞᱮᱡᱽ, ᱦᱚᱥᱴᱮᱞ, ᱨᱮᱥᱴᱚᱨᱮᱱᱴ ᱟᱨ ᱦᱚᱴᱮᱞ</strong> ᱟᱨ ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱠᱷᱚᱱ <strong>ᱛᱩᱱᱤ, ᱱᱟᱨᱥᱤᱯᱟᱴᱱᱟᱢ, ᱵᱤᱡᱚᱭᱱᱟᱜᱟᱨᱟᱢ, ᱟᱨᱟᱠᱩ</strong> ᱟᱨ <strong>ᱟᱱᱟᱠᱟᱯᱟᱞᱞᱤ, ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ, ᱵᱤᱡᱚᱭᱱᱟᱜᱟᱨᱟᱢ</strong> ᱡᱤᱞᱟ ᱨᱮᱭᱟᱜ ᱮᱴᱟᱜ ᱴᱷᱟᱶ ᱨᱮ ᱚᱨᱰᱟᱨ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱯᱞᱟᱭ ᱞᱮᱭᱟ ᱾ ᱱᱤᱭᱟᱹᱢᱤᱛ ᱵᱮᱯᱟᱨ ᱟᱨ ᱰᱷᱮᱨ ᱚᱨᱰᱟᱨ ᱨᱮ ᱫᱟᱢ ᱠᱚᱢ ᱧᱟᱢᱚᱜᱼᱟ ᱾',
+          heroWaCta: 'ᱣᱟᱴᱥᱟᱯ ᱨᱮ ᱨᱚᱲ ᱢᱮ',
+          heroAboutCta: 'ᱟᱞᱮᱭᱟᱜ ᱵᱮᱯᱟᱨ ᱵᱟᱵᱚᱛ',
+          chipExp: '᱒᱐+ ᱥᱮᱨᱢᱟ ᱟᱹᱱᱩᱵᱷᱚᱵ',
+          chipGrades: 'ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ ᱞᱮᱠᱟᱱ • ᱰᱷᱮᱨ ᱪᱷᱩᱴ',
+          chipClients: 'ᱦᱚᱴᱮᱞ, ᱦᱚᱥᱴᱮᱞ, ᱠᱚᱞᱮᱡᱽ • ᱛᱩᱱᱤ, ᱟᱨᱟᱠᱩ, ᱵᱤᱡᱚᱭᱱᱟᱜᱟᱨᱟᱢ',
+          ownerCardTitle: 'ᱢᱟᱹᱞᱤᱠ ᱟᱨ ᱡᱚᱲᱟᱣ',
+          ownerLabel: 'ᱢᱟᱹᱞᱤᱠ',
+          ownerName: 'N. ᱫᱤᱠᱥᱤᱛ',
+          phoneLabel: 'ᱯᱷᱚᱱ / ᱣᱟᱴᱥᱟᱯ',
+          emailLabel: 'ᱤᱢᱮᱞ ᱟᱭᱰᱤ',
+          addressLabel: 'ᱫᱚᱠᱟᱱ ᱴᱷᱤᱠᱟᱹᱱᱟ',
+          aboutTitle: 'ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ ᱵᱟᱵᱚᱛ',
+          aboutSub: '᱒᱐ ᱥᱮᱨᱢᱟ ᱟᱹᱱᱩᱵᱷᱚᱵ, ᱛᱩᱱᱤ–ᱱᱟᱨᱥᱤᱯᱟᱴᱱᱟᱢ–ᱵᱤᱡᱚᱭᱱᱟᱜᱟᱨᱟᱢ–ᱟᱨᱟᱠᱩ ᱥᱟᱯᱞᱟᱭ',
+          aboutCardTitle: '᱒᱐ ᱥᱮᱨᱢᱟ ᱛᱷᱚᱠ ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ ᱟᱹᱱᱩᱵᱷᱚᱵ',
+          aboutP1: '<strong>᱒᱐ ᱥᱮᱨᱢᱟ ᱟᱹᱱᱩᱵᱷᱚᱵ</strong> ᱥᱟᱶ, <strong>ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ</strong> (ᱢᱟᱹᱞᱤᱠ <strong>N. ᱫᱤᱠᱥᱤᱛ</strong>, ᱥᱚᱯ ᱱᱚ. ᱑᱐, ᱜᱭᱟᱱᱟᱯᱩᱨᱟᱢ ᱦᱚᱞᱥᱮᱞ ᱵᱷᱮᱡᱤᱴᱮᱵᱚᱞ ᱢᱟᱨᱠᱮᱴ, ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ) ᱵᱷᱮᱜᱟᱨ ᱞᱮᱠᱟᱱ ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ ᱛᱷᱚᱠ ᱛᱮ ᱮᱢᱟᱭᱟ ᱾',
+          aboutP2: 'ᱟᱞᱮ <strong>ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱨᱮᱭᱟᱜ ᱠᱚᱞᱮᱡᱽ, ᱦᱚᱥᱴᱮᱞ, ᱨᱮᱥᱴᱚᱨᱮᱱᱴ ᱟᱨ ᱦᱚᱴᱮᱞ</strong> ᱟᱨ ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱠᱷᱚᱱ <strong>ᱛᱩᱱᱤ, ᱱᱟᱨᱥᱤᱯᱟᱴᱱᱟᱢ, ᱵᱤᱡᱚᱭᱱᱟᱜᱟᱨᱟᱢ, ᱟᱨᱟᱠᱩ</strong> ᱟᱨ <strong>ᱟᱱᱟᱠᱟᱯᱟᱞᱞᱤ, ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ, ᱵᱤᱡᱚᱭᱱᱟᱜᱟᱨᱟᱢ</strong> ᱡᱤᱞᱟ ᱨᱮ ᱚᱨᱰᱟᱨ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱯᱞᱟᱭ ᱞᱮᱭᱟ ᱾ ᱱᱤᱭᱟᱹᱢᱤᱛ ᱟᱨ ᱰᱷᱮᱨ ᱚᱨᱰᱟᱨ ᱨᱮ ᱫᱟᱢ ᱠᱚᱢ ᱦᱩᱭᱩᱜᱼᱟ ᱾',
+          tagRedOnion: 'ᱟᱨᱟᱜ ᱯᱤᱭᱟᱡᱽ',
+          tagNasikOnion: 'ᱱᱟᱥᱤᱠ / ᱜᱟᱨᱵᱷᱟ ᱯᱤᱭᱟᱡᱽ',
+          tagWhiteOnion: 'ᱯᱩᱸᱰ ᱯᱤᱭᱟᱡᱽ',
+          tagSambarOnion: 'ᱥᱟᱢᱵᱷᱟᱨ / ᱠᱟᱹᱴᱤᱡ ᱯᱤᱭᱟᱡᱽ',
+          tagAgraPotato: 'ᱟᱜᱽᱨᱟ / ᱛᱟᱡᱟ ᱟᱹᱞᱩ',
+          tagIndorePotato: 'ᱤᱱᱫᱚᱨ ᱟᱨ ᱠᱚᱞᱰ-ᱥᱴᱚᱨᱮᱡ ᱟᱹᱞᱩ',
+          tagChipsonaPotato: 'ᱪᱤᱯᱥᱚᱱᱟ ᱟᱨ ᱵᱮᱵᱤ ᱟᱹᱞᱩ',
+          supplyCardTitle: 'ᱥᱟᱯᱞᱟᱭ ᱰᱟᱦᱟᱨ ᱟᱨ ᱫᱟᱢ ᱪᱷᱩᱴ',
+          sup1Label: 'ᱱᱤᱭᱟᱹᱢᱤᱛ ᱟᱨ ᱰᱷᱮᱨ ᱚᱨᱰᱟᱨ ᱨᱮ ᱫᱟᱢ ᱪᱷᱩᱴ',
+          sup1Val: 'ᱱᱤᱭᱟᱹᱢᱤᱛ ᱵᱮᱯᱟᱨ ᱟᱨ ᱰᱷᱮᱨ ᱚᱨᱰᱟᱨ ᱨᱮ ᱵᱤᱥᱮᱥ ᱫᱟᱢ ᱪᱷᱩᱴ',
+          sup2Label: 'ᱠᱚᱞᱮᱡᱽ, ᱦᱚᱥᱴᱮᱞ, ᱦᱚᱴᱮᱞ ᱟᱨ ᱨᱮᱥᱴᱚᱨᱮᱱᱴ',
+          sup2Val: 'ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱨᱮᱭᱟᱜ ᱥᱚᱸᱥᱛᱷᱟ ᱟᱨ ᱨᱟᱱᱫᱷᱟᱱ ᱚᱲᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱯᱞᱟᱭ',
+          sup3Label: 'ᱚᱨᱰᱟᱨ ᱞᱮᱠᱟᱛᱮ ᱡᱤᱞᱟ ᱥᱟᱯᱞᱟᱭ',
+          sup3Val: 'ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱠᱷᱚᱱ ᱛᱩᱱᱤ, ᱱᱟᱨᱥᱤᱯᱟᱴᱱᱟᱢ, ᱵᱤᱡᱚᱭᱱᱟᱜᱟᱨᱟᱢ, ᱟᱨᱟᱠᱩ ᱟᱨ ᱡᱤᱞᱟ',
+          produceTitle: 'ᱟᱞᱮ ᱥᱟᱯᱞᱟᱭ ᱮᱫ ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ ᱞᱮᱠᱟᱱ',
+          produceSub: 'ᱨᱤᱴᱮᱞ, ᱦᱚᱴᱮᱞ, ᱦᱚᱥᱴᱮᱞ ᱟᱨ ᱢᱟᱨᱟᱝ ᱨᱟᱱᱫᱷᱟᱱ ᱚᱲᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱞᱮᱠᱟᱱ',
+          p1Title: 'ᱟᱨᱟᱜ ᱟᱨ ᱱᱟᱥᱤᱠ ᱯᱤᱭᱟᱡᱽ',
+          p1Desc: 'ᱫᱤᱱᱟᱹᱢ ᱟᱹᱠᱷᱨᱤᱧ, ᱜᱨᱮᱵᱷᱤ ᱟᱨ ᱩᱛᱩ ᱞᱟᱹᱜᱤᱫ ᱟᱨᱟᱜ ᱟᱨ ᱱᱟᱥᱤᱠ ᱯᱤᱭᱟᱡᱽ ᱾',
+          p2Title: 'ᱯᱩᱸᱰ ᱟᱨ ᱥᱟᱢᱵᱷᱟᱨ ᱯᱤᱭᱟᱡᱽ',
+          p2Desc: 'ᱨᱮᱥᱴᱚᱨᱮᱱᱴ, ᱟᱪᱟᱨ ᱟᱨ ᱟᱹᱨᱤᱪᱟᱹᱞᱤ ᱡᱚᱢᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱯᱩᱸᱰ ᱟᱨ ᱠᱟᱹᱴᱤᱡ ᱥᱟᱢᱵᱷᱟᱨ ᱯᱤᱭᱟᱡᱽ ᱾',
+          p3Title: 'ᱟᱜᱽᱨᱟ, ᱤᱱᱫᱚᱨ ᱟᱨ ᱠᱚᱞᱰ-ᱥᱴᱚᱨᱮᱡ ᱟᱹᱞᱩ',
+          p3Desc: 'ᱫᱤᱱᱟᱹᱢ ᱵᱮᱵᱷᱟᱨ, ᱵᱤᱨᱭᱟᱱᱤ ᱟᱨ ᱠᱮᱴᱟᱨᱤᱝ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱞᱩ ᱾',
+          p4Title: 'ᱪᱤᱯᱥᱚᱱᱟ ᱟᱨ ᱵᱮᱵᱤ ᱟᱹᱞᱩ',
+          p4Desc: 'ᱵᱷᱟᱡᱟ, ᱥᱱᱮᱠᱥ, ᱨᱚᱥᱴ ᱟᱨ ᱵᱤᱥᱮᱥ ᱢᱮᱱᱩ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱞᱩ ᱾',
+          locationTitle: 'ᱴᱷᱟᱶ',
+          locationSub: 'ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ • ᱜᱭᱟᱱᱟᱯᱩᱨᱟᱢ ᱦᱚᱞᱥᱮᱞ ᱵᱷᱮᱡᱤᱴᱮᱵᱚᱞ ᱢᱟᱨᱠᱮᱴ, ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ',
+          locShopTitle: 'ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ (ᱯᱤᱭᱟᱡᱽ, ᱟᱹᱞᱩ ᱮᱢᱟᱱ)',
+          locAddrHtml: 'ᱥᱚᱯ ᱱᱚ. ᱑᱐, ᱜᱭᱟᱱᱟᱯᱩᱨᱟᱢ ᱦᱚᱞᱥᱮᱞ ᱵᱷᱮᱡᱤᱴᱮᱵᱚᱞ ᱢᱟᱨᱠᱮᱴ,<br />ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ – ᱕᱓᱐᱐᱐᱔, ᱟᱱᱫᱷᱨᱟ ᱯᱨᱚᱫᱮᱥ',
+          gpsCoordsPrefix: 'ᱥᱟᱹᱛᱤᱠ GPS ᱠᱚ-ᱚᱨᱰᱤᱱᱮᱴᱥ:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ᱡᱩᱢ 19z)',
+          gpsDefaultNote: 'ᱱᱤᱛᱚᱜᱟᱜ GPS ᱴᱷᱟᱶ ᱠᱷᱚᱱ ᱰᱟᱦᱟᱨ ᱵᱟᱰᱟᱭ ᱞᱟᱹᱜᱤᱫ ᱞᱟᱛᱟᱨ ᱨᱮ ᱴᱮᱯ ᱢᱮ ᱾',
+          btnGps: 'ᱞᱟᱭᱤᱵᱷ GPS ᱰᱟᱦᱟᱨ ᱧᱟᱢ ᱢᱮ',
+          btnMaps: 'ᱜᱩᱜᱩᱞ ᱢᱮᱯᱥ ᱨᱮ ᱡᱷᱤᱡ ᱢᱮ',
+          footerLeftHtml: '<strong>ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ</strong> • ᱢᱟᱹᱞᱤᱠ: N. ᱫᱤᱠᱥᱤᱛ<br />ᱥᱚᱯ ᱱᱚ. ᱑᱐, ᱜᱭᱟᱱᱟᱯᱩᱨᱟᱢ ᱦᱚᱞᱥᱮᱞ ᱵᱷᱮᱡᱤᱴᱮᱵᱚᱞ ᱢᱟᱨᱠᱮᱴ, ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ – ᱕᱓᱐᱐᱐᱔',
+          footerContactPrefix: 'ᱯᱷᱚᱱ:',
+          footerEmailPrefix: 'ᱤᱢᱮᱞ:',
+          waFloat: 'ᱣᱟᱴᱥᱟᱯ ᱚᱨᱰᱟᱨ',
+          waAriaLabel: 'ᱣᱟᱴᱥᱟᱯ ᱨᱮ ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ ᱥᱟᱶ ᱪᱮᱴ ᱢᱮ',
+          waMsg: 'ᱡᱚᱦᱟᱨ ᱦᱚᱨᱤ ᱦᱚᱨᱟ ᱴᱨᱮᱰᱟᱨᱥ, ᱛᱷᱚᱠ ᱯᱤᱭᱟᱡᱽ ᱟᱨ ᱟᱹᱞᱩ ᱞᱮᱠᱟᱱ, ᱥᱟᱯᱞᱟᱭ ᱟᱨ ᱫᱟᱢ ᱪᱷᱩᱴ ᱵᱟᱵᱚᱛ ᱵᱟᱰᱟᱭ ᱥᱟᱱᱟᱭᱮᱫᱟ ᱾',
+          gpsNotSupported: 'ᱱᱚᱣᱟ ᱵᱨᱟᱣᱡᱟᱨ ᱨᱮ GPS ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾ ᱜᱩᱜᱩᱞ ᱢᱮᱯᱥ ᱡᱷᱤᱡᱚᱜ ᱠᱟᱱᱟ...',
+          gpsDetecting: 'ᱟᱢᱟᱜ ᱱᱤᱛᱚᱜᱟᱜ GPS ᱴᱷᱟᱶ ᱯᱟᱸᱡᱟᱜ ᱠᱟᱱᱟ...',
+          gpsLocked: 'ᱴᱷᱟᱶ ᱧᱟᱢ ᱮᱱᱟ ({origin}) ᱾ ᱰᱟᱦᱟᱨ ᱡᱷᱤᱡᱚᱜ ᱠᱟᱱᱟ...',
+          gpsDenied: 'ᱴᱷᱟᱶ ᱨᱮᱭᱟᱜ ᱟனுᱢᱟᱛᱤ ᱵᱟᱝ ᱧᱟᱢ ᱞᱮᱱᱟ ᱾ ᱥᱟᱫᱷᱟᱨᱚᱱ ᱜᱩᱜᱩᱞ ᱢᱮᱯᱥ ᱡᱷᱤᱡᱚᱜ ᱠᱟᱱᱟ...',
+          statusText: 'ᱥᱟᱱᱛᱟᱲᱤ (Santali)'
+        },
+        ks: {
+          pageTitle: 'ہری ہرا ٹریڈرز | تھوک گنڈہ تہٕ آلو — وشاکھاپٹنم',
+          brandName: 'ہری ہرا ٹریڈرز',
+          brandSub: 'تھوک گنڈہ تہٕ آلو • وشاکھاپٹنم',
+          navAbout: 'تعارف',
+          navProduce: 'قسمہٕ',
+          navSupply: 'سپلائی',
+          navLocation: 'جاہ',
+          waEnquiry: 'واٹس ایپ',
+          pillBadge: '20+ ورِین ہُنٛد تجربہٕ • تھوک گنڈہ تہٕ آلو',
+          heroTitleHtml: 'مختلف قسمن مَنٛز <span>گنڈہ تہٕ آلو</span> ہُنٛد تھوک سپلائی',
+          heroLead: 'گنڈہ تہٕ آلو ہُنٛد مختلف قسمن مَنٛز <strong>20 ورِین ہُنٛد تھوک کاروباری تجربہٕ</strong> سۭتۍ، أسۍ <strong>وشاکھاپٹنم کؠن کالجَن، ہاسٹلَن، ریستورانَن تہٕ ہوٹلَن</strong> تہٕ وشاکھاپٹنم پیٹھہٕ <strong>تونی، نرسی پٹنم، وجیانگرم، اراکو</strong> تہٕ <strong>اناکاپلی، وشاکھاپٹنم، وجیانگرم</strong> ضلعَن کؠن باقی جاین پؠٹھ آرڈر مُطٲبِق سپلائی کران چھِ۔ باقاعدٕ کاروبار تہٕ بٔڑین آرڈرَن پؠٹھ قٟمتہٕ مَنٛز رِعایت چھِ دِنہٕ یِوان۔',
+          heroWaCta: 'واٹس ایپ پؠٹھ کتھ کٔرِو',
+          heroAboutCta: 'سٲنۍ کاروبار مُتعلِق',
+          chipExp: '20+ ورِین ہُنٛد تجربہٕ',
+          chipGrades: 'گنڈہ تہٕ آلو قسمہٕ • بٔڑ رِعایت',
+          chipClients: 'ہوٹل، ہاسٹل، کالج • تونی، اراکو، وجیانگرم',
+          ownerCardTitle: 'مٲلِک تہٕ رابطہٕ',
+          ownerLabel: 'مٲلِک',
+          ownerName: 'N. دیکشت',
+          phoneLabel: 'فون / واٹس ایپ',
+          emailLabel: 'ای میل آئی ڈی',
+          addressLabel: 'دُکانُک پَتہٕ',
+          aboutTitle: 'ہری ہرا ٹریڈرز مُتعلِق',
+          aboutSub: '20 ورِین تجربہٕ، تونی–نرسی پٹنم–وجیانگرم–اراکو سپلائی تہٕ رِعایت',
+          aboutCardTitle: '20 ورِین ہُنٛد تھوک گنڈہ تہٕ آلو تجربہٕ',
+          aboutP1: '<strong>20 ورِین ہُنٛد تجربہٕ</strong> سۭتۍ، <strong>ہری ہرا ٹریڈرز</strong> (مٲلِک <strong>N. دیکشت</strong>، شاپ نمبر 10، گیانا پورم ہول سیل ویجیٹیبل مارکیٹ، وشاکھاپٹنم) مختلف قسمن ہُنٛد گنڈہ تہٕ آلو تھوک پٲٹھۍ دِوان چھُ۔',
+          aboutP2: 'أسۍ <strong>وشاکھاپٹنم کؠن کالجَن، ہاسٹلَن، ریستورانَن تہٕ ہوٹلَن</strong> تہٕ وشاکھاپٹنم پیٹھہٕ <strong>تونی، نرسی پٹنم، وجیانگرم، اراکو</strong> تہٕ <strong>اناکاپلی، وشاکھاپٹنم، وجیانگرم</strong> ضلعَن کؠن باقی جاین پؠٹھ آرڈر مُطٲبِق سپلائی کران چھِ۔ باقاعدٕ تہٕ بٔڑین آرڈرَن پؠٹھ رِعایت چھِ میلان۔',
+          tagRedOnion: 'وۄزُل گنڈہ',
+          tagNasikOnion: 'ناسک / گروا گنڈہ',
+          tagWhiteOnion: 'سۄفٲد گنڈہ',
+          tagSambarOnion: 'سامبھر / لۄکُٹ گنڈہ',
+          tagAgraPotato: 'آگرہ / تازٕ آلو',
+          tagIndorePotato: 'اندور تہٕ کولڈ سٹوریج آلو',
+          tagChipsonaPotato: 'چپسونا تہٕ بیبی آلو',
+          supplyCardTitle: 'سپلائی وتہٕ تہٕ قٟمت رِعایتہٕ',
+          sup1Label: 'باقاعدٕ تہٕ بٔڑین آرڈرَن پؠٹھ قٟمت رِعایت',
+          sup1Val: 'باقاعدٕ کاروبار تہٕ بٔڑین آرڈرَن پؠٹھ خاص تھوک رِعایت',
+          sup2Label: 'کالج، ہاسٹل، ہوٹل تہٕ ریستوران',
+          sup2Val: 'وشاکھاپٹنم کؠن اِدارَن تہٕ کچنَن خٲطرٕ بھروسہٕ منٛد سپلائی',
+          sup3Label: 'آرڈر مُطٲبِق ضلعٕ وار سپلائی',
+          sup3Val: 'وشاکھاپٹنم پیٹھہٕ تونی، نرسی پٹنم، وجیانگرم، اراکو تہٕ ضلعہٕ',
+          produceTitle: 'گنڈہ تہٕ آلو ہُنٛد قسمہٕ یِم أسۍ دِوان چھِ',
+          produceSub: 'ریٹیل، ہوٹل، ہاسٹل تہٕ بٔڑین کچنَن خٲطرٕ مُناسِب قسمہٕ',
+          p1Title: 'وۄزُل تہٕ ناسک گنڈہ',
+          p1Desc: 'روزانہٕ کَنہٕ، گریوی تہٕ سبزی خٲطرٕ مضبوٗط وۄزُل تہٕ ناسک گنڈہ۔',
+          p2Title: 'سۄفٲد تہٕ سامبھر گنڈہ',
+          p2Desc: 'ریستوران، اچار تہٕ رؠوٲیتی کھؠنَن خٲطرٕ سۄفٲد تہٕ لۄکُٹ سامبھر گنڈہ۔',
+          p3Title: 'آگرہ، اندور تہٕ کولڈ سٹوریج آلو',
+          p3Desc: 'روزانہٕ اِستعمال، بریانی تہٕ کیٹرنگ خٲطرٕ گریڈ کرنہٕ آمُت آلو۔',
+          p4Title: 'چپسونا تہٕ بیبی آلو',
+          p4Desc: 'تَلنہٕ، سنیکس، روسٹ تہٕ خاص مینو خٲطرٕ ژٲرِتھ آلو۔',
+          locationTitle: 'جاہ',
+          locationSub: 'ہری ہرا ٹریڈرز • گیانا پورم ہول سیل ویجیٹیبل مارکیٹ، وشاکھاپٹنم',
+          locShopTitle: 'ہری ہرا ٹریڈرز (گنڈہ، آلو وغیرہ)',
+          locAddrHtml: 'شاپ نمبر 10، گیانا پورم ہول سیل ویجیٹیبل مارکیٹ،<br />وشاکھاپٹنم – 530004، آندھرا پردیش',
+          gpsCoordsPrefix: 'درُست GPS کوآرڈینیٹس:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (زوم 19z)',
+          gpsDefaultNote: 'پنٛنہِ موجودٕ GPS جایہِ پیٹھہٕ وتھ وُچھنہٕ خٲطرٕ بۄنہٕ ٹؠپ کٔرِو۔',
+          btnGps: 'لائیو GPS وتھ حٲصِل کٔرِو',
+          btnMaps: 'گوگل میپس مَنٛز کھوٗلِو',
+          footerLeftHtml: '<strong>ہری ہرا ٹریڈرز</strong> • مٲلِک: N. دیکشت<br />شاپ نمبر 10، گیانا پورم ہول سیل ویجیٹیبل مارکیٹ، وشاکھاپٹنم – 530004',
+          footerContactPrefix: 'فون:',
+          footerEmailPrefix: 'ای میل:',
+          waFloat: 'واٹس ایپ آرڈر',
+          waAriaLabel: 'واٹس ایپ پؠٹھ ہری ہرا ٹریڈرز سۭتۍ چیٹ کٔرِو',
+          waMsg: 'آداب ہری ہرا ٹریڈرز، تھوک گنڈہ تہٕ آلو ہُنٛد قسمن، سپلائی تہٕ رِعایت مُتعلِق زانکٲری لۄزِ۔',
+          gpsNotSupported: 'اَتھ براؤزرَس مَنٛز GPS چھُ نہٕ دستیاب۔ گوگل میپس چھُ کھُلان...',
+          gpsDetecting: 'تُہُنٛد موجودٕ GPS جاہ چھُ لبنہٕ یِوان...',
+          gpsLocked: 'جاہ لَبہٕ ({origin})۔ وتھ چھُ کھُلان...',
+          gpsDenied: 'جایہِ ہُنٛد اِجازتھ میلیو نہٕ۔ عام گوگل میپس چھُ کھُلان...',
+          statusText: 'کٲشُر (Kashmiri)'
+        },
+        ne: {
+          pageTitle: 'हरि हरा ट्रेडर्स | थोक प्याज र आलु — विशाखापत्तनम',
+          brandName: 'हरि हरा ट्रेडर्स',
+          brandSub: 'थोक प्याज र आलु • विशाखापत्तनम',
+          navAbout: 'परिचय',
+          navProduce: 'जातहरू',
+          navSupply: 'आपूर्ति',
+          navLocation: 'स्थान',
+          waEnquiry: 'ह्वाट्सएप',
+          pillBadge: '२०+ वर्षको अनुभव • थोक प्याज र आलु',
+          heroTitleHtml: 'विभिन्न जातहरूमा <span>प्याज र आलु</span> को थोक आपूर्ति',
+          heroLead: 'प्याज र आलुका विभिन्न जातहरूमा <strong>२० वर्षको थोक व्यापार अनुभव</strong> सहित, हामी <strong>विशाखापत्तनमका कलेज, होस्टेल, रेस्टुरेन्ट र होटल</strong> तथा विशाखापत्तनमबाट <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> र <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिल्लाका अन्य स्थानमा अर्डर अनुसार आपूर्ति गर्छौं। नियमित व्यवसाय र थोक अर्डरमा मूल्य छुट दिइन्छ।',
+          heroWaCta: 'ह्वाट्सएपमा कुरा गर्नुहोस्',
+          heroAboutCta: 'हाम्रो व्यवसायबारे',
+          chipExp: '२०+ वर्षको अनुभव',
+          chipGrades: 'प्याज र आलु जात • थोक छुट',
+          chipClients: 'होटल, होस्टेल, कलेज • तुनी, अराकू, विजयनगरम',
+          ownerCardTitle: 'सञ्चालक र सम्पर्क',
+          ownerLabel: 'मालिक',
+          ownerName: 'N. दीक्षित',
+          phoneLabel: 'फोन / ह्वाट्सएप',
+          emailLabel: 'इमेल आईडी',
+          addressLabel: 'पसलको ठेगाना',
+          aboutTitle: 'हरि हरा ट्रेडर्सबारे',
+          aboutSub: '२० वर्ष अनुभव, तुनी–नरसीपट्टनम–विजयनगरम–अराकू आपूर्ति र छुट',
+          aboutCardTitle: '२० वर्षको थोक प्याज र आलु विशेषज्ञता',
+          aboutP1: '<strong>२० वर्षको अनुभव</strong> सहित, <strong>हरि हरा ट्रेडर्स</strong> (सञ्चालक <strong>N. दीक्षित</strong>, शप नं. १०, ज्ञानापुरम होलसेल भेजिटेबल मार्केट, विशाखापत्तनम) विभिन्न जातका प्याज र आलु थोकमा उपलब्ध गराउँछ।',
+          aboutP2: 'हामी <strong>विशाखापत्तनमका कलेज, होस्टेल, रेस्टुरेन्ट र होटल</strong> तथा विशाखापत्तनमबाट <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> र <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिल्लाका अन्य स्थानमा अर्डर अनुसार आपूर्ति गर्छौं। नियमित र थोक अर्डरमा मूल्य छुट पाइन्छ।',
+          tagRedOnion: 'रातो प्याज',
+          tagNasikOnion: 'नासिक / गर्वा प्याज',
+          tagWhiteOnion: 'सेतो प्याज',
+          tagSambarOnion: 'साम्बर / सानो प्याज',
+          tagAgraPotato: 'आगरा / ताजा आलु',
+          tagIndorePotato: 'इन्दौर र कोल्ड-स्टोरेज आलु',
+          tagChipsonaPotato: 'चिप्सोना र बेबी आलु',
+          supplyCardTitle: 'आपूर्ति मार्ग र मूल्य छुट',
+          sup1Label: 'नियमित र थोक अर्डरमा मूल्य छुट',
+          sup1Val: 'नियमित व्यवसाय र ठूला अर्डरमा विशेष मूल्य छुट',
+          sup2Label: 'कलेज, होस्टेल, होटल र रेस्टुरेन्ट',
+          sup2Val: 'विशाखापत्तनमका संस्था र भान्छाका लागि भरपर्दो आपूर्ति',
+          sup3Label: 'अर्डर अनुसार जिल्ला आपूर्ति',
+          sup3Val: 'विशाखापत्तनमबाट तुनी, नरसीपट्टनम, विजयनगरम, अराकू र जिल्लाहरू',
+          produceTitle: 'हामीले कारोबार गर्ने प्याज र आलुका जातहरू',
+          produceSub: 'खुद्रा, होटल, होस्टेल र ठूला भान्छाका लागि उपयुक्त जातहरू',
+          p1Title: 'रातो र नासिक प्याज',
+          p1Desc: 'दैनिक बिक्री, ग्रेभी र तरकारीका लागि कडा रातो र नासिक प्याज।',
+          p2Title: 'सेतो र साम्बर प्याज',
+          p2Desc: 'रेस्टुरेन्ट, अचार र परम्परागत परिकारका लागि सेतो र सानो साम्बर प्याज।',
+          p3Title: 'आगरा, इन्दौर र कोल्ड-स्टोरेज आलु',
+          p3Desc: 'दैनिक प्रयोग, बिरयानी र क्याटरिङका लागि ग्रेडिङ गरिएको आलु।',
+          p4Title: 'चिप्सोना र बेबी आलु',
+          p4Desc: 'तार्न, खाजा, रोस्ट र विशेष मेनुका लागि छानिएका आलु।',
+          locationTitle: 'स्थान',
+          locationSub: 'हरि हरा ट्रेडर्स • ज्ञानापुरम होलसेल भेजिटेबल मार्केट, विशाखापत्तनम',
+          locShopTitle: 'हरि हरा ट्रेडर्स (प्याज, आलु आदि)',
+          locAddrHtml: 'शप नं. १०, ज्ञानापुरम होलसेल भेजिटेबल मार्केट,<br />विशाखापत्तनम – ५३०००४, आन्ध्र प्रदेश',
+          gpsCoordsPrefix: 'सटीक GPS निर्देशांक:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (जुम 19z)',
+          gpsDefaultNote: 'आफ्नो हालको GPS स्थानबाट बाटो हेर्न तल ट्याप गर्नुहोस्।',
+          btnGps: 'लाइभ GPS दिशा लिनुहोस्',
+          btnMaps: 'गुगल म्याप्समा खोल्नुहोस्',
+          footerLeftHtml: '<strong>हरि हरा ट्रेडर्स</strong> • सञ्चालक: N. दीक्षित<br />शप नं. १०, ज्ञानापुरम होलसेल भेजिटेबल मार्केट, विशाखापत्तनम – ५३०००४',
+          footerContactPrefix: 'फोन:',
+          footerEmailPrefix: 'इमेल:',
+          waFloat: 'ह्वाट्सएप अर्डर',
+          waAriaLabel: 'ह्वाट्सएपमा हरि हरा ट्रेडर्ससँग च्याट गर्नुहोस्',
+          waMsg: 'नमस्कार हरि हरा ट्रेडर्स, थोक प्याज र आलुका जात, आपूर्ति र मूल्य छुटबारे बुझ्न चाहन्छु।',
+          gpsNotSupported: 'यो ब्राउजरमा GPS समर्थित छैन। गुगल म्याप्स खोलिँदैछ...',
+          gpsDetecting: 'तपाईंको हालको GPS स्थान पत्ता लगाइँदैछ...',
+          gpsLocked: 'स्थान भेटियो ({origin})। दिशा खोलिँदैछ...',
+          gpsDenied: 'स्थान अनुमति अस्वीकृत गरियो। सामान्य गुगल म्याप्स खोलिँदैछ...',
+          statusText: 'नेपाली (Nepali)'
+        },
+        kok: {
+          pageTitle: 'हरी हरा ट्रेडर्स | घाऊक कांदे आनी बटाटे — विशाखापट्टणम',
+          brandName: 'हरी हरा ट्रेडर्स',
+          brandSub: 'घाऊक कांदे आनी बटाटे • विशाखापट्टणम',
+          navAbout: 'महिती',
+          navProduce: 'प्रकार',
+          navSupply: 'पुरवठा',
+          navLocation: 'सुवात',
+          waEnquiry: 'व्हॉट्सॲप',
+          pillBadge: '20+ वर्सांचो अणभव • घाऊक कांदे आनी बटाटे',
+          heroTitleHtml: 'वेगवेगळ्या प्रकारांनी <span>कांदे आनी बटाटे</span> घाऊक पुरवठा',
+          heroLead: 'कांदे आनी बटाट्यांच्या वेगवेगळ्या प्रकारांनी <strong>20 वर्सांच्या घाऊक वेपाराच्या अणभवावांगडा</strong>, आमी <strong>विशाखापट्टणमच्या कॉलेज, हॉस्टेल, रेस्टॉरंट्स आनी हॉटेलांक</strong> तशेंच विशाखापट्टणमच्यान <strong>तुनी, नरसीपट्टणम, विजयनगरम, अराकू</strong> आनी <strong>अनकापल्ली, विशाखापट्टणम, विजयनगरम</strong> जिल्ह्यांतल्या हेर सुवातींचेर ऑर्डरप्रमाण पुरवठा करतात. नेमान वेपार आनी चड ऑर्डरांचेर दरांत सवलत दितात.',
+          heroWaCta: 'व्हॉट्सॲपार उलोवचें',
+          heroAboutCta: 'आमच्या वेपाराविशीं',
+          chipExp: '20+ वर्सांचो अणभव',
+          chipGrades: 'कांदे आनी बटाटे प्रकार • बृहद सवलत',
+          chipClients: 'हॉटेलां, हॉस्टेलां, कॉलेजी • तुनी, अराकू, विजयनगरम',
+          ownerCardTitle: 'धनी आनी संपर्क',
+          ownerLabel: 'धनी',
+          ownerName: 'N. दीक्षित',
+          phoneLabel: 'फोन / व्हॉट्सॲप',
+          emailLabel: 'ईमेल आयडी',
+          addressLabel: 'दुकानाचो पत्ता',
+          aboutTitle: 'हरी हरा ट्रेडर्सविशीं',
+          aboutSub: '20 वर्सांचो अणभव, तुनी–नरसीपट्टणम–विजयनगरम–अराकू पुरवठा आनी सवलत',
+          aboutCardTitle: '20 वर्सांचो घाऊक कांदे आनी बटाटे अणभव',
+          aboutP1: '<strong>20 वर्सांच्या अणभवावांगडा</strong>, <strong>हरी हरा ट्रेडर्स</strong> (धनी <strong>N. दीक्षित</strong>, शॉप नं. 10, ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट, विशाखापट्टणम) वेगवेगळ्या प्रकारांचे कांदे आनी बटाटे घाऊक दरांत दिता.',
+          aboutP2: 'आमी <strong>विशाखापट्टणमच्या कॉलेज, हॉस्टेल, रेस्टॉरंट्स आनी हॉटेलांक</strong> तशेंच विशाखापट्टणमच्यान <strong>तुनी, नरसीपट्टणम, विजयनगरम, अराकू</strong> आनी <strong>अनकापल्ली, विशाखापट्टणम, विजयनगरम</strong> जिल्ह्यांतल्या हेर सुवातींचेर ऑर्डरप्रमाण पुरवठा करतात. नेमान आनी चड ऑर्डरांचेर सवलत मेळटा.',
+          tagRedOnion: 'तांबडे कांदे',
+          tagNasikOnion: 'नासिक / गर्वा कांदे',
+          tagWhiteOnion: 'धवे कांदे',
+          tagSambarOnion: 'सांबार / ल्हान कांदे',
+          tagAgraPotato: 'आग्रा / ताजे बटाटे',
+          tagIndorePotato: 'इंदूर आनी कोल्ड-स्टोरेज बटाटे',
+          tagChipsonaPotato: 'चिप्सोना आनी बेबी बटाटे',
+          supplyCardTitle: 'पुरवठा मार्ग आनी दर सवलती',
+          sup1Label: 'नेमान आनी बृहद ऑर्डरांचेर दर सवलत',
+          sup1Val: 'नेमान वेपार आनी चड ऑर्डरांचेर खासा दर सवलत',
+          sup2Label: 'कॉलेजी, हॉस्टेलां, हॉटेलां आनी रेस्टॉरंट्स',
+          sup2Val: 'विशाखापट्टणमच्या संस्थां आनी रांदपाघरांक भरोश्याचो पुरवठा',
+          sup3Label: 'ऑर्डरप्रमाण जिल्हो पुरवठा',
+          sup3Val: 'विशाखापट्टणमच्यान तुनी, नरसीपट्टणम, विजयनगरम, अराकू आनी जिल्हे',
+          produceTitle: 'आमी पुरयतात ते कांदे आनी बटाट्यांचे प्रकार',
+          produceSub: 'चिल्लर, हॉटेलां, हॉस्टेलां आनी व्हड रांदपाघरांक योग्य प्रकार',
+          p1Title: 'तांबडे आनी नासिक कांदे',
+          p1Desc: 'दिसपट्टे विक्री, ग्रेव्ही आनी भाजीक घट तांबडे आनी नासिक कांदे.',
+          p2Title: 'धवे आनी सांबार कांदे',
+          p2Desc: 'रेस्टॉरंट्स, लोणचें आनी पारंपारिक जिन्नसांक धवे आनी ल्हान सांबार कांदे.',
+          p3Title: 'आग्रा, इंदूर आनी कोल्ड-स्टोरेज बटाटे',
+          p3Desc: 'दिसपट्टे वापर, बिर्याणी आनी केटरिंगाक वर्गवारी केल्ले बटाटे.',
+          p4Title: 'चिप्सोना आनी बेबी बटाटे',
+          p4Desc: 'तळपाक, स्नॅक्स, रोस्ट आनी खासा मेनुक वेंचून काडिल्ले बटाटे.',
+          locationTitle: 'सुवात',
+          locationSub: 'हरी हरा ट्रेडर्स • ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट, विशाखापट्टणम',
+          locShopTitle: 'हरी हरा ट्रेडर्स (कांदे, बटाटे आदी)',
+          locAddrHtml: 'शॉप नं. 10, ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट,<br />विशाखापट्टणम – 530004, आंध्र प्रदेश',
+          gpsCoordsPrefix: 'अचूक GPS निर्देशांक:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (झूम 19z)',
+          gpsDefaultNote: 'तुमच्या सद्याच्या GPS सुवातेवयल्यान दिशा मेळोवपाक सकयल टॅप करात.',
+          btnGps: 'लाइव्ह GPS दिशा मेळयात',
+          btnMaps: 'गूगल मॅप्सार उगडात',
+          footerLeftHtml: '<strong>हरी हरा ट्रेडर्स</strong> • धनी: N. दीक्षित<br />शॉप नं. 10, ज्ञानपुरम होलसेल व्हेजिटेबल मार्केट, विशाखापट्टणम – 530004',
+          footerContactPrefix: 'फोन:',
+          footerEmailPrefix: 'ईमेल:',
+          waFloat: 'व्हॉट्सॲप ऑर्डर',
+          waAriaLabel: 'व्हॉट्सॲपार हरी हरा ट्रेडर्सकडेन चॅट करात',
+          waMsg: 'नमस्कार हरी हरा ट्रेडर्स, घाऊक कांदे आनी बटाटे प्रकार, पुरवठा आनी सवलतीविशीं विचारपूस करपाची आसा.',
+          gpsNotSupported: 'ह्या ब्राउझरांत GPS सपोर्ट ना. गूगल मॅप्स उगडटा...',
+          gpsDetecting: 'तुमची सद्याची GPS सुवात सोदतात...',
+          gpsLocked: 'सुवात मेळ्ळी ({origin}). दिशा उगडटा...',
+          gpsDenied: 'लोकेशन परवानगी मेळ्ळी ना. सामान्य गूगल मॅप्स उगडटा...',
+          statusText: 'कोंकणी (Konkani)'
+        },
+        sd: {
+          pageTitle: 'هري هرا ٽريڊرس | هول سيل بصر ۽ بٽاٽا — وشاکھاپٽنم',
+          brandName: 'هري هرا ٽريڊرس',
+          brandSub: 'هول سيل بصر ۽ بٽاٽا • وشاکھاپٽنم',
+          navAbout: 'تعارف',
+          navProduce: 'قسم',
+          navSupply: 'سپلائي',
+          navLocation: 'هنڌ',
+          waEnquiry: 'واٽس ايپ',
+          pillBadge: '20+ سالن جو تجربو • هول سيل بصر ۽ بٽاٽا',
+          heroTitleHtml: 'مختلف قسمن ۾ <span>بصر ۽ بٽاٽا</span> جي هول سيل سپلائي',
+          heroLead: 'بصر ۽ بٽاٽن جي مختلف قسمن ۾ <strong>20 سالن جي هول سيل واپار جي تجربي</strong> سان، اسان <strong>وشاکھاپٽنم جي ڪاليجن، هاسٽلن، ريسٽورنٽن ۽ هوٽلن</strong> توڙي وشاکھاپٽنم کان <strong>توني، نرسي پٽنم، وجيانگرم، اراکو</strong> ۽ <strong>اناکاپلي، وشاکھاپٽنم، وجيانگرم</strong> ضلعن جي ٻين هنڌن تي آرڊر موجب سپلائي ڪريون ٿا. باقاعده واپار ۽ وڏن آرڊرن تي قيمت ۾ رعايت ڏني ويندي آهي.',
+          heroWaCta: 'واٽس ايپ تي ڳالهايو',
+          heroAboutCta: 'اسان جي واپار بابت',
+          chipExp: '20+ سالن جو تجربو',
+          chipGrades: 'بصر ۽ بٽاٽا قسم • بلڪ رعايت',
+          chipClients: 'هوٽل، هاسٽل، ڪاليج • توني، اراکو، وجيانگرم',
+          ownerCardTitle: 'مالڪ ۽ رابطو',
+          ownerLabel: 'مالڪ',
+          ownerName: 'N. ڊيڪشت',
+          phoneLabel: 'فون / واٽس ايپ',
+          emailLabel: 'اي ميل آئي ڊي',
+          addressLabel: 'دڪان جو پتو',
+          aboutTitle: 'هري هرا ٽريڊرس بابت',
+          aboutSub: '20 سال تجربو، توني–نرسي پٽنم–وجيانگرم–اراکو سپلائي ۽ رعايت',
+          aboutCardTitle: '20 سالن جي هول سيل بصر ۽ بٽاٽا مهارت',
+          aboutP1: '<strong>20 سالن جي تجربي</strong> سان، <strong>هري هرا ٽريڊرس</strong> (مالڪ <strong>N. ڊيڪشت</strong>، شاپ نمبر 10، گيانا پورم هول سيل ويجيٽيبل مارڪيٽ، وشاکھاپٽنم) مختلف قسمن جا بصر ۽ بٽاٽا هول سيل ۾ فراهم ڪري ٿو.',
+          aboutP2: 'اسان <strong>وشاکھاپٽنم جي ڪاليجن، هاسٽلن، ريسٽورنٽن ۽ هوٽلن</strong> توڙي وشاکھاپٽنم کان <strong>توني، نرسي پٽنم، وجيانگرم، اراکو</strong> ۽ <strong>اناکاپلي، وشاکھاپٽنم، وجيانگرم</strong> ضلعن جي ٻين هنڌن تي آرڊر موجب سپلائي ڪريون ٿا. باقاعده ۽ وڏن آرڊرن تي رعايت ملي ٿي.',
+          tagRedOnion: 'ڳاڙها بصر',
+          tagNasikOnion: 'ناسڪ / گروا بصر',
+          tagWhiteOnion: 'اڇا بصر',
+          tagSambarOnion: 'سامبھر / ننڍا بصر',
+          tagAgraPotato: 'آگرا / تازا بٽاٽا',
+          tagIndorePotato: 'اندور ۽ کولڊ اسٽوريج بٽاٽا',
+          tagChipsonaPotato: 'چپسونا ۽ بيبي بٽاٽا',
+          supplyCardTitle: 'سپلائي رستا ۽ قيمت رعايتون',
+          sup1Label: 'باقاعده ۽ بلڪ آرڊرن تي قيمت رعايت',
+          sup1Val: 'باقاعده واپار ۽ وڏن آرڊرن تي خاص هول سيل رعايت',
+          sup2Label: 'ڪاليج، هاسٽل، هوٽل ۽ ريسٽورنٽ',
+          sup2Val: 'وشاکھاپٽنم جي ادارن ۽ باورچي خانن لاءِ ڀروسي جوڳي سپلائي',
+          sup3Label: 'آرڊر موجب ضلعي سپلائي',
+          sup3Val: 'وشاکھاپٽنم کان توني، نرسي پٽنم، وجيانگرم، اراکو ۽ ضلعا',
+          produceTitle: 'بصر ۽ بٽاٽن جا قسم جيڪي اسان فراهم ڪريون ٿا',
+          produceSub: 'ريٽيل، هوٽل، هاسٽل ۽ وڏن باورچي خانن لاءِ موزون قسم',
+          p1Title: 'ڳاڙها ۽ ناسڪ بصر',
+          p1Desc: 'روزاني وڪري، گريوي ۽ ڀاڄي لاءِ مضبوط ڳاڙها ۽ ناسڪ بصر.',
+          p2Title: 'اڇا ۽ سامبھر بصر',
+          p2Desc: 'ريسٽورنٽ، اچار ۽ روايتي کاڌن لاءِ اڇا ۽ ننڍا سامبھر بصر.',
+          p3Title: 'آگرا، اندور ۽ کولڊ اسٽوريج بٽاٽا',
+          p3Desc: 'روزاني استعمال، برياني ۽ ڪيٽرنگ لاءِ گريڊ ٿيل بٽاٽا.',
+          p4Title: 'چپسونا ۽ بيبي بٽاٽا',
+          p4Desc: 'ترڻ، اسنيڪس، روسٽ ۽ خاص مينيو لاءِ چونڊيل بٽاٽا.',
+          locationTitle: 'هنڌ',
+          locationSub: 'هري هرا ٽريڊرس • گيانا پورم هول سيل ويجيٽيبل مارڪيٽ، وشاکھاپٽنم',
+          locShopTitle: 'هري هرا ٽريڊرس (بصر، بٽاٽا وغيره)',
+          locAddrHtml: 'شاپ نمبر 10، گيانا پورم هول سيل ويجيٽيبل مارڪيٽ،<br />وشاکھاپٽنم – 530004، آنڌرا پرديش',
+          gpsCoordsPrefix: 'درست GPS ڪوآرڊينيٽس:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (زوم 19z)',
+          gpsDefaultNote: 'پنهنجي موجوده GPS هنڌ کان رستو معلوم ڪرڻ لاءِ هيٺ ٽيپ ڪريو.',
+          btnGps: 'لائيو GPS هدايتون حاصل ڪريو',
+          btnMaps: 'گوگل ميپس ۾ کوليو',
+          footerLeftHtml: '<strong>هري هرا ٽريڊرس</strong> • مالڪ: N. ڊيڪشت<br />شاپ نمبر 10، گيانا پورم هول سيل ويجيٽيبل مارڪيٽ، وشاکھاپٽنم – 530004',
+          footerContactPrefix: 'فون:',
+          footerEmailPrefix: 'اي ميل:',
+          waFloat: 'واٽس ايپ آرڈر',
+          waAriaLabel: 'واٽس ايپ تي هري هرا ٽريڊرس سان ڳالهايو',
+          waMsg: 'نمستي هري هرا ٽريڊرس، هول سيل بصر ۽ بٽاٽن جي قسمن، سپلائي ۽ رعايت بابت معلومات گهرجي.',
+          gpsNotSupported: 'هن برائوزر ۾ GPS سهولت ناهي. گوگل ميپس کلي رهيو آهي...',
+          gpsDetecting: 'توهان جو موجوده GPS هنڌ ڳولهيو پيو وڃي...',
+          gpsLocked: 'هنڌ ملي ويو ({origin}). رستو کلي رهيو آهي...',
+          gpsDenied: 'لوڪيشن اجازت نه ملي. عام گوگل ميپس کلي رهيو آهي...',
+          statusText: 'سنڌي (Sindhi)'
+        },
+        doi: {
+          pageTitle: 'हरी हरा ट्रेडर्स | थोक प्याज ते आलु — विशाखापत्तनम',
+          brandName: 'हरी हरा ट्रेडर्स',
+          brandSub: 'थोक प्याज ते आलु • विशाखापत्तनम',
+          navAbout: 'परिचय',
+          navProduce: 'किस्मां',
+          navSupply: 'सप्लाई',
+          navLocation: 'थाह्र',
+          waEnquiry: 'व्हाट्सएप',
+          pillBadge: '20+ बरे दा तजुर्बा • थोक प्याज ते आलु',
+          heroTitleHtml: 'बक्ख-बक्ख किस्मां च <span>प्याज ते आलु</span> दी थोक सप्लाई',
+          heroLead: 'प्याज ते आलु दियां बक्ख-बक्ख किस्मां च <strong>20 बरे दे थोक बपार दे तजुर्बे</strong> कन्नै, अस <strong>विशाखापत्तनम दे कालेजें, हास्टलें, रेस्तरां ते होटलें</strong> ते विशाखापत्तनम थमां <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> ते <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलें दियां होर थाह्रें पर आर्डर अनुसार सप्लाई करदे आं। नियमित बपार ते बड्डे आर्डरें पर कीमत च छूट दित्ती जंदी ऐ।',
+          heroWaCta: 'व्हाट्सएप पर गल्ल करो',
+          heroAboutCta: 'असां दे बपार बारे च',
+          chipExp: '20+ बरे दा तजुर्बा',
+          chipGrades: 'प्याज ते आलु किस्मां • थोक छूट',
+          chipClients: 'होटल, हास्टल, कालेज • तुनी, अराकू, विजयनगरम',
+          ownerCardTitle: 'मालक ते संपर्क',
+          ownerLabel: 'मालक',
+          ownerName: 'N. दीक्षित',
+          phoneLabel: 'फोन / व्हाट्सएप',
+          emailLabel: 'ईमेल आईडी',
+          addressLabel: 'दुकान दा पता',
+          aboutTitle: 'हरी हरा ट्रेडर्स बारे च',
+          aboutSub: '20 बरे तजुर्बा, तुनी–नरसीपट्टनम–विजयनगरम–अराकू सप्लाई ते छूट',
+          aboutCardTitle: '20 बरे दा थोक प्याज ते आलु तजुर्बा',
+          aboutP1: '<strong>20 बरे दे तजुर्बे</strong> कन्नै, <strong>हरी हरा ट्रेडर्स</strong> (मालक <strong>N. दीक्षित</strong>, शाप नंबर 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम) बक्ख-बक्ख किस्मां दा प्याज ते आलु थोक च उपलब्ध करौंदा ऐ।',
+          aboutP2: 'अस <strong>विशाखापत्तनम दे कालेजें, हास्टलें, रेस्तरां ते होटलें</strong> ते विशाखापत्तनम थमां <strong>तुनी, नरसीपट्टनम, विजयनगरम, अराकू</strong> ते <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलें दियां होर थाह्रें पर आर्डर अनुसार सप्लाई करदे आं। नियमित ते बड्डे आर्डरें पर छूट थ्होंदी ऐ।',
+          tagRedOnion: 'लक्खा प्याज',
+          tagNasikOnion: 'नासिक / गर्वा प्याज',
+          tagWhiteOnion: 'चिट्टा प्याज',
+          tagSambarOnion: 'सांबर / निक्का प्याज',
+          tagAgraPotato: 'आगरा / ताजा आलु',
+          tagIndorePotato: 'इंदौर ते कोल्ड-स्टोरेज आलु',
+          tagChipsonaPotato: 'चिप्सोना ते बेबी आलु',
+          supplyCardTitle: 'सप्लाई रस्ते ते कीमत छूटां',
+          sup1Label: 'नियमित ते थोक आर्डर पर कीमत छूट',
+          sup1Val: 'नियमित बपार ते बड्डे आर्डरें पर खास थोक छूट',
+          sup2Label: 'कालेज, हास्टल, होटल ते रेस्तरां',
+          sup2Val: 'विशाखापत्तनम दियां संस्थां ते रसोइयें लेई भरोसेमंद सप्लाई',
+          sup3Label: 'आर्डर अनुसार जिला सप्लाई',
+          sup3Val: 'विशाखापत्तनम थमां तुनी, नरसीपट्टनम, विजयनगरम, अराकू ते जिले',
+          produceTitle: 'प्याज ते आलु दियां किस्मां जेह्ड़ियां अस दिंदे आं',
+          produceSub: 'रिटेल, होटल, हास्टल ते बड्डियां रसोइयें लेई ठीक किस्मां',
+          p1Title: 'लक्खा ते नासिक प्याज',
+          p1Desc: 'रोज़ाना बिकरी, ग्रेवी ते सब्जी लेई पक्का लक्खा ते नासिक प्याज।',
+          p2Title: 'चिट्टा ते सांबर प्याज',
+          p2Desc: 'रेस्तरां, अचार ते रवायती पक्वानें लेई चिट्टा ते निक्का सांबर प्याज।',
+          p3Title: 'आगरा, इंदौर ते कोल्ड-स्टोरेज आलु',
+          p3Desc: 'रोज़ाना बरतून, बिरयानी ते कैटरिंग लेई ग्रेड कीता आलु।',
+          p4Title: 'चिप्सोना ते बेबी आलु',
+          p4Desc: 'तलने, स्नैक्स, रोस्ट ते खास मेनू लेई चुने दा आलु।',
+          locationTitle: 'थाह्र',
+          locationSub: 'हरी हरा ट्रेडर्स • ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम',
+          locShopTitle: 'हरी हरा ट्रेडर्स (प्याज, आलु आदि)',
+          locAddrHtml: 'शाप नंबर 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट,<br />विशाखापत्तनम – 530004, आंध्र प्रदेश',
+          gpsCoordsPrefix: 'सटीक GPS निर्देशांक:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (जूम 19z)',
+          gpsDefaultNote: 'अपने मौजूदा GPS थाह्र थमां दिशा हासल करने लेई तले टैप करो।',
+          btnGps: 'लाइव GPS दिशा हासल करो',
+          btnMaps: 'गूगल मैप्स च खोलो',
+          footerLeftHtml: '<strong>हरी हरा ट्रेडर्स</strong> • मालक: N. दीक्षित<br />शाप नंबर 10, ज्ञानापुरम होलसेल वेजिटेबल मार्केट, विशाखापत्तनम – 530004',
+          footerContactPrefix: 'फोन:',
+          footerEmailPrefix: 'ईमेल:',
+          waFloat: 'व्हाट्सएप आर्डर',
+          waAriaLabel: 'व्हाट्सएप पर हरी हरा ट्रेडर्स कन्नै गल्ल करो',
+          waMsg: 'नमस्कार हरी हरा ट्रेडर्स, थोक प्याज ते आलु दियां किस्मां, सप्लाई ते छूट बारे च जानकारी चाहिदी ऐ।',
+          gpsNotSupported: 'इस ब्राउजर च GPS समर्थित नेईं ऐ। गूगल मैप्स खुलदा पया ऐ...',
+          gpsDetecting: 'तुआंडा मौजूदा GPS थाह्र पता लाया जा दा पया ऐ...',
+          gpsLocked: 'थाह्र थ्हया ({origin})। दिशा खुलदी पई ऐ...',
+          gpsDenied: 'थाह्र दी इजाजत नेईं थ्हई। आम गूगल मैप्स खुलदा पया ऐ...',
+          statusText: 'डोगरी (Dogri)'
+        },
+        mni: {
+          pageTitle: 'ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁ | ꯍꯣꯜꯁꯦꯜ ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨ — ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ',
+          brandName: 'ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁ',
+          brandSub: 'ꯍꯣꯜꯁꯦꯜ ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨ • ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ',
+          navAbout: 'ꯃꯔꯃ',
+          navProduce: 'ꯃꯈꯜꯁꯤꯡ',
+          navSupply: 'ꯄꯤꯊꯣꯛꯄ',
+          navLocation: 'ꯃꯐꯝ',
+          waEnquiry: 'ꯋꯥꯠꯁꯑꯦꯞ',
+          pillBadge: '꯲꯰+ ꯆꯍꯤꯒꯤ ꯑꯦꯛꯁꯄꯔꯤꯌꯦꯟꯁ • ꯍꯣꯜꯁꯦꯜ ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨ',
+          heroTitleHtml: 'ꯃꯈꯜ ꯃꯈꯜꯒꯤ <span>ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨ</span> ꯍꯣꯜꯁꯦꯜ ꯄꯤꯊꯣꯛꯄ',
+          heroLead: 'ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨꯒꯤ ꯃꯈꯜ ꯃꯈꯜꯗꯥ <strong>ꯆꯍꯤ ꯲꯰ꯒꯤ ꯍꯣꯜꯁꯦꯜ ꯂꯂꯣꯟ-ꯏꯇꯤꯛꯀꯤ ꯑꯦꯛꯁꯄꯔꯤꯌꯦꯟꯁ</strong> ꯂꯩꯕꯥ ꯃꯔꯃꯅꯥ, ꯑꯩꯈꯣꯏꯅꯥ <strong>ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝꯒꯤ ꯀꯣꯂꯦꯖ, ꯍꯣꯁ꯭ꯇꯦꯜ, ꯔꯦꯁ꯭ꯇꯣꯔꯦꯟ꯭ꯇ ꯑꯃꯁꯨꯡ ꯍꯣꯇꯦꯜꯁꯤꯡ</strong> ꯑꯃꯁꯨꯡ ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝꯗꯒꯤ <strong>ꯇꯨꯅꯤ, ꯅꯔꯁꯤꯄꯠꯅꯝ, ꯚꯤꯖꯌꯅꯒꯔꯝ, ꯑꯔꯥꯀꯨ</strong> ꯑꯃꯁꯨꯡ <strong>ꯑꯅꯥꯀꯥꯄꯜꯂꯤ, ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ, ꯚꯤꯖꯌꯅꯒꯔꯝ</strong> ꯖꯤꯂꯥꯁꯤꯡꯒꯤ ꯑꯇꯩ ꯃꯐꯝꯁꯤꯡꯗꯥ ꯑꯣꯔꯗꯔꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯄꯤꯊꯣꯛꯏ ꯫ ꯔꯦꯒ꯭ꯌꯨꯂꯔ ꯂꯂꯣꯟ-ꯏꯇꯤꯛ ꯑꯃꯁꯨꯡ ꯑꯆꯧꯕꯥ ꯑꯣꯔꯗꯔꯁꯤꯡꯗꯥ ꯃꯃꯜ ꯍꯟꯊꯍꯜꯂꯤ ꯫',
+          heroWaCta: 'ꯋꯥꯠꯁꯑꯦꯞꯇꯥ ꯋꯥ ꯁꯥꯟꯅꯕꯤꯌꯨ',
+          heroAboutCta: 'ꯑꯩꯈꯣꯏꯒꯤ ꯂꯂꯣꯟ-ꯏꯇꯤꯛꯀꯤ ꯃꯔꯃꯗꯥ',
+          chipExp: '꯲꯰+ ꯆꯍꯤꯒꯤ ꯑꯦꯛꯁꯄꯔꯤꯌꯦꯟꯁ',
+          chipGrades: 'ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨ ꯃꯈꯜ • ꯕꯜꯛ ꯃꯃꯜ ꯍꯟꯊꯕꯥ',
+          chipClients: 'ꯍꯣꯇꯦꯜ, ꯍꯣꯁ꯭ꯇꯦꯜ, ꯀꯣꯂꯦꯖ • ꯇꯨꯅꯤ, ꯑꯔꯥꯀꯨ, ꯚꯤꯖꯌꯅꯒꯔꯝ',
+          ownerCardTitle: 'ꯃꯄꯨ ꯑꯃꯁꯨꯡ ꯀꯣꯟꯇꯦꯛꯇ',
+          ownerLabel: 'ꯃꯄꯨ',
+          ownerName: 'N. ꯗꯤꯛꯁꯤꯠ',
+          phoneLabel: 'ꯐꯣꯟ / ꯋꯥꯠꯁꯑꯦꯞ',
+          emailLabel: 'ꯏꯃꯦꯜ ꯑꯥꯏꯗꯤ',
+          addressLabel: 'ꯗꯣꯀꯥꯟꯒꯤ ꯑꯦꯗ꯭ꯔꯦꯁ',
+          aboutTitle: 'ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁꯀꯤ ꯃꯔꯃꯗꯥ',
+          aboutSub: 'ꯆꯍꯤ ꯲꯰ ꯑꯦꯛꯁꯄꯔꯤꯌꯦꯟꯁ, ꯇꯨꯅꯤ–ꯅꯔꯁꯤꯄꯠꯅꯝ–ꯚꯤꯖꯌꯅꯒꯔꯝ–ꯑꯔꯥꯀꯨ ꯄꯤꯊꯣꯛꯄ',
+          aboutCardTitle: 'ꯆꯍꯤ ꯲꯰ꯒꯤ ꯍꯣꯜꯁꯦꯜ ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨꯒꯤ ꯃꯁꯤꯡ ꯌꯥꯝꯕꯥ',
+          aboutP1: '<strong>ꯆꯍꯤ ꯲꯰ꯒꯤ ꯑꯦꯛꯁꯄꯔꯤꯌꯦꯟꯁ</strong> ꯂꯩꯕꯥ ꯃꯔꯃꯅꯥ, <strong>ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁ</strong> (ꯃꯄꯨ <strong>N. ꯗꯤꯛꯁꯤꯠ</strong>, ꯁꯣꯞ ꯅꯝ. ꯱꯰, ꯒ꯭ꯌꯥꯅꯥꯄꯨꯔꯝ ꯍꯣꯜꯁꯦꯜ ꯚꯦꯖꯤꯇꯦꯕꯜ ꯃꯥꯔꯀꯦꯠ, ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ) ꯃꯈꯜ ꯃꯈꯜꯒꯤ ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨ ꯍꯣꯜꯁꯦꯜꯗꯥ ꯄꯤꯊꯣꯛꯏ ꯫',
+          aboutP2: 'ꯑꯩꯈꯣꯏꯅꯥ <strong>ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝꯒꯤ ꯀꯣꯂꯦꯖ, ꯍꯣꯁ꯭ꯇꯦꯜ, ꯔꯦꯁ꯭ꯇꯣꯔꯦꯟ꯭ꯇ ꯑꯃꯁꯨꯡ ꯍꯣꯇꯦꯜꯁꯤꯡ</strong> ꯑꯃꯁꯨꯡ ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝꯗꯒꯤ <strong>ꯇꯨꯅꯤ, ꯅꯔꯁꯤꯄꯠꯅꯝ, ꯚꯤꯖꯌꯅꯒꯔꯝ, ꯑꯔꯥꯀꯨ</strong> ꯑꯃꯁꯨꯡ <strong>ꯑꯅꯥꯀꯥꯄꯜꯂꯤ, ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ, ꯚꯤꯖꯌꯅꯒꯔꯝ</strong> ꯖꯤꯂꯥꯁꯤꯡꯒꯤ ꯑꯇꯩ ꯃꯐꯝꯁꯤꯡꯗꯥ ꯑꯣꯔꯗꯔꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯄꯤꯊꯣꯛꯏ ꯫ ꯔꯦꯒ꯭ꯌꯨꯂꯔ ꯑꯃꯁꯨꯡ ꯑꯆꯧꯕꯥ ꯑꯣꯔꯗꯔꯁꯤꯡꯗꯥ ꯃꯃꯜ ꯍꯟꯊꯍꯜꯂꯤ ꯫',
+          tagRedOnion: 'ꯑꯉꯥꯡꯕꯥ ꯆꯨꯃ꯭ꯕꯥ',
+          tagNasikOnion: 'ꯅꯥꯁꯤꯛ / ꯒꯔꯚꯥ ꯆꯨꯃ꯭ꯕꯥ',
+          tagWhiteOnion: 'ꯑꯉꯧꯕꯥ ꯆꯨꯃ꯭ꯕꯥ',
+          tagSambarOnion: 'ꯁꯥꯝꯕꯥꯔ / ꯄꯤꯛꯄꯥ ꯆꯨꯃ꯭ꯕꯥ',
+          tagAgraPotato: 'ꯑꯥꯒ꯭ꯔꯥ / ꯑꯅꯧꯕꯥ ꯑꯥꯂꯨ',
+          tagIndorePotato: 'ꯏꯟꯗꯣꯔ ꯑꯃꯁꯨꯡ ꯀꯣꯜꯗ-ꯁ꯭ꯇꯣꯔꯦꯖ ꯑꯥꯂꯨ',
+          tagChipsonaPotato: 'ꯆꯤꯄꯁꯣꯅꯥ ꯑꯃꯁꯨꯡ ꯕꯦꯕꯤ ꯑꯥꯂꯨ',
+          supplyCardTitle: 'ꯄꯤꯊꯣꯛꯄꯒꯤ ꯂꯝꯕꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯃꯃꯜ ꯍꯟꯊꯕꯥ',
+          sup1Label: 'ꯔꯦꯒ꯭ꯌꯨꯂꯔ ꯑꯃꯁꯨꯡ ꯕꯜꯛ ꯑꯣꯔꯗꯔꯗꯥ ꯃꯃꯜ ꯍꯟꯊꯕꯥ',
+          sup1Val: 'ꯔꯦꯒ꯭ꯌꯨꯂꯔ ꯂꯂꯣꯟ-ꯏꯇꯤꯛ ꯑꯃꯁꯨꯡ ꯑꯆꯧꯕꯥ ꯑꯣꯔꯗꯔꯗꯥ ꯈꯥꯁ ꯃꯃꯜ ꯍꯟꯊꯕꯥ',
+          sup2Label: 'ꯀꯣꯂꯦꯖ, ꯍꯣꯁ꯭ꯇꯦꯜ, ꯍꯣꯇꯦꯜ ꯑꯃꯁꯨꯡ ꯔꯦꯁ꯭ꯇꯣꯔꯦꯟ꯭ꯇ',
+          sup2Val: 'ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝꯒꯤ ꯏꯟꯁ꯭ꯇꯤꯠꯌꯨꯁꯟ ꯑꯃꯁꯨꯡ ꯀꯤꯆꯦꯟꯁꯤꯡꯗꯥ ꯄꯤꯊꯣꯛꯄ',
+          sup3Label: 'ꯑꯣꯔꯗꯔꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯖꯤꯂꯥ ꯄꯤꯊꯣꯛꯄ',
+          sup3Val: 'ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝꯗꯒꯤ ꯇꯨꯅꯤ, ꯅꯔꯁꯤꯄꯠꯅꯝ, ꯚꯤꯖꯌꯅꯒꯔꯝ, ꯑꯔꯥꯀꯨ ꯑꯃꯁꯨꯡ ꯖꯤꯂꯥꯁꯤꯡ',
+          produceTitle: 'ꯑꯩꯈꯣꯏꯅꯥ ꯄꯤꯊꯣꯛꯂꯤꯕꯥ ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨꯒꯤ ꯃꯈꯜꯁꯤꯡ',
+          produceSub: 'ꯔꯤꯇꯦꯜ, ꯍꯣꯇꯦꯜ, ꯍꯣꯁ꯭ꯇꯦꯜ ꯑꯃꯁꯨꯡ ꯑꯆꯧꯕꯥ ꯀꯤꯆꯦꯟꯁꯤꯡꯗꯥ ꯆꯥꯕꯥ ꯃꯈꯜꯁꯤꯡ',
+          p1Title: 'ꯑꯉꯥꯡꯕꯥ ꯑꯃꯁꯨꯡ ꯅꯥꯁꯤꯛ ꯆꯨꯃ꯭ꯕꯥ',
+          p1Desc: 'ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯌꯣꯟꯕꯥ, ꯒ꯭ꯔꯦꯚꯤ ꯑꯃꯁꯨꯡ ꯃꯣꯔꯣꯛ ꯊꯣꯡꯕꯗꯥ ꯆꯥꯕꯥ ꯆꯨꯃ꯭ꯕꯥ ꯫',
+          p2Title: 'ꯑꯉꯧꯕꯥ ꯑꯃꯁꯨꯡ ꯁꯥꯝꯕꯥꯔ ꯆꯨꯃ꯭ꯕꯥ',
+          p2Desc: 'ꯔꯦꯁ꯭ꯇꯣꯔꯦꯟ꯭ꯇ, ꯑꯆꯥꯔ ꯑꯃꯁꯨꯡ ꯆꯠꯅꯕꯤꯒꯤ ꯆꯥꯛ ꯊꯣꯡꯕꯗꯥ ꯆꯥꯕꯥ ꯆꯨꯃ꯭ꯕꯥ ꯫',
+          p3Title: 'ꯑꯥꯒ꯭ꯔꯥ, ꯏꯟꯗꯣꯔ ꯑꯃꯁꯨꯡ ꯀꯣꯜꯗ-ꯁ꯭ꯇꯣꯔꯦꯖ ꯑꯥꯂꯨ',
+          p3Desc: 'ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯁꯤꯖꯤꯟꯅꯕꯥ, ꯕꯤꯔꯤꯌꯥꯅꯤ ꯑꯃꯁꯨꯡ ꯀꯦꯇꯔꯤꯡꯗꯥ ꯆꯥꯕꯥ ꯑꯥꯂꯨ ꯫',
+          p4Title: 'ꯆꯤꯄꯁꯣꯅꯥ ꯑꯃꯁꯨꯡ ꯕꯦꯕꯤ ꯑꯥꯂꯨ',
+          p4Desc: 'ꯁꯣꯡꯕꯥ, ꯁ꯭ꯅꯦꯛꯁ, ꯔꯣꯁ꯭ꯠ ꯑꯃꯁꯨꯡ ꯈꯥꯁ ꯃꯦꯅꯨꯗꯥ ꯆꯥꯕꯥ ꯑꯥꯂꯨ ꯫',
+          locationTitle: 'ꯃꯐꯝ',
+          locationSub: 'ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁ • ꯒ꯭ꯌꯥꯅꯥꯄꯨꯔꯝ ꯍꯣꯜꯁꯦꯜ ꯚꯦꯖꯤꯇꯦꯕꯜ ꯃꯥꯔꯀꯦꯠ, ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ',
+          locShopTitle: 'ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁ (ꯆꯨꯃ꯭ꯕꯥ, ꯑꯥꯂꯨ ꯑꯁꯤꯅꯆꯤꯡꯕꯥ)',
+          locAddrHtml: 'ꯁꯣꯞ ꯅꯝ. ꯱꯰, ꯒ꯭ꯌꯥꯅꯥꯄꯨꯔꯝ ꯍꯣꯜꯁꯦꯜ ꯚꯦꯖꯤꯇꯦꯕꯜ ꯃꯥꯔꯀꯦꯠ,<br />ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ – ꯵꯳꯰꯰꯰꯴, ꯑꯥꯟꯣ꯭ꯔꯥ ꯄ꯭ꯔꯗꯦꯁ',
+          gpsCoordsPrefix: 'ꯑꯆꯨꯝꯕꯥ GPS ꯀꯣ-ꯑꯣꯔꯗꯤꯅꯦꯠꯁ:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (ꯖꯨꯝ 19z)',
+          gpsDefaultNote: 'ꯑꯗꯣꯝꯒꯤ ꯍꯧꯖꯤꯛ ꯂꯩꯔꯤꯕꯥ GPS ꯃꯐꯝꯗꯒꯤ ꯂꯝꯕꯤ ꯈꯪꯅꯕꯥ ꯃꯈꯥꯗꯥ ꯇꯦꯞ ꯇꯧꯕꯤꯌꯨ ꯫',
+          btnGps: 'ꯂꯥꯏꯚ GPS ꯂꯝꯕꯤ ꯐꯪꯕꯤꯌꯨ',
+          btnMaps: 'ꯒꯨꯒꯜ ꯃꯦꯄ꯭ꯁꯇꯥ ꯍꯥꯡꯗꯣꯛꯄꯤꯌꯨ',
+          footerLeftHtml: '<strong>ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁ</strong> • ꯃꯄꯨ: N. ꯗꯤꯛꯁꯤꯠ<br />ꯁꯣꯞ ꯅꯝ. ꯱꯰, ꯒ꯭ꯌꯥꯅꯥꯄꯨꯔꯝ ꯍꯣꯜꯁꯦꯜ ꯚꯦꯖꯤꯇꯦꯕꯜ ꯃꯥꯔꯀꯦꯠ, ꯚꯤꯁꯥꯈꯥꯄꯠꯅꯝ – ꯵꯳꯰꯰꯰꯴',
+          footerContactPrefix: 'ꯐꯣꯟ:',
+          footerEmailPrefix: 'ꯏꯃꯦꯜ:',
+          waFloat: 'ꯋꯥꯠꯁꯑꯦꯞ ꯑꯣꯔꯗꯔ',
+          waAriaLabel: 'ꯋꯥꯠꯁꯑꯦꯞꯇꯥ ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁꯀꯥ ꯋꯥ ꯁꯥꯟꯅꯕꯤꯌꯨ',
+          waMsg: 'ꯈꯨꯔꯨꯝꯖꯔꯤ ꯍꯔꯤ ꯍꯔꯥ ꯇ꯭ꯔꯦꯗꯔꯁ, ꯍꯣꯜꯁꯦꯜ ꯆꯨꯃ꯭ꯕꯥ ꯑꯃꯁꯨꯡ ꯑꯥꯂꯨꯒꯤ ꯃꯈꯜꯁꯤꯡ, ꯄꯤꯊꯣꯛꯄ ꯑꯃꯁꯨꯡ ꯃꯃꯜ ꯍꯟꯊꯕꯒꯤ ꯃꯔꯃꯗꯥ ꯍꯪꯖꯅꯤꯡꯏ ꯫',
+          gpsNotSupported: 'ꯕ꯭ꯔꯥꯎꯖꯔ ꯑꯁꯤꯗꯥ GPS ꯁꯄꯣꯔꯠ ꯇꯧꯗꯦ ꯫ ꯒꯨꯒꯜ ꯃꯦꯄ꯭ꯁ ꯍꯥꯡꯗꯣꯛꯂꯤ...',
+          gpsDetecting: 'ꯑꯗꯣꯝꯒꯤ ꯍꯧꯖꯤꯛ ꯂꯩꯔꯤꯕꯥ GPS ꯃꯐꯝ ꯊꯤꯔꯤ...',
+          gpsLocked: 'ꯃꯐꯝ ꯐꯪꯂꯦ ({origin}) ꯫ ꯂꯝꯕꯤ ꯍꯥꯡꯗꯣꯛꯂꯤ...',
+          gpsDenied: 'ꯂꯣꯀꯦꯁꯟ ꯑꯌꯥꯕꯥ ꯄꯤꯗ꯭ꯔꯦ ꯫ ꯁꯥꯙꯥꯔꯟ ꯒꯨꯒꯜ ꯃꯦꯄ꯭ꯁ ꯍꯥꯡꯗꯣꯛꯂꯤ...',
+          statusText: 'ꯃꯩꯇꯩꯂꯣꯟ (Manipuri)'
+        },
+        brx: {
+          pageTitle: 'हरि हरा ट्रेडर्स | थोक फियाज आरो आलु — विशाखापत्तनम',
+          brandName: 'हरि हरा ट्रेडर्स',
+          brandSub: 'थोक फियाज आरो आलु • विशाखापत्तनम',
+          navAbout: 'मोनथिनाय',
+          navProduce: 'रोखोमफोर',
+          navSupply: 'जगायनाय',
+          navLocation: 'जायगा',
+          waEnquiry: 'ह्वाट्सएप',
+          pillBadge: '20+ बोसोरनि हाबायारि गोहो • थोक फियाज आरो आलु',
+          heroTitleHtml: 'गुबुन गुबुन रोखोमाव <span>फियाज आरो आलु</span> नि थोक जगायनाय',
+          heroLead: 'फियाज आरो आलुनि गुबुन गुबुन रोखोमाव <strong>20 बोसोरनि थोक फालांगि हाबायारि गोहो</strong>जों, जों <strong>विशाखापत्तनमनि कलेज, हस्टेल, रेस्टुरेन्ट आरो हटेलफोर</strong> आरो विशाखापत्तनमनिफ्राय <strong>तुनि, नरसीपट्टनम, विजयनगरम, अराकू</strong> आरो <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलानि गुबुन जायगायाव अर्डर बादियै जगायनाय जायो। साफायि फालांगि आरो गोबां अर्डरआव बेसेन खमायनाय जायो।',
+          heroWaCta: 'ह्वाट्सएपआव रायज्लाय',
+          heroAboutCta: 'जोंनि फालांगिनि सोमोन्दै',
+          chipExp: '20+ बोसोरनि हाबायारि गोहो',
+          chipGrades: 'फियाज आरो आलु रोखोम • गोबां बेसेन खमायनाय',
+          chipClients: 'हटेल, हस्टेल, कलेज • तुनि, अराकू, विजयनगरम',
+          ownerCardTitle: 'मालिक आरो सुबुं लोगो',
+          ownerLabel: 'मालिक',
+          ownerName: 'N. दीक्षित',
+          phoneLabel: 'फन / ह्वाट्सएप',
+          emailLabel: 'इमेल आइदि',
+          addressLabel: 'दोकाननि थिसन',
+          aboutTitle: 'हरि हरा ट्रेडर्सनि सोमोन्दै',
+          aboutSub: '20 बोसोर हाबायारि गोहो, तुनि–नरसीपट्टनम–विजयनगरम–अराकू जगायनाय',
+          aboutCardTitle: '20 बोसोरनि थोक फियाज आरो आलुनि रोंगौथि',
+          aboutP1: '<strong>20 बोसोरनि हाबायारि गोहो</strong>जों, <strong>हरि हरा ट्रेडर्स</strong> (मालिक <strong>N. दीक्षित</strong>, सप नं. 10, ज्ञानापुरम हलसेल भेजिटेबल मार्केट, विशाखापत्तनम) गुबुन गुबुन रोखोमनि फियाज आरो आलु थोकै होयो।',
+          aboutP2: 'जों <strong>विशाखापत्तनमनि कलेज, हस्टेल, रेस्टुरेन्ट आरो हटेलफोर</strong> आरो विशाखापत्तनमनिफ्राय <strong>तुनि, नरसीपट्टनम, विजयनगरम, अराकू</strong> आरो <strong>अनकापल्ली, विशाखापत्तनम, विजयनगरम</strong> जिलानि गुबुन जायगायाव अर्डर बादियै जगायनाय जायो। साफायि आरो गोबां अर्डरआव बेसेन खमायनाय जायो।',
+          tagRedOnion: 'गोजा फियाज',
+          tagNasikOnion: 'नासिक / गर्वा फियाज',
+          tagWhiteOnion: 'गुफुत फियाज',
+          tagSambarOnion: 'साम्बार / फिसाला फियाज',
+          tagAgraPotato: 'आग्रा / गोदान आलु',
+          tagIndorePotato: 'इन्दोर आरो कल्ड-स्टरेज आलु',
+          tagChipsonaPotato: 'चिप्सना आरो बेबि आलु',
+          supplyCardTitle: 'जगायनाय लाम आरो बेसेन खमायनाय',
+          sup1Label: 'साफायि आरो गोबां अर्डरआव बेसेन खमायनाय',
+          sup1Val: 'साफायि फालांगि आरो गोबां अर्डरआव जुनिया बेसेन खमायनाय',
+          sup2Label: 'कलेज, हस्टेल, हटेल आरो रेस्टुरेन्ट',
+          sup2Val: 'विशाखापत्तनमनि फसंथान आरो संखरायाव जगायनाय',
+          sup3Label: 'अर्डर बादियै जिला जगायनाय',
+          sup3Val: 'विशाखापत्तनमनिफ्राय तुनि, नरसीपट्टनम, विजयनगरम, अराकू आरो जिलाफोर',
+          produceTitle: 'जों जगायनाय फियाज आरो आलुनि रोखोमफोर',
+          produceSub: 'फान्नाय, हटेल, हस्टेल आरो गिदिर संखरायाव गोरोबथा रोखोमफोर',
+          p1Title: 'गोजा आरो नासिक फियाज',
+          p1Desc: 'सान्द्रोम फान्नाय, ग्रेभि आरो मावथि संनो गोरोबथा फियाज।',
+          p2Title: 'गुफुत आरो साम्बार फियाज',
+          p2Desc: 'रेस्टुरेन्ट, आचार आरो गुदि संनायाव गोरोबथा फियाज।',
+          p3Title: 'आग्रा, इन्दोर आरो कल्ड-स्टरेज आलु',
+          p3Desc: 'सान्द्रोम बाहायनाय, बिरियानि आरो केतारिंआव गोरोबथा आलु।',
+          p4Title: 'चिप्सना आरो बेबि आलु',
+          p4Desc: 'भ्रनाय, स्नेक्स, रस्ट आरो जुनिया मेनुआव गोरोबथा आलु।',
+          locationTitle: 'जायगा',
+          locationSub: 'हरि हरा ट्रेडर्स • ज्ञानापुरम हलसेल भेजिटेबल मार्केट, विशाखापत्तनम',
+          locShopTitle: 'हरि हरा ट्रेडर्स (फियाज, आलु बायदि)',
+          locAddrHtml: 'सप नं. 10, ज्ञानापुरम हलसेल भेजिटेबल मार्केट,<br />विशाखापत्तनम – 530004, आन्ध्र प्रदेश',
+          gpsCoordsPrefix: 'थार GPS को-अर्डिनेटस:',
+          gpsCoordsValue: '17.7170472° N, 83.2883856° E (जुम 19z)',
+          gpsDefaultNote: 'निलानि दाबिनि GPS जायगानिफ्राय लामा मिथिनायाव गाहायाव टेप खालाम।',
+          btnGps: 'लाइभ GPS लामा मोन',
+          btnMaps: 'गुगल मेप्सआव खेव',
+          footerLeftHtml: '<strong>हरि हरा ट्रेडर्स</strong> • मालिक: N. दीक्षित<br />सप नं. 10, ज्ञानापुरम हलसेल भेजिटेबल मार्केट, विशाखापत्तनम – 530004',
+          footerContactPrefix: 'फन:',
+          footerEmailPrefix: 'इमेल:',
+          waFloat: 'ह्वाट्सएप अर्डर',
+          waAriaLabel: 'ह्वाट्सएपआव हरि हरा ट्रेडर्सजों रायज्लाय',
+          waMsg: 'खुलुमबाय हरि हरा ट्रेडर्स, थोक फियाज आरो आलुनि रोखोमफोर, जगायनाय आरो बेसेन खमायनायनि सोमोन्दै मिथिनाय सोंहरो।',
+          gpsNotSupported: 'बे ब्राउजाराव GPS गयें गैया। गुगल मेप्स खेवगासिनो दं...',
+          gpsDetecting: 'निलानि दाबिनि GPS जायगा नायगासिनो दं...',
+          gpsLocked: 'जायगा मोनबाय ({origin})। लामा खेवगासिनो दं...',
+          gpsDenied: 'जायगानि गनायथि मोनाखै। साधारण गुगल मेप्स खेवगासिनो दं...',
+          statusText: 'बड़ो (Bodo)'
+        }
+      };
+
+      var currentStrings = {};
+      for (var k in BASE_STRINGS) {
+        if (Object.prototype.hasOwnProperty.call(BASE_STRINGS, k)) {
+          currentStrings[k] = BASE_STRINGS[k];
+        }
+      }
+
+      function buildWaUrl(msg) {
+        return 'https://wa.me/919100961424?text=' + encodeURIComponent(msg);
+      }
+
+      function setText(el, val) {
+        if (el && typeof val === 'string') {
+          el.textContent = val;
+        }
+      }
+
+      function setHtml(el, val) {
+        if (el && typeof val === 'string') {
+          el.innerHTML = val;
+        }
+      }
+
+      function readSavedLanguage() {
+        try {
+          var saved = window.localStorage.getItem(STORAGE_KEY);
+          if (saved && Object.prototype.hasOwnProperty.call(LANGUAGE_META, saved)) {
+            return saved;
+          }
+        } catch (_err) {
+          // Ignore storage access errors
+        }
+        return 'en';
+      }
+
+      function saveLanguage(langCode) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, langCode);
+        } catch (_err) {
+          // Ignore storage access errors
+        }
+      }
+
+      function applyLanguage(langCode) {
+        try {
+          var resolvedLang = Object.prototype.hasOwnProperty.call(LANGUAGE_META, langCode) ? langCode : 'en';
+          var meta = LANGUAGE_META[resolvedLang] || LANGUAGE_META.en;
+          var dict = PRELOADED_TRANSLATIONS[resolvedLang] || null;
+          var merged = {};
+
+          for (var key in BASE_STRINGS) {
+            if (Object.prototype.hasOwnProperty.call(BASE_STRINGS, key)) {
+              merged[key] = (dict && typeof dict[key] === 'string' && dict[key].length > 0)
+                ? dict[key]
+                : BASE_STRINGS[key];
+            }
+          }
+
+          if (resolvedLang === 'en') {
+            merged.statusText = '';
+          } else if (dict && dict.statusText) {
+            merged.statusText = dict.statusText;
+          } else {
+            merged.statusText = meta.label;
+          }
+
+          currentStrings = merged;
+          document.title = merged.pageTitle;
+          document.documentElement.lang = resolvedLang;
+          document.documentElement.dir = meta.dir;
+
+          var selectEl = document.getElementById('indianLangSelect');
+          if (selectEl && selectEl.value !== resolvedLang) {
+            selectEl.value = resolvedLang;
+          }
+
+          setText(document.querySelector('.brand-text strong'), merged.brandName);
+          setText(document.querySelector('.brand-text span'), merged.brandSub);
+
+          var navLinks = document.querySelectorAll('.nav-links a');
+          var navTexts = [merged.navAbout, merged.navProduce, merged.navSupply, merged.navLocation];
+          for (var i = 0; i < navLinks.length && i < navTexts.length; i++) {
+            setText(navLinks[i], navTexts[i]);
+          }
+
+          var headerWa = document.querySelector('header .btn-whatsapp');
+          if (headerWa) {
+            headerWa.href = buildWaUrl(merged.waMsg);
+            var hIcon = headerWa.querySelector('.anim-icon');
+            headerWa.textContent = '';
+            if (hIcon) headerWa.appendChild(hIcon);
+            headerWa.appendChild(document.createTextNode(' ' + merged.waEnquiry));
+          }
+
+          var heroWa = document.querySelector('.hero-actions .btn-whatsapp');
+          if (heroWa) {
+            heroWa.href = buildWaUrl(merged.waMsg);
+            var wIcon = heroWa.querySelector('.anim-icon');
+            heroWa.textContent = '';
+            if (wIcon) heroWa.appendChild(wIcon);
+            heroWa.appendChild(document.createTextNode(' ' + merged.heroWaCta));
+          }
+
+          setText(document.querySelector('.hero-actions .btn-outline'), merged.heroAboutCta);
+
+          var pill = document.querySelector('.pill-badge');
+          if (pill) {
+            var pIcon = pill.querySelector('.anim-icon');
+            pill.textContent = '';
+            if (pIcon) pill.appendChild(pIcon);
+            pill.appendChild(document.createTextNode(' ' + merged.pillBadge));
+          }
+
+          setHtml(document.querySelector('.hero h1'), merged.heroTitleHtml);
+          setHtml(document.querySelector('.hero p.lead'), merged.heroLead);
+
+          var chips = document.querySelectorAll('.highlight-chip');
+          var chipVals = [merged.chipExp, merged.chipGrades, merged.chipClients];
+          for (var c = 0; c < chips.length && c < chipVals.length; c++) {
+            var cIcon = chips[c].querySelector('.anim-icon');
+            chips[c].textContent = '';
+            if (cIcon) chips[c].appendChild(cIcon);
+            chips[c].appendChild(document.createTextNode(' ' + chipVals[c]));
+          }
+
+          var asideTitle = document.querySelector('aside.card .card-header h2');
+          if (asideTitle) {
+            var aIcon = asideTitle.querySelector('.anim-icon');
+            asideTitle.textContent = '';
+            if (aIcon) asideTitle.appendChild(aIcon);
+            asideTitle.appendChild(document.createTextNode(' ' + merged.ownerCardTitle));
+          }
+
+          var ownerRows = document.querySelectorAll('aside.card .info-row');
+          if (ownerRows[0]) {
+            setText(ownerRows[0].querySelector('.info-label'), merged.ownerLabel);
+            setText(ownerRows[0].querySelector('.info-val'), merged.ownerName);
+          }
+          if (ownerRows[1]) {
+            setText(ownerRows[1].querySelector('.info-label'), merged.phoneLabel);
+          }
+          if (ownerRows[2]) {
+            setText(ownerRows[2].querySelector('.info-label'), merged.emailLabel);
+          }
+          if (ownerRows[3]) {
+            setText(ownerRows[3].querySelector('.info-label'), merged.addressLabel);
+            setText(ownerRows[3].querySelector('.info-val'), merged.locAddrHtml.replace(/<br\s*\/?>/gi, ', '));
+          }
+
+          var aboutH2 = document.querySelector('#about .section-head h2');
+          if (aboutH2) {
+            var abIcon = aboutH2.querySelector('.anim-icon');
+            aboutH2.textContent = '';
+            if (abIcon) aboutH2.appendChild(abIcon);
+            aboutH2.appendChild(document.createTextNode(' ' + merged.aboutTitle));
+          }
+          setText(document.querySelector('#about .section-head p'), merged.aboutSub);
+
+          var aboutCard = document.querySelector('#about .about-grid .card:first-child');
+          if (aboutCard) {
+            setText(aboutCard.querySelector('h3'), merged.aboutCardTitle);
+            var paras = aboutCard.querySelectorAll('p');
+            if (paras[0]) setHtml(paras[0], merged.aboutP1);
+            if (paras[1]) setHtml(paras[1], merged.aboutP2);
+
+            var pills = aboutCard.querySelectorAll('.variety-pill');
+            var pillVals = [
+              merged.tagRedOnion,
+              merged.tagNasikOnion,
+              merged.tagWhiteOnion,
+              merged.tagSambarOnion,
+              merged.tagAgraPotato,
+              merged.tagIndorePotato,
+              merged.tagChipsonaPotato
+            ];
+            for (var v = 0; v < pills.length && v < pillVals.length; v++) {
+              setText(pills[v], pillVals[v]);
+            }
+          }
+
+          var supplyCard = document.getElementById('supply');
+          if (supplyCard) {
+            setText(supplyCard.querySelector('h3'), merged.supplyCardTitle);
+            var sRows = supplyCard.querySelectorAll('.info-row');
+            var sPairs = [
+              [merged.sup1Label, merged.sup1Val],
+              [merged.sup2Label, merged.sup2Val],
+              [merged.sup3Label, merged.sup3Val]
+            ];
+            for (var s = 0; s < sRows.length && s < sPairs.length; s++) {
+              setText(sRows[s].querySelector('.info-label'), sPairs[s][0]);
+              setText(sRows[s].querySelector('.info-val'), sPairs[s][1]);
+            }
+          }
+
+          var prodH2 = document.querySelector('#produce .section-head h2');
+          if (prodH2) {
+            var prIcon = prodH2.querySelector('.anim-icon');
+            prodH2.textContent = '';
+            if (prIcon) prodH2.appendChild(prIcon);
+            prodH2.appendChild(document.createTextNode(' ' + merged.produceTitle));
+          }
+          setText(document.querySelector('#produce .section-head p'), merged.produceSub);
+
+          var pCards = document.querySelectorAll('#produce .produce-card');
+          var pItems = [
+            [merged.p1Title, merged.p1Desc],
+            [merged.p2Title, merged.p2Desc],
+            [merged.p3Title, merged.p3Desc],
+            [merged.p4Title, merged.p4Desc]
+          ];
+          for (var p = 0; p < pCards.length && p < pItems.length; p++) {
+            setText(pCards[p].querySelector('h3'), pItems[p][0]);
+            setText(pCards[p].querySelector('p'), pItems[p][1]);
+          }
+
+          var locH2 = document.querySelector('#location .section-head h2');
+          if (locH2) {
+            var lIcon = locH2.querySelector('.anim-icon');
+            locH2.textContent = '';
+            if (lIcon) locH2.appendChild(lIcon);
+            locH2.appendChild(document.createTextNode(' ' + merged.locationTitle));
+          }
+          setText(document.querySelector('#location .section-head p'), merged.locationSub);
+
+          var locCard = document.querySelector('#location .location-grid .card');
+          if (locCard) {
+            setText(locCard.querySelector('h3'), merged.locShopTitle);
+            setHtml(locCard.querySelector('h3 + p'), merged.locAddrHtml);
+            var gpsBox = locCard.querySelector('.gps-box');
+            if (gpsBox) {
+              var strongEl = gpsBox.querySelector('strong');
+              var statusNoteEl = document.getElementById('gpsStatus');
+              var gpsBtnEl = document.getElementById('btnLiveGps');
+              var mapsLinkEl = gpsBox.querySelector('a.btn-outline');
+              var actionsDiv = gpsBox.querySelector('.gps-actions');
+
+              setText(strongEl, merged.gpsCoordsPrefix);
+              setText(statusNoteEl, merged.gpsDefaultNote);
+              setText(gpsBtnEl, merged.btnGps);
+              setText(mapsLinkEl, merged.btnMaps);
+
+              if (strongEl && statusNoteEl && actionsDiv) {
+                while (strongEl.nextSibling && strongEl.nextSibling !== statusNoteEl) {
+                  gpsBox.removeChild(strongEl.nextSibling);
+                }
+                gpsBox.insertBefore(document.createTextNode(' ' + merged.gpsCoordsValue), statusNoteEl);
+                if (!statusNoteEl.previousSibling || statusNoteEl.previousSibling.nodeType !== 3) {
+                  gpsBox.insertBefore(document.createElement('br'), statusNoteEl);
+                }
+              }
+            }
+          }
+
+          setHtml(document.querySelector('footer .footer-inner > div:first-child'), merged.footerLeftHtml);
+
+          var footerRight = document.querySelector('footer .footer-inner > div:last-child');
+          if (footerRight) {
+            var links = footerRight.querySelectorAll('a');
+            var telHref = (links[0] && links[0].getAttribute('href')) || 'tel:+919100961424';
+            var telText = (links[0] && links[0].textContent) || '+91 91009 61424';
+            var mailHref = (links[1] && links[1].getAttribute('href')) || 'mailto:hariharatraders43@gmail.com';
+            var mailText = (links[1] && links[1].textContent) || 'hariharatraders43@gmail.com';
+
+            footerRight.textContent = '';
+            footerRight.appendChild(document.createTextNode(merged.footerContactPrefix + ' '));
+            var aTel = document.createElement('a');
+            aTel.href = telHref;
+            aTel.textContent = telText;
+            footerRight.appendChild(aTel);
+            footerRight.appendChild(document.createTextNode(' • ' + merged.footerEmailPrefix + ' '));
+            var aMail = document.createElement('a');
+            aMail.href = mailHref;
+            aMail.textContent = mailText;
+            footerRight.appendChild(aMail);
+          }
+
+          var floatWa = document.querySelector('.floating-wa');
+          if (floatWa) {
+            floatWa.href = buildWaUrl(merged.waMsg);
+            floatWa.setAttribute('aria-label', merged.waAriaLabel);
+            var fSvg = floatWa.querySelector('svg');
+            floatWa.textContent = '';
+            if (fSvg) floatWa.appendChild(fSvg);
+            floatWa.appendChild(document.createTextNode(' ' + merged.waFloat));
+          }
+
+          setText(document.getElementById('translateStatus'), merged.statusText);
+        } catch (_err) {
+          // Safely ignore DOM update issues so page interaction continues
+        }
+      }
+
+      var selectEl = document.getElementById('indianLangSelect');
+      if (selectEl) {
+        selectEl.addEventListener('change', function () {
+          saveLanguage(this.value);
+          applyLanguage(this.value);
+        });
+      }
+
+      var initialLang = readSavedLanguage();
+      if (initialLang !== 'en') {
+        applyLanguage(initialLang);
+      }
+
+      var gpsBtn = document.getElementById('btnLiveGps');
+      if (gpsBtn) {
+        gpsBtn.addEventListener('click', function () {
+          var statusEl = document.getElementById('gpsStatus');
+          var destination = '17.7170472,83.2883856';
+          var baseDirUrl = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(destination) + '&travelmode=driving';
+
+          try {
+            if (!navigator.geolocation) {
+              setText(statusEl, currentStrings.gpsNotSupported);
+              window.open(baseDirUrl, '_blank', 'noopener');
+              return;
+            }
+
+            setText(statusEl, currentStrings.gpsDetecting);
+            navigator.geolocation.getCurrentPosition(
+              function (pos) {
+                var origin = pos.coords.latitude.toFixed(6) + ',' + pos.coords.longitude.toFixed(6);
+                setText(statusEl, currentStrings.gpsLocked.replace('{origin}', origin));
+                var mapsUrl = 'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent(origin) + '&destination=' + encodeURIComponent(destination) + '&travelmode=driving';
+                window.open(mapsUrl, '_blank', 'noopener');
+              },
+              function () {
+                setText(statusEl, currentStrings.gpsDenied);
+                window.open(baseDirUrl, '_blank', 'noopener');
+              },
+              { enableHighAccuracy: true, timeout: 8000 }
+            );
+          } catch (_err) {
+            window.open(baseDirUrl, '_blank', 'noopener');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
